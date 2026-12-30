@@ -4,7 +4,7 @@
 import glob, io, os, re, shutil, subprocess, sys, time, zipfile, zlib
 AQUI = os.path.dirname(os.path.abspath(__file__)); APP = os.path.dirname(os.path.dirname(AQUI)); F, T, SAIDA = sys.argv[1:4]
 JAVA = glob.glob(f'{F}/jdk/**/bin/java.exe', recursive=True)[0]; AAPT = glob.glob(f'{F}/aapt2/**/aapt2.exe', recursive=True)[0]; SDK = f'{F}/android/android.jar'; JDK = os.path.dirname(os.path.dirname(JAVA))
-FORA = {'sw.js', 'arquivos.json', 'manifest.webmanifest', 'LEIA-ME.md', 'data/_marcos.json', 'js/package.json'}
+FORA = {'sw.js', 'arquivos.json', 'manifest.webmanifest', 'LEIA-ME.md', 'README.md', 'CREDITOS.md', 'LICENSE', '.gitignore', '.gitattributes', 'data/_marcos.json', 'js/package.json'}
 
 def roda(*c):
     r = subprocess.run([str(x) for x in c], capture_output=True, text=True, encoding='utf8', errors='replace')

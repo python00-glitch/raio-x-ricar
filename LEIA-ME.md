@@ -48,5 +48,10 @@ Fica em https://raiox-ricar.vercel.app (página, em `ferramentas/site/`, e o app
 2. Dentro de `site` e de `arquivos`: `npx vercel deploy --prod`
 - O site está marcado para não aparecer no Google. Para liberar, tire o `noindex` de `montar_site.py` e de `ferramentas/site/index.html`.
 
+## Animações e vídeo
+Em `ferramentas/midia/`, com o app servido em `http://localhost:8139`:
+- `node gravar.mjs URL LARGURA ALTURA QUADROS_POR_SEGUNDO INICIO FIM SAIDA.mp4 3` grava qualquer página que tenha `window.quadro(t)`: `capa.html`, `pecas.html`, `como-funciona.html` e `video.html` (1080 1920 30 0 43).
+- O vídeo segue os tempos de `video-palavras.json`, tirados da narração. `python video-som.py PASTA` cria a trilha e os efeitos, e `bash mixar.sh PASTA SAIDA.mp4` junta tudo.
+
 ## Antes de abrir ao público
 As fotos e as descrições são dos fabricantes. Peça a autorização deles antes de divulgar o app.

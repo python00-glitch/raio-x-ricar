@@ -15,6 +15,16 @@
 
 O **Raio-X RiCar** mostra o seu carro em 3D. Você toca na parte, ela se desmonta na tela, e cada peça aparece com nome, código, fabricante e sinais de que precisa de troca. É um guia para quem não sabe o nome da peça chegar na loja sabendo o que pedir.
 
+## O app em 43 segundos
+
+<p align="center">
+  <a href=".github/assets/anuncio.mp4"><img src=".github/assets/anuncio.webp" width="300" alt="Trechos do vídeo de anúncio: o carro aparece em 3D, abre em raio-x, o farol se desmonta e os carros desfilam do Fusca ao zero quilômetro."></a>
+  <br>
+  <a href=".github/assets/anuncio.mp4"><b>Assistir com som</b></a>
+</p>
+
+O vídeo é feito com o motor 3D do próprio app, gravado quadro a quadro. As cenas estão em [`ferramentas/midia/video.html`](ferramentas/midia/video.html) e a trilha, em [`video-som.py`](ferramentas/midia/video-som.py).
+
 ## Cada peça se abre
 
 <img src=".github/assets/pecas.webp" width="100%" alt="Farol, pinça de freio, alternador e amortecedor se desmontando em 3D, com os componentes separados.">
@@ -38,24 +48,7 @@ São 237 desenhos em 3D, feitos por código, para 300 tipos de peça. Nenhum del
 
 ## Como funciona por dentro
 
-```mermaid
-flowchart LR
-  subgraph antes["Antes, no computador"]
-    A["Modelos 3D livres"] --> B["Simplifica e separa<br/>porta, capô, rodas"]
-    C["Medidas de fábrica"] --> D["577 carros"]
-    B --> D
-    E["Catálogos em PDF"] --> F["Lê código, nome,<br/>aplicação e foto"]
-    F --> G["Liga cada ficha<br/>à peça e ao carro"]
-  end
-  subgraph celular["No celular"]
-    H["Escolhe o carro"] --> I["Carro em 3D"]
-    I --> J["Raio-X da parte"]
-    J --> K["Peça aberta"]
-    K --> L["Ficha do catálogo"]
-  end
-  D --> I
-  G --> L
-```
+<img src=".github/assets/como-funciona.webp" width="100%" alt="No computador, modelos 3D livres e medidas de fábrica viram 577 carros, e os catálogos em PDF viram 45.818 fichas. No celular, o Raio-X RiCar junta os dois para Android, iPhone e Windows.">
 
 - **Sem framework e sem etapa de build.** HTML, CSS e JavaScript em módulos. A única biblioteca é o [three.js](https://threejs.org), numa versão enxuta com o que o app usa.
 - **Carro que ninguém modelou também aparece.** 69 carros têm modelo próprio. Os outros 508 são adaptados do modelo mais parecido até bater com comprimento, largura, altura e entre-eixos de fábrica, e ganham a frente e a traseira deles.

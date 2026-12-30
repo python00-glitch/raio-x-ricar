@@ -3,7 +3,7 @@
 import os, re, subprocess, sys, zipfile, zlib
 from PIL import Image
 AQUI = os.path.dirname(os.path.abspath(__file__)); APP = os.path.dirname(os.path.dirname(AQUI)); T, SAIDA = sys.argv[1:3]; CSC = r'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe'
-FORA = {'sw.js', 'arquivos.json', 'manifest.webmanifest', 'LEIA-ME.md', 'data/_marcos.json', 'js/package.json'}
+FORA = {'sw.js', 'arquivos.json', 'manifest.webmanifest', 'LEIA-ME.md', 'README.md', 'CREDITOS.md', 'LICENSE', '.gitignore', '.gitattributes', 'data/_marcos.json', 'js/package.json'}
 os.makedirs(T, exist_ok=True); n = 0
 with zipfile.ZipFile(f'{T}/app.zip', 'w') as z:
     for d, ps, fs in os.walk(APP):

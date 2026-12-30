@@ -19,7 +19,8 @@ async function parte(k, a, b, arq) {
   try { for (let i = a; i < b; i++) { const q0 = Date.now(); await nav.js(`quadro(${i / fps})`); const q1 = Date.now(), f = await nav.foto(); gasto[0] += q1 - q0; gasto[1] += Date.now() - q1; if (!ff) fs.writeFileSync(arq, f); else if (!ff.stdin.write(f)) await new Promise(r => ff.stdin.once('drain', r)); if (++feitos % 30 === 0) console.log(feitos, 'de', n1 - n0, Math.round((Date.now() - t0) / 1000) + 's', 'desenho', Math.round(gasto[0] / feitos), 'ms, captura', Math.round(gasto[1] / feitos), 'ms'); } } finally { await nav.fim(); }
   if (ff) { ff.stdin.end(); await new Promise(r => ff.on('close', r)); }
 }
-if (/\.png$/.test(saida)) await parte(0, n0, n0 + 1, saida);
+if (/,/.test(A)) { const nav = await abrir(0); let i = 0; for (const t of A.split(',')) { await nav.js(`quadro(${+t})`); fs.writeFileSync(saida.replace('.png', `_${String(i++).padStart(2, '0')}.png`), await nav.foto()); } await nav.fim(); }      // vários instantes: folha de prova
+else if (/\.png$/.test(saida)) await parte(0, n0, n0 + 1, saida);
 else {
   const q = Math.min(+N, n1 - n0), arqs = [...Array(q)].map((_, k) => `${saida}.p${k}.mp4`), corte = k => n0 + Math.round((n1 - n0) * k / q); await Promise.all(arqs.map((a, k) => parte(k, corte(k), corte(k + 1), a)));
   const lista = `${saida}.txt`; fs.writeFileSync(lista, arqs.map(a => `file '${path.resolve(a).replace(/\\/g, '/')}'`).join('\n')); await new Promise(r => spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lista, '-c', 'copy', saida], { stdio: 'inherit' }).on('close', r)); [...arqs, lista].forEach(f => fs.unlinkSync(f));
