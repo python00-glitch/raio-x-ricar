@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#06206b;color:#fff;font:11px sans-serif}#g{display:grid}div.c{position:relative}span{position:absolute;left:4px;top:2px}</style><div id="g"></div>
+<script type="module">
+import { T } from '/js/carro3d.js'; import { FORMAS, geometria, peca3d, peca3dAberta, matsPeca } from '/js/pecas3d.js';
+const q = new URLSearchParams(location.search), l = (q.get('x') || FORMAS.join(',')).split(','), col = +(q.get('c') || 8), px = +(q.get('px') || 200), t = +(q.get('t') || 0);
+const G = document.getElementById('g'); G.style.gridTemplateColumns = `repeat(${col},${px}px)`;
+const r = new T.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true }); r.setSize(px, px); r.setClearColor(0, 0); const mats = matsPeca();
+for (const f of l) { const geo = geometria(f), s = new T.Scene(), cam = new T.PerspectiveCamera(26, 1, .001, 30); let g;
+  if (t) { const a = peca3dAberta(f, mats); a.partes.forEach((p, i) => p.position.set(...geo.comps[i].d).multiplyScalar(t)); g = a.g; } else g = peca3d(f, mats);
+  const R = new T.Group(); R.add(g); const e = { x: [.4, .55], y: [.35, -.6], z: [.42, -.75] }[geo.eixo]; R.rotation.set(e[0], e[1], 0); s.add(R); R.updateMatrixWorld(true);
+  const b = new T.Box3().setFromObject(R), c = b.getCenter(new T.Vector3()), d = b.getSize(new T.Vector3()), D = Math.max(d.x, d.y) / 2 / Math.tan(13 * Math.PI / 180) * 1.12 + d.z / 2; cam.position.set(c.x, c.y, c.z + D); cam.near = D / 50; cam.far = D * 5; cam.updateProjectionMatrix(); r.render(s, cam);
+  const k = document.createElement('div'); k.className = 'c'; k.innerHTML = `<img src="${r.domElement.toDataURL()}" width=${px}><span>${f}</span>`; G.append(k); }
+document.title = 'pronto';
+</script>

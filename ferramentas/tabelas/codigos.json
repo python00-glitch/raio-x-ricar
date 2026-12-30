@@ -1,0 +1,10766 @@
+[
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "DOBLÒ",
+"de": 2001,
+"ate": 2021,
+"cod": "52023084",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "DOBLÒ",
+"de": 2001,
+"ate": 2021,
+"cod": "51817332",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "GRAND SIENA",
+"de": 2012,
+"ate": 2021,
+"cod": "52023084",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "GRAND SIENA",
+"de": 2012,
+"ate": 2021,
+"cod": "51817332",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "MOBI (SEM ESGUICHO TRASEIRO)",
+"de": 2017,
+"ate": 2024,
+"cod": "52023084",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "MOBI (SEM ESGUICHO TRASEIRO)",
+"de": 2017,
+"ate": 2024,
+"cod": "51817332",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "PALIO (SEM ESGUICHO TRASEIRO)",
+"de": 1996,
+"ate": 2017,
+"cod": "52023084",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "PALIO (SEM ESGUICHO TRASEIRO)",
+"de": 1996,
+"ate": 2017,
+"cod": "51817332",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "SIENA",
+"de": 1997,
+"ate": 2016,
+"cod": "52023084",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "SIENA",
+"de": 1997,
+"ate": 2016,
+"cod": "51817332",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "STRADA",
+"de": 1998,
+"ate": 2024,
+"cod": "52023084",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "STRADA",
+"de": 1998,
+"ate": 2024,
+"cod": "51817332",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "UNO (SEM ESGUICHO TRASEIRO)",
+"de": 2010,
+"ate": 2022,
+"cod": "52023084",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "UNO (SEM ESGUICHO TRASEIRO)",
+"de": 2010,
+"ate": 2022,
+"cod": "51817332",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "UNO MILLE (SEM ESGUICHO TRASEIRO)",
+"de": 1985,
+"ate": 2013,
+"cod": "52023084",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "UNO MILLE (SEM ESGUICHO TRASEIRO)",
+"de": 1985,
+"ate": 2013,
+"cod": "51817332",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "CARGO",
+"de": 1985,
+"ate": 2005,
+"cod": "3059556515",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "CARGO",
+"de": 1985,
+"ate": 2005,
+"cod": "E5HT17K624AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "ESCORT HOBBY",
+"de": 1994,
+"ate": 1997,
+"cod": "3059556515",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "ESCORT HOBBY",
+"de": 1994,
+"ate": 1997,
+"cod": "E5HT17K624AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "PAMPA",
+"de": 1982,
+"ate": 1996,
+"cod": "3059556515",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "PAMPA",
+"de": 1982,
+"ate": 1996,
+"cod": "E5HT17K624AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "VERSAILLES",
+"de": 1991,
+"ate": 1996,
+"cod": "3059556515",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "VERSAILLES",
+"de": 1991,
+"ate": 1996,
+"cod": "E5HT17K624AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "CELTA (SEM ESGUICHO TRASEIRO)",
+"de": 2001,
+"ate": 2016,
+"cod": "94700315",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "CLASSIC",
+"de": 2003,
+"ate": 2016,
+"cod": "94700315",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "MONTANA",
+"de": 2011,
+"ate": 2021,
+"cod": "94700315",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "PRISMA",
+"de": 2007,
+"ate": 2012,
+"cod": "94700315",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "BOXER",
+"de": 2005,
+"ate": 2017,
+"cod": "643474",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G1",
+"de": 1980,
+"ate": 1994,
+"cod": "3059556515",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "KOMBI",
+"de": 1985,
+"ate": 2014,
+"cod": "3059556515",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "PARATI G1",
+"de": 1980,
+"ate": 1994,
+"cod": "3059556515",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "SANTANA",
+"de": 1984,
+"ate": 2006,
+"cod": "3059556515",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "SAVEIRO",
+"de": 1982,
+"ate": 1997,
+"cod": "3059556515",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "VOYAGE G1",
+"de": 1984,
+"ate": 1996,
+"cod": "3059556515",
+"obs": ""
+},
+{
+"peca": "tanque-partida",
+"marca": "FIAT",
+"modelo": "FIORINO",
+"de": 2015,
+"ate": 2026,
+"cod": "51911223",
+"obs": ""
+},
+{
+"peca": "tanque-partida",
+"marca": "FIAT",
+"modelo": "FIORINO",
+"de": 2015,
+"ate": 2026,
+"cod": "519112230",
+"obs": ""
+},
+{
+"peca": "tanque-partida",
+"marca": "FIAT",
+"modelo": "MOBI",
+"de": 2016,
+"ate": 2026,
+"cod": "51911223",
+"obs": ""
+},
+{
+"peca": "tanque-partida",
+"marca": "FIAT",
+"modelo": "MOBI",
+"de": 2016,
+"ate": 2026,
+"cod": "519112230",
+"obs": ""
+},
+{
+"peca": "tanque-partida",
+"marca": "FIAT",
+"modelo": "STRADA",
+"de": 2013,
+"ate": 2026,
+"cod": "51911223",
+"obs": ""
+},
+{
+"peca": "tanque-partida",
+"marca": "FIAT",
+"modelo": "STRADA",
+"de": 2013,
+"ate": 2026,
+"cod": "519112230",
+"obs": ""
+},
+{
+"peca": "tanque-partida",
+"marca": "FIAT",
+"modelo": "UNO",
+"de": 2015,
+"ate": 2026,
+"cod": "51911223",
+"obs": ""
+},
+{
+"peca": "tanque-partida",
+"marca": "FIAT",
+"modelo": "UNO",
+"de": 2015,
+"ate": 2026,
+"cod": "519112230",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "DOBLÒ",
+"de": 2001,
+"ate": 2021,
+"cod": "51817333",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "DOBLÒ",
+"de": 2001,
+"ate": 2021,
+"cod": "52023414",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "IDEA",
+"de": 2006,
+"ate": 2016,
+"cod": "51817333",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "IDEA",
+"de": 2006,
+"ate": 2016,
+"cod": "52023414",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "MOBI",
+"de": 2017,
+"ate": 2024,
+"cod": "51817333",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "MOBI",
+"de": 2017,
+"ate": 2024,
+"cod": "52023414",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "PALIO",
+"de": 1996,
+"ate": 2017,
+"cod": "51817333",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "PALIO",
+"de": 1996,
+"ate": 2017,
+"cod": "52023414",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "PALIO WEEKEND",
+"de": 1997,
+"ate": 2020,
+"cod": "51817333",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "PALIO WEEKEND",
+"de": 1997,
+"ate": 2020,
+"cod": "52023414",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "STILO",
+"de": 2002,
+"ate": 2011,
+"cod": "51817333",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "STILO",
+"de": 2002,
+"ate": 2011,
+"cod": "52023414",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "UNO",
+"de": 2010,
+"ate": 2022,
+"cod": "51817333",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "UNO",
+"de": 2010,
+"ate": 2022,
+"cod": "52023414",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "UNO MILLE",
+"de": 1985,
+"ate": 2013,
+"cod": "51817333",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "UNO MILLE",
+"de": 1985,
+"ate": 2013,
+"cod": "52023414",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "AGILE",
+"de": 2010,
+"ate": 2014,
+"cod": "94700314",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "CELTA",
+"de": 2001,
+"ate": 2016,
+"cod": "94700314",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "ZAFIRA",
+"de": 2001,
+"ate": 2004,
+"cod": "94700314",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "CLIO III",
+"de": 1998,
+"ate": 2011,
+"cod": "7700430702",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "KANGOO (COM ESGUICHO TRASEIRO)",
+"de": 2007,
+"ate": 2018,
+"cod": "7700430702",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "LAGUNA",
+"de": 1996,
+"ate": 2003,
+"cod": "7700430702",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "MEGANE",
+"de": 1998,
+"ate": 2002,
+"cod": "7700430702",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "SCENIC",
+"de": 1996,
+"ate": 2010,
+"cod": "7700430702",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "TWINGO",
+"de": 1999,
+"ate": 2002,
+"cod": "7700430702",
+"obs": ""
+},
+{
+"peca": "tanque-partida",
+"marca": "FIAT",
+"modelo": "500",
+"de": 2011,
+"ate": 2026,
+"cod": "53105718",
+"obs": ""
+},
+{
+"peca": "tanque-partida",
+"marca": "FIAT",
+"modelo": "TORO",
+"de": 2016,
+"ate": 2026,
+"cod": "53105718",
+"obs": ""
+},
+{
+"peca": "tanque-partida",
+"marca": "JEEP",
+"modelo": "RENEGADE",
+"de": 2015,
+"ate": 2026,
+"cod": "53105718",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "500",
+"de": 2010,
+"ate": 2017,
+"cod": "52024935",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "ARGO",
+"de": 2017,
+"ate": 2024,
+"cod": "52024935",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "BRAVO",
+"de": 2010,
+"ate": 2016,
+"cod": "52024935",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "PULSE",
+"de": 2021,
+"ate": 2026,
+"cod": "52024935",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "PUNTO",
+"de": 2007,
+"ate": 2017,
+"cod": "52024935",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "ASTRA",
+"de": 1999,
+"ate": 2011,
+"cod": "90508706",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "ASTRA",
+"de": 1999,
+"ate": 2011,
+"cod": "94700316",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "CORSA HATCH",
+"de": 2002,
+"ate": 2012,
+"cod": "90508706",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "CORSA HATCH",
+"de": 2002,
+"ate": 2012,
+"cod": "94700316",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "MERIVA",
+"de": 2003,
+"ate": 2012,
+"cod": "90508706",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "MERIVA",
+"de": 2003,
+"ate": 2012,
+"cod": "94700316",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "VECTRA GT",
+"de": 2008,
+"ate": 2011,
+"cod": "90508706",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "VECTRA GT",
+"de": 2008,
+"ate": 2011,
+"cod": "94700316",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "ZAFIRA",
+"de": 2005,
+"ate": 2012,
+"cod": "90508706",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "ZAFIRA",
+"de": 2005,
+"ate": 2012,
+"cod": "94700316",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "JEEP",
+"modelo": "RENEGADE",
+"de": 2015,
+"ate": 2024,
+"cod": "FCA520249350",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "JEEP",
+"modelo": "RENEGADE",
+"de": 2015,
+"ate": 2024,
+"cod": "52024935",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "F250",
+"de": 2009,
+"ate": 2012,
+"cod": "8C3517K624AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "F350",
+"de": 2013,
+"ate": 2019,
+"cod": "8C3517K624AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "F4000",
+"de": 2009,
+"ate": 2019,
+"cod": "8C3517K624AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G2",
+"de": 1994,
+"ate": 1999,
+"cod": "377955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G3",
+"de": 1999,
+"ate": 2005,
+"cod": "377955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G4",
+"de": 2005,
+"ate": 2014,
+"cod": "377955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "PASSAT",
+"de": 1974,
+"ate": 2005,
+"cod": "377955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "SAVEIRO G2",
+"de": 1997,
+"ate": 2000,
+"cod": "377955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "SAVEIRO G3",
+"de": 2000,
+"ate": 2005,
+"cod": "377955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "SAVEIRO G4",
+"de": 2005,
+"ate": 2009,
+"cod": "377955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G2",
+"de": 1994,
+"ate": 1999,
+"cod": "377955651A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G3",
+"de": 1999,
+"ate": 2005,
+"cod": "377955651A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G4",
+"de": 2005,
+"ate": 2014,
+"cod": "377955651A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "PARATI G2",
+"de": 1996,
+"ate": 1999,
+"cod": "377955651A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "PARATI G3",
+"de": 1999,
+"ate": 2004,
+"cod": "377955651A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "PARATI G4",
+"de": 2005,
+"ate": 2012,
+"cod": "377955651A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "PASSAT VARIANT",
+"de": 1991,
+"ate": 2005,
+"cod": "377955651A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "A3 SEDAN",
+"de": 2014,
+"ate": 2024,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "A4",
+"de": 2002,
+"ate": 2012,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "A4",
+"de": 2012,
+"ate": 2024,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "A5",
+"de": 2009,
+"ate": 2024,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "A6",
+"de": 2010,
+"ate": 2024,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "A7",
+"de": 2013,
+"ate": 2022,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "A8",
+"de": 2000,
+"ate": 2017,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "R8",
+"de": 2008,
+"ate": 2022,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "RS3 SEDAN",
+"de": 2016,
+"ate": 2018,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "RS5",
+"de": 2011,
+"ate": 2024,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "RS7",
+"de": 2014,
+"ate": 2021,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "S3",
+"de": 2014,
+"ate": 2016,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "S4",
+"de": 2004,
+"ate": 2014,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "S5",
+"de": 2012,
+"ate": 2015,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "S6",
+"de": 2010,
+"ate": 2016,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "S7",
+"de": 2013,
+"ate": 2016,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "S8",
+"de": 2013,
+"ate": 2017,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "TT",
+"de": 2006,
+"ate": 2023,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "MUSTANG",
+"de": 2018,
+"ate": 2023,
+"cod": "8S4Z17664A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "CAMARO",
+"de": 2016,
+"ate": 2024,
+"cod": "84518407",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "CAMARO",
+"de": 2016,
+"ate": 2024,
+"cod": "84993622",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "COBALT",
+"de": 2011,
+"ate": 2020,
+"cod": "84518407",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "COBALT",
+"de": 2011,
+"ate": 2020,
+"cod": "84993622",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "CRUZE",
+"de": 2012,
+"ate": 2023,
+"cod": "84518407",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "CRUZE",
+"de": 2012,
+"ate": 2023,
+"cod": "84993622",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "EQUINOX",
+"de": 2018,
+"ate": 2024,
+"cod": "84518407",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "EQUINOX",
+"de": 2018,
+"ate": 2024,
+"cod": "84993622",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "MONTANA",
+"de": 2023,
+"ate": 2026,
+"cod": "84518407",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "MONTANA",
+"de": 2023,
+"ate": 2026,
+"cod": "84993622",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "ONIX (SEM ESGUICHO TRASEIRO)",
+"de": 2012,
+"ate": 2020,
+"cod": "84518407",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "ONIX (SEM ESGUICHO TRASEIRO)",
+"de": 2012,
+"ate": 2020,
+"cod": "84993622",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "ONIX JOY PLUS",
+"de": 2020,
+"ate": 2021,
+"cod": "84518407",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "ONIX JOY PLUS",
+"de": 2020,
+"ate": 2021,
+"cod": "84993622",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "ONIX PLUS",
+"de": 2020,
+"ate": 2026,
+"cod": "84518407",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "ONIX PLUS",
+"de": 2020,
+"ate": 2026,
+"cod": "84993622",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "PRISMA",
+"de": 2013,
+"ate": 2019,
+"cod": "84518407",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "PRISMA",
+"de": 2013,
+"ate": 2019,
+"cod": "84993622",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "SILVERADO",
+"de": 2024,
+"ate": 2026,
+"cod": "84518407",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "SILVERADO",
+"de": 2024,
+"ate": 2026,
+"cod": "84993622",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "SONIC SEDAN",
+"de": 2012,
+"ate": 2014,
+"cod": "84518407",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "SONIC SEDAN",
+"de": 2012,
+"ate": 2014,
+"cod": "84993622",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "IVECO",
+"modelo": "DAILY",
+"de": 2021,
+"ate": 2026,
+"cod": "504015670",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "IVECO",
+"modelo": "DAILY",
+"de": 2007,
+"ate": 2020,
+"cod": "504015670",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "MITSUBISHI",
+"modelo": "LANCER",
+"de": 2011,
+"ate": 2019,
+"cod": "8260A109",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "AMAROK",
+"de": 2010,
+"ate": 2023,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "BORA",
+"de": 2000,
+"ate": 2011,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "EOS",
+"de": 2009,
+"ate": 2011,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "FOX ( SEM ESGUICHO TRASEIRO )",
+"de": 2003,
+"ate": 2022,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G5...( SEM ESGUICHO TRASEIRO )",
+"de": 2008,
+"ate": 2026,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "JETTA",
+"de": 2005,
+"ate": 2024,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "NEW BEETLE",
+"de": 2000,
+"ate": 2011,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "NOVO FUSCA",
+"de": 2012,
+"ate": 2016,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "PASSAT",
+"de": 2006,
+"ate": 2020,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "POLO SEDAN",
+"de": 2003,
+"ate": 2015,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "SAVEIRO",
+"de": 2010,
+"ate": 2026,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "VIRTUS",
+"de": 2018,
+"ate": 2026,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "VOYAGE",
+"de": 2010,
+"ate": 2023,
+"cod": "1K5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "EXPLORER",
+"de": 1992,
+"ate": 2000,
+"cod": "E5TZ17664B",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "F1000",
+"de": 1993,
+"ate": 1998,
+"cod": "E5TZ17664B",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "RANGER",
+"de": 1994,
+"ate": 1997,
+"cod": "E5TZ17664B",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "TODOS",
+"de": 0,
+"ate": 0,
+"cod": "E5TZ17664B",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "ACCORD",
+"de": 2018,
+"ate": 2021,
+"cod": "AW0602106710",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "ACCORD",
+"de": 2018,
+"ate": 2021,
+"cod": "76806T24T01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "CIVIC",
+"de": 2023,
+"ate": 2026,
+"cod": "AW0602106710",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "CIVIC",
+"de": 2023,
+"ate": 2026,
+"cod": "76806T24T01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "CERATO",
+"de": 2020,
+"ate": 2022,
+"cod": "98510C1000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "CAMRY",
+"de": 2018,
+"ate": 2024,
+"cod": "8533033070",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "CAMRY",
+"de": 2018,
+"ate": 2024,
+"cod": "853300K012",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "COROLLA",
+"de": 2020,
+"ate": 2026,
+"cod": "8533033070",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "COROLLA",
+"de": 2020,
+"ate": 2026,
+"cod": "853300K012",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "HILUX",
+"de": 2016,
+"ate": 2026,
+"cod": "8533033070",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "HILUX",
+"de": 2016,
+"ate": 2026,
+"cod": "853300K012",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "YARIS SEDAN",
+"de": 2018,
+"ate": 2026,
+"cod": "8533033070",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "YARIS SEDAN",
+"de": 2018,
+"ate": 2026,
+"cod": "853300K012",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "307 SEDAN",
+"de": 2002,
+"ate": 2012,
+"cod": "643476",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "307 SEDAN",
+"de": 2002,
+"ate": 2012,
+"cod": "1609688180",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "407",
+"de": 2004,
+"ate": 2011,
+"cod": "643476",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "407",
+"de": 2004,
+"ate": 2011,
+"cod": "1609688180",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "408",
+"de": 2011,
+"ate": 2019,
+"cod": "643476",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "408",
+"de": 2011,
+"ate": 2019,
+"cod": "1609688180",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "508",
+"de": 2012,
+"ate": 2014,
+"cod": "643476",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "508",
+"de": 2012,
+"ate": 2014,
+"cod": "1609688180",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "PARTNER",
+"de": 1999,
+"ate": 2022,
+"cod": "643476",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "PARTNER",
+"de": 1999,
+"ate": 2022,
+"cod": "1609688180",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "RCZ",
+"de": 2009,
+"ate": 2015,
+"cod": "643476",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "RCZ",
+"de": 2009,
+"ate": 2015,
+"cod": "1609688180",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "CLIO (SEM ESGUICHO TRASEIRO)",
+"de": 2012,
+"ate": 2026,
+"cod": "6001549443",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "FLUENCE",
+"de": 2010,
+"ate": 2018,
+"cod": "6001549443",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "LOGAN",
+"de": 2008,
+"ate": 2013,
+"cod": "6001549443",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "MEGANE",
+"de": 2006,
+"ate": 2011,
+"cod": "6001549443",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "SANDERO (SEM ESGUICHO TRASEIRO)",
+"de": 2008,
+"ate": 2014,
+"cod": "6001549443",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "SYMBOL",
+"de": 2009,
+"ate": 2013,
+"cod": "6001549443",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "COROLLA",
+"de": 2009,
+"ate": 2014,
+"cod": "8533002030",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "COROLLA",
+"de": 2009,
+"ate": 2014,
+"cod": "8533002060",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "F150",
+"de": 2023,
+"ate": 2026,
+"cod": "GR2817664AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "F150",
+"de": 2023,
+"ate": 2026,
+"cod": "JL3Z17664A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "FUSION",
+"de": 2012,
+"ate": 2020,
+"cod": "GR2817664AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "FUSION",
+"de": 2012,
+"ate": 2020,
+"cod": "JL3Z17664A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "KA+",
+"de": 2019,
+"ate": 2021,
+"cod": "GR2817664AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "KA+",
+"de": 2019,
+"ate": 2021,
+"cod": "JL3Z17664A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "NEW FIESTA SEDAN",
+"de": 2010,
+"ate": 2018,
+"cod": "GR2817664AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "NEW FIESTA SEDAN",
+"de": 2010,
+"ate": 2018,
+"cod": "JL3Z17664A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "RANGER",
+"de": 2013,
+"ate": 2023,
+"cod": "GR2817664AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "RANGER",
+"de": 2013,
+"ate": 2023,
+"cod": "JL3Z17664A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "RANGER",
+"de": 2024,
+"ate": 2026,
+"cod": "GR2817664AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "RANGER",
+"de": 2024,
+"ate": 2026,
+"cod": "JL3Z17664A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "NISSAN",
+"modelo": "SENTRA",
+"de": 2020,
+"ate": 2024,
+"cod": "8450008573",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "LOGAN",
+"de": 2015,
+"ate": 2026,
+"cod": "286206215R",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "OROCH",
+"de": 2015,
+"ate": 2024,
+"cod": "286206215R",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "SANDERO (SEM ESGUICHO TRASEIRO)",
+"de": 2015,
+"ate": 2026,
+"cod": "286206215R",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "FOCUS SEDAN",
+"de": 2014,
+"ate": 2026,
+"cod": "1S7117K624DD",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "FOCUS SEDAN",
+"de": 2014,
+"ate": 2026,
+"cod": "CV6Z17664A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "FOCUS SEDAN",
+"de": 2009,
+"ate": 2013,
+"cod": "1S7117K624DD",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "FOCUS SEDAN",
+"de": 2009,
+"ate": 2013,
+"cod": "CV6Z17664A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "TRANSIT",
+"de": 2024,
+"ate": 2026,
+"cod": "1S7117K624DD",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "TRANSIT",
+"de": 2024,
+"ate": 2026,
+"cod": "CV6Z17664A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "RAV4 (ESGUICHO TRASEIRO)",
+"de": 1994,
+"ate": 2000,
+"cod": "85310-95103",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "RAV4 (ESGUICHO TRASEIRO)",
+"de": 1994,
+"ate": 2000,
+"cod": "8533035050",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "SW4 (ESGUICHO TRASEIRO)",
+"de": 1995,
+"ate": 2004,
+"cod": "85310-95103",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "SW4 (ESGUICHO TRASEIRO)",
+"de": 1995,
+"ate": 2004,
+"cod": "8533035050",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "IX35 (ESGUICHO TRASEIRO)",
+"de": 2010,
+"ate": 2022,
+"cod": "985102S100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "BESTA",
+"de": 1993,
+"ate": 2005,
+"cod": "9851034000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "BESTA",
+"de": 1993,
+"ate": 2005,
+"cod": "985102S100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "BONGO",
+"de": 2008,
+"ate": 2023,
+"cod": "9851034000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "BONGO",
+"de": 2008,
+"ate": 2023,
+"cod": "985102S100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "PICANTO (ESGUICHO TRASEIRO)",
+"de": 2012,
+"ate": 2015,
+"cod": "9851034000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "PICANTO (ESGUICHO TRASEIRO)",
+"de": 2012,
+"ate": 2015,
+"cod": "985102S100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "SPORTAGE (ESGUICHO TRASEIRO)",
+"de": 2011,
+"ate": 2016,
+"cod": "9851034000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "SPORTAGE (ESGUICHO TRASEIRO)",
+"de": 2011,
+"ate": 2016,
+"cod": "985102S100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHERY",
+"modelo": "CELER",
+"de": 2013,
+"ate": 2018,
+"cod": "A21-5207023",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHERY",
+"modelo": "CELER",
+"de": 2013,
+"ate": 2018,
+"cod": "CJR2123",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHERY",
+"modelo": "CIELO",
+"de": 2008,
+"ate": 2014,
+"cod": "A21-5207023",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHERY",
+"modelo": "CIELO",
+"de": 2008,
+"ate": 2014,
+"cod": "CJR2123",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHERY",
+"modelo": "FACE",
+"de": 2010,
+"ate": 2015,
+"cod": "A21-5207023",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHERY",
+"modelo": "FACE",
+"de": 2010,
+"ate": 2015,
+"cod": "CJR2123",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHERY",
+"modelo": "QQ NEW",
+"de": 2015,
+"ate": 2019,
+"cod": "A21-5207023",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHERY",
+"modelo": "QQ NEW",
+"de": 2015,
+"ate": 2019,
+"cod": "CJR2123",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "S10",
+"de": 2012,
+"ate": 2024,
+"cod": "94726354",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "2008",
+"de": 2008,
+"ate": 2015,
+"cod": "643475",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "2008",
+"de": 2008,
+"ate": 2015,
+"cod": "643492",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "208",
+"de": 2013,
+"ate": 2024,
+"cod": "643475",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "208",
+"de": 2013,
+"ate": 2024,
+"cod": "643492",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "3008",
+"de": 2011,
+"ate": 2016,
+"cod": "643475",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "3008",
+"de": 2011,
+"ate": 2016,
+"cod": "643492",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "307/307 SW",
+"de": 2002,
+"ate": 2012,
+"cod": "643475",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "307/307 SW",
+"de": 2002,
+"ate": 2012,
+"cod": "643492",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "308",
+"de": 2012,
+"ate": 2019,
+"cod": "643475",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "308",
+"de": 2012,
+"ate": 2019,
+"cod": "643492",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "CLIO III",
+"de": 2012,
+"ate": 2026,
+"cod": "7700428386",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "DUSTER",
+"de": 2011,
+"ate": 2015,
+"cod": "7700428386",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "GRAND SENIC",
+"de": 2007,
+"ate": 2010,
+"cod": "7700428386",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "MEGANE GRAND TOUR",
+"de": 2006,
+"ate": 2012,
+"cod": "7700428386",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "SANDERO",
+"de": 2007,
+"ate": 2014,
+"cod": "7700428386",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "AZERA",
+"de": 0,
+"ate": 0,
+"cod": "98102G000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "AZERA",
+"de": 0,
+"ate": 0,
+"cod": "985102M500",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "ELANTRA",
+"de": 0,
+"ate": 0,
+"cod": "98102G000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "ELANTRA",
+"de": 0,
+"ate": 0,
+"cod": "985102M500",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "H100",
+"de": 0,
+"ate": 0,
+"cod": "98102G000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "H100",
+"de": 0,
+"ate": 0,
+"cod": "985102M500",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "HB20S",
+"de": 0,
+"ate": 0,
+"cod": "98102G000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "HB20S",
+"de": 0,
+"ate": 0,
+"cod": "985102M500",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "HR",
+"de": 2005,
+"ate": 2022,
+"cod": "98102G000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "HR",
+"de": 2005,
+"ate": 2022,
+"cod": "985102M500",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "IX35 (ESGUICHO DIANTEIRO)",
+"de": 0,
+"ate": 0,
+"cod": "98102G000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "IX35 (ESGUICHO DIANTEIRO)",
+"de": 0,
+"ate": 0,
+"cod": "985102M500",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "SONATA",
+"de": 2005,
+"ate": 2014,
+"cod": "98102G000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "SONATA",
+"de": 2005,
+"ate": 2014,
+"cod": "985102M500",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "VELOSTER",
+"de": 0,
+"ate": 0,
+"cod": "98102G000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "VELOSTER",
+"de": 0,
+"ate": 0,
+"cod": "985102M500",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "BONGO",
+"de": 2024,
+"ate": 2026,
+"cod": "985102G000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "BONGO",
+"de": 2024,
+"ate": 2026,
+"cod": "985101C500",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "CADENZA",
+"de": 2011,
+"ate": 2016,
+"cod": "985102G000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "CADENZA",
+"de": 2011,
+"ate": 2016,
+"cod": "985101C500",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "CERATO",
+"de": 2008,
+"ate": 2019,
+"cod": "985102G000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "CERATO",
+"de": 2008,
+"ate": 2019,
+"cod": "985101C500",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "CERATO KOUP",
+"de": 2011,
+"ate": 2013,
+"cod": "985102G000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "CERATO KOUP",
+"de": 2011,
+"ate": 2013,
+"cod": "985101C500",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "MAGENTIS",
+"de": 2006,
+"ate": 2010,
+"cod": "985102G000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "MAGENTIS",
+"de": 2006,
+"ate": 2010,
+"cod": "985101C500",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "SORENTO",
+"de": 2011,
+"ate": 2013,
+"cod": "985102G000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "SORENTO",
+"de": 2011,
+"ate": 2013,
+"cod": "985101C500",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "CITY HATCHBACK",
+"de": 2022,
+"ate": 2026,
+"cod": "76806STKA01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "CITY HATCHBACK",
+"de": 2022,
+"ate": 2026,
+"cod": "76846TP6C01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "CR-V",
+"de": 2012,
+"ate": 2017,
+"cod": "76806STKA01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "CR-V",
+"de": 2012,
+"ate": 2017,
+"cod": "76846TP6C01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "HR-V",
+"de": 2023,
+"ate": 2026,
+"cod": "76806STKA01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "HR-V",
+"de": 2023,
+"ate": 2026,
+"cod": "76846TP6C01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "SOUL",
+"de": 2015,
+"ate": 2019,
+"cod": "98510B2000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "RAV 4",
+"de": 2012,
+"ate": 2018,
+"cod": "85330-42010",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "TRAILBLAZER",
+"de": 2013,
+"ate": 2024,
+"cod": "94763628",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "EDGE",
+"de": 2009,
+"ate": 2020,
+"cod": "DV6117664AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "EDGE",
+"de": 2009,
+"ate": 2020,
+"cod": "JL1Z17664A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "KA",
+"de": 2019,
+"ate": 2021,
+"cod": "DV6117664AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "KA",
+"de": 2019,
+"ate": 2021,
+"cod": "JL1Z17664A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "NEW FIESTA HATCH",
+"de": 2010,
+"ate": 2013,
+"cod": "DV6117664AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "NEW FIESTA HATCH",
+"de": 2010,
+"ate": 2013,
+"cod": "JL1Z17664A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "CIVIC",
+"de": 2017,
+"ate": 2021,
+"cod": "76806TEMM01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "WR-V",
+"de": 2018,
+"ate": 2020,
+"cod": "76806TEMM01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "WR-V (ESGUICHO TRASEIRO)",
+"de": 2018,
+"ate": 2020,
+"cod": "76806TEMM01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "CITY",
+"de": 2015,
+"ate": 2021,
+"cod": "76806T9DK01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "CITY",
+"de": 2015,
+"ate": 2021,
+"cod": "768069TXKK01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "WR-V",
+"de": 2021,
+"ate": 2026,
+"cod": "76806T9DK01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "WR-V",
+"de": 2021,
+"ate": 2026,
+"cod": "768069TXKK01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "WR-V (ESGUICHO TRASEIRO)",
+"de": 2021,
+"ate": 2026,
+"cod": "76806T9DK01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "WR-V (ESGUICHO TRASEIRO)",
+"de": 2021,
+"ate": 2026,
+"cod": "768069TXKK01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "CR-V",
+"de": 2007,
+"ate": 2011,
+"cod": "76806SMAJ02",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "CR-V",
+"de": 2007,
+"ate": 2011,
+"cod": "76846TA0A06",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "MITSUBISHI",
+"modelo": "ASX",
+"de": 2010,
+"ate": 2022,
+"cod": "8260A217",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "MITSUBISHI",
+"modelo": "OUTLANDER",
+"de": 2014,
+"ate": 2022,
+"cod": "8260A217",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "CR-V",
+"de": 2018,
+"ate": 2021,
+"cod": "76806TLAC01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "ZR-V",
+"de": 2024,
+"ate": 2026,
+"cod": "76806TLAC01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "COROLLA CROSS",
+"de": 2021,
+"ate": 2024,
+"cod": "85330-0K050",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "COROLLA CROSS",
+"de": 2021,
+"ate": 2024,
+"cod": "8533047100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "HILUX SW4",
+"de": 2016,
+"ate": 2026,
+"cod": "85330-0K050",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "HILUX SW4",
+"de": 2016,
+"ate": 2026,
+"cod": "8533047100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "PRIUS",
+"de": 2016,
+"ate": 2021,
+"cod": "85330-0K050",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "PRIUS",
+"de": 2016,
+"ate": 2021,
+"cod": "8533047100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "RAV 4",
+"de": 2018,
+"ate": 2026,
+"cod": "85330-0K050",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "RAV 4",
+"de": 2018,
+"ate": 2026,
+"cod": "8533047100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "RAV 4",
+"de": 2019,
+"ate": 2026,
+"cod": "85330-0K050",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "RAV 4",
+"de": 2019,
+"ate": 2026,
+"cod": "8533047100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "YARIS HATCH",
+"de": 2018,
+"ate": 2026,
+"cod": "85330-0K050",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "YARIS HATCH",
+"de": 2018,
+"ate": 2026,
+"cod": "8533047100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "ACCORD",
+"de": 2008,
+"ate": 2012,
+"cod": "76846TA0A02",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "CITY",
+"de": 2009,
+"ate": 2014,
+"cod": "76846TA0A02",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "CIVIC",
+"de": 2012,
+"ate": 2016,
+"cod": "76846TA0A02",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "FIT",
+"de": 2018,
+"ate": 2021,
+"cod": "76846TA0A02",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "FIT (ESGUICHO TRASEIRO)",
+"de": 2018,
+"ate": 2021,
+"cod": "76846TA0A02",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "NISSAN",
+"modelo": "GRAND LIVINA",
+"de": 2009,
+"ate": 2014,
+"cod": "28920EL00A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "NISSAN",
+"modelo": "GRAND LIVINA",
+"de": 2009,
+"ate": 2014,
+"cod": "28920AZ60A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "NISSAN",
+"modelo": "KICKS",
+"de": 2017,
+"ate": 2024,
+"cod": "28920EL00A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "NISSAN",
+"modelo": "KICKS",
+"de": 2017,
+"ate": 2024,
+"cod": "28920AZ60A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "NISSAN",
+"modelo": "LIVINA",
+"de": 2009,
+"ate": 2014,
+"cod": "28920EL00A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "NISSAN",
+"modelo": "LIVINA",
+"de": 2009,
+"ate": 2014,
+"cod": "28920AZ60A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "NISSAN",
+"modelo": "TIIDA",
+"de": 2007,
+"ate": 2017,
+"cod": "28920EL00A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "NISSAN",
+"modelo": "TIIDA",
+"de": 2007,
+"ate": 2017,
+"cod": "28920AZ60A",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "MASTER",
+"de": 2014,
+"ate": 2024,
+"cod": "286205987R",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "COROLLA",
+"de": 2003,
+"ate": 2008,
+"cod": "8533002010",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "ECOSPORT",
+"de": 2003,
+"ate": 2017,
+"cod": "93BB17K624BA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "ESCORT",
+"de": 1997,
+"ate": 2002,
+"cod": "93BB17K624BA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "FIESTA",
+"de": 1995,
+"ate": 2014,
+"cod": "93BB17K624BA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "FOCUS HATCH",
+"de": 2001,
+"ate": 2009,
+"cod": "93BB17K624BA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "KA",
+"de": 1997,
+"ate": 2013,
+"cod": "93BB17K624BA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "106",
+"de": 1991,
+"ate": 2003,
+"cod": "643460",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "206",
+"de": 1999,
+"ate": 2009,
+"cod": "643460",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "207",
+"de": 2008,
+"ate": 2014,
+"cod": "643460",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "306",
+"de": 1994,
+"ate": 2001,
+"cod": "643460",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "406",
+"de": 1995,
+"ate": 2004,
+"cod": "643460",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "806",
+"de": 1994,
+"ate": 2002,
+"cod": "643460",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "KA",
+"de": 2014,
+"ate": 2018,
+"cod": "E3B517664",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "FOCUS HATCH",
+"de": 2014,
+"ate": 2026,
+"cod": "1S7117K624FE",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "FOCUS HATCH",
+"de": 2014,
+"ate": 2026,
+"cod": "CV6Z17664B",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "FOCUS HATCH",
+"de": 2008,
+"ate": 2013,
+"cod": "1S7117K624FE",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "FOCUS HATCH",
+"de": 2008,
+"ate": 2013,
+"cod": "CV6Z17664B",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "CRONOS",
+"de": 2018,
+"ate": 2024,
+"cod": "52027084",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "CRONOS",
+"de": 2018,
+"ate": 2024,
+"cod": "51820607",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "DUCATO",
+"de": 2018,
+"ate": 2026,
+"cod": "52027084",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "DUCATO",
+"de": 2018,
+"ate": 2026,
+"cod": "51820607",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "FASTBACK",
+"de": 2023,
+"ate": 2026,
+"cod": "52027084",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "FASTBACK",
+"de": 2023,
+"ate": 2026,
+"cod": "51820607",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "LINEA",
+"de": 2009,
+"ate": 2016,
+"cod": "52027084",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "LINEA",
+"de": 2009,
+"ate": 2016,
+"cod": "51820607",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "TORO",
+"de": 2016,
+"ate": 2024,
+"cod": "52027084",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FIAT",
+"modelo": "TORO",
+"de": 2016,
+"ate": 2024,
+"cod": "51820607",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "ASTRA SEDAN",
+"de": 2003,
+"ate": 2006,
+"cod": "93338577",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "ASTRA SEDAN",
+"de": 2003,
+"ate": 2006,
+"cod": "90585761",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "CORSA HATCH (SEM ESGUICHO TRASEIRO)",
+"de": 2002,
+"ate": 2012,
+"cod": "93338577",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "CORSA HATCH (SEM ESGUICHO TRASEIRO)",
+"de": 2002,
+"ate": 2012,
+"cod": "90585761",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "CORSA SEDAN",
+"de": 2002,
+"ate": 2012,
+"cod": "93338577",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "CORSA SEDAN",
+"de": 2002,
+"ate": 2012,
+"cod": "90585761",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "MONTANA",
+"de": 2004,
+"ate": 2010,
+"cod": "93338577",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "MONTANA",
+"de": 2004,
+"ate": 2010,
+"cod": "90585761",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "VECTRA",
+"de": 2006,
+"ate": 2011,
+"cod": "93338577",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "VECTRA",
+"de": 2006,
+"ate": 2011,
+"cod": "90585761",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "PEUGEOT",
+"modelo": "BOXER",
+"de": 2018,
+"ate": 2026,
+"cod": "1637941580",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "CRETA",
+"de": 2017,
+"ate": 2023,
+"cod": "98510M4000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "CRETA",
+"de": 2017,
+"ate": 2023,
+"cod": "985102V100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "GRAND SANTA FÉ",
+"de": 2013,
+"ate": 2016,
+"cod": "98510M4000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "GRAND SANTA FÉ",
+"de": 2013,
+"ate": 2016,
+"cod": "985102V100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "NEW CRETA",
+"de": 2022,
+"ate": 2024,
+"cod": "98510M4000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "NEW CRETA",
+"de": 2022,
+"ate": 2024,
+"cod": "985102V100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "SANTA FÉ",
+"de": 2016,
+"ate": 2020,
+"cod": "98510M4000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "SANTA FÉ",
+"de": 2016,
+"ate": 2020,
+"cod": "985102V100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "CARNIVAL",
+"de": 2021,
+"ate": 2022,
+"cod": "985102W500",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "CARNIVAL",
+"de": 2021,
+"ate": 2022,
+"cod": "98510M4000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "NIRO",
+"de": 2023,
+"ate": 2026,
+"cod": "985102W500",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "NIRO",
+"de": 2023,
+"ate": 2026,
+"cod": "98510M4000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "RIO",
+"de": 2020,
+"ate": 2026,
+"cod": "985102W500",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "RIO",
+"de": 2020,
+"ate": 2026,
+"cod": "98510M4000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "SPORTAGE",
+"de": 2017,
+"ate": 2022,
+"cod": "985102W500",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "SPORTAGE",
+"de": 2017,
+"ate": 2022,
+"cod": "98510M4000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "STONIC",
+"de": 2021,
+"ate": 2026,
+"cod": "985102W500",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "STONIC",
+"de": 2021,
+"ate": 2026,
+"cod": "98510M4000",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "I30",
+"de": 2009,
+"ate": 2026,
+"cod": "985101F100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "I30",
+"de": 2009,
+"ate": 2026,
+"cod": "985102C100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "KONA",
+"de": 0,
+"ate": 0,
+"cod": "985101F100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "KONA",
+"de": 0,
+"ate": 0,
+"cod": "985102C100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "NEXO",
+"de": 0,
+"ate": 0,
+"cod": "985101F100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "NEXO",
+"de": 0,
+"ate": 0,
+"cod": "985102C100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "TUCSON",
+"de": 2004,
+"ate": 2019,
+"cod": "985101F100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "TUCSON",
+"de": 2004,
+"ate": 2019,
+"cod": "985102C100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "VERACRUZ",
+"de": 2007,
+"ate": 2012,
+"cod": "985101F100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HYUNDAI",
+"modelo": "VERACRUZ",
+"de": 2007,
+"ate": 2012,
+"cod": "985102C100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "CARNIVAL",
+"de": 2006,
+"ate": 2015,
+"cod": "985101F100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "CARNIVAL",
+"de": 2006,
+"ate": 2015,
+"cod": "985102C100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "PICANTO",
+"de": 2016,
+"ate": 2017,
+"cod": "985101F100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "PICANTO",
+"de": 2016,
+"ate": 2017,
+"cod": "985102C100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "PICANTO",
+"de": 2006,
+"ate": 2011,
+"cod": "985101F100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "PICANTO",
+"de": 2006,
+"ate": 2011,
+"cod": "985102C100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "SPORTAGE",
+"de": 2005,
+"ate": 2010,
+"cod": "985101F100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "KIA MOTORS",
+"modelo": "SPORTAGE",
+"de": 2005,
+"ate": 2010,
+"cod": "985102C100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "CIVIC",
+"de": 2001,
+"ate": 2012,
+"cod": "76806S1LM01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "FIT",
+"de": 2004,
+"ate": 2008,
+"cod": "76806S1LM01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "FIT (ESGUICHO TRASEIRO)",
+"de": 2004,
+"ate": 2008,
+"cod": "76806S1LM01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "CAPTUR",
+"de": 2017,
+"ate": 2026,
+"cod": "286207825R",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "DUSTER",
+"de": 2015,
+"ate": 2023,
+"cod": "286207825R",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "KWID",
+"de": 2017,
+"ate": 2026,
+"cod": "286207825R",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "SANDERO",
+"de": 2014,
+"ate": 2026,
+"cod": "286207825R",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "RENAULT",
+"modelo": "STEPWAY",
+"de": 2020,
+"ate": 2024,
+"cod": "286207825R",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "FORD",
+"modelo": "FUSION",
+"de": 2006,
+"ate": 2012,
+"cod": "6E53-17664-AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "ACCORD",
+"de": 2013,
+"ate": 2017,
+"cod": "76846TA5A01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "HONDA",
+"modelo": "NEW CITY",
+"de": 2022,
+"ate": 2026,
+"cod": "76846TA5A01",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "CAMRY",
+"de": 2012,
+"ate": 2017,
+"cod": "8533047010",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "CAMRY",
+"de": 2012,
+"ate": 2017,
+"cod": "853300D100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "ETIOS HATCH",
+"de": 2019,
+"ate": 2026,
+"cod": "8533047010",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "ETIOS HATCH",
+"de": 2019,
+"ate": 2026,
+"cod": "853300D100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "ETIOS SEDAN",
+"de": 2019,
+"ate": 2026,
+"cod": "8533047010",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "ETIOS SEDAN",
+"de": 2019,
+"ate": 2026,
+"cod": "853300D100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "HILUX",
+"de": 2003,
+"ate": 2015,
+"cod": "8533047010",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "HILUX",
+"de": 2003,
+"ate": 2015,
+"cod": "853300D100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "HILUX SW4",
+"de": 2003,
+"ate": 2015,
+"cod": "8533047010",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "HILUX SW4",
+"de": 2003,
+"ate": 2015,
+"cod": "853300D100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "PRIUS",
+"de": 2012,
+"ate": 2015,
+"cod": "8533047010",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "PRIUS",
+"de": 2012,
+"ate": 2015,
+"cod": "853300D100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "RAV4",
+"de": 2006,
+"ate": 2012,
+"cod": "8533047010",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "TOYOTA",
+"modelo": "RAV4",
+"de": 2006,
+"ate": 2012,
+"cod": "853300D100",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "A1",
+"de": 2011,
+"ate": 2018,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "A3 HATCH",
+"de": 1997,
+"ate": 2012,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "A3 SPORTBACK",
+"de": 2012,
+"ate": 2024,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "A4 AVANT",
+"de": 2003,
+"ate": 2019,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "A6 AVANT",
+"de": 2002,
+"ate": 2014,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "A6 AVANT",
+"de": 2022,
+"ate": 2024,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "Q3",
+"de": 2013,
+"ate": 2024,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "Q5",
+"de": 2013,
+"ate": 2024,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "Q7",
+"de": 2015,
+"ate": 2024,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "Q8",
+"de": 2017,
+"ate": 2024,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "RS3 SPORTBACK",
+"de": 2012,
+"ate": 2018,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "RS4 AVANT",
+"de": 2013,
+"ate": 2022,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "RS6 AVANT",
+"de": 2010,
+"ate": 2024,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "S3 HATCHBACK",
+"de": 1999,
+"ate": 2016,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "AUDI",
+"modelo": "S4 AVANT",
+"de": 2004,
+"ate": 2014,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "CRUZE HATCH",
+"de": 2011,
+"ate": 2023,
+"cod": "13349273",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "CRUZE HATCH",
+"de": 2011,
+"ate": 2023,
+"cod": "13250357",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "CRUZE SPORT",
+"de": 2012,
+"ate": 2023,
+"cod": "13349273",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "CRUZE SPORT",
+"de": 2012,
+"ate": 2023,
+"cod": "13250357",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "ONIX",
+"de": 2013,
+"ate": 2025,
+"cod": "13349273",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "ONIX",
+"de": 2013,
+"ate": 2025,
+"cod": "13250357",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "ONIX JOY",
+"de": 2020,
+"ate": 2021,
+"cod": "13349273",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "ONIX JOY",
+"de": 2020,
+"ate": 2021,
+"cod": "13250357",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "SONIC",
+"de": 2012,
+"ate": 2014,
+"cod": "13349273",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "SONIC",
+"de": 2012,
+"ate": 2014,
+"cod": "13250357",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "SPIN",
+"de": 2012,
+"ate": 2024,
+"cod": "13349273",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "SPIN",
+"de": 2012,
+"ate": 2024,
+"cod": "13250357",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "TRACKER",
+"de": 2014,
+"ate": 2025,
+"cod": "13349273",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "CHEVROLET",
+"modelo": "TRACKER",
+"de": 2014,
+"ate": 2025,
+"cod": "13250357",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "JEEP",
+"modelo": "COMMANDER",
+"de": 2022,
+"ate": 2026,
+"cod": "68310928AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "JEEP",
+"modelo": "COMPASS",
+"de": 2012,
+"ate": 2026,
+"cod": "68310928AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "JEEP",
+"modelo": "LIBERTY",
+"de": 2006,
+"ate": 2017,
+"cod": "68310928AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "JEEP",
+"modelo": "PATRIOT",
+"de": 2002,
+"ate": 2013,
+"cod": "68310928AA",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "MITSUBISHI",
+"modelo": "OUTLANDER",
+"de": 2008,
+"ate": 2013,
+"cod": "MN182397",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "CROSSFOX",
+"de": 2004,
+"ate": 2026,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "FOX",
+"de": 2003,
+"ate": 2026,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G5",
+"de": 2008,
+"ate": 2012,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G6",
+"de": 2012,
+"ate": 2016,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G7",
+"de": 2016,
+"ate": 2018,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G8",
+"de": 2019,
+"ate": 2023,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "GOLF",
+"de": 1999,
+"ate": 2019,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "GOLF VARIANT",
+"de": 2014,
+"ate": 2018,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "JETTA VARIANT",
+"de": 2008,
+"ate": 2013,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "NIVUS",
+"de": 2020,
+"ate": 2026,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "PASSAT VARIANT",
+"de": 2006,
+"ate": 2015,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "POLO",
+"de": 2018,
+"ate": 2026,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "POLO HATCH",
+"de": 2003,
+"ate": 2015,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "SPACEFOX",
+"de": 2003,
+"ate": 2019,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "T-CROSS",
+"de": 2018,
+"ate": 2026,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "TAOS",
+"de": 2022,
+"ate": 2026,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "TOUAREG",
+"de": 2006,
+"ate": 2018,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "UP",
+"de": 2014,
+"ate": 2021,
+"cod": "1K6955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "SCANIA",
+"modelo": "NTG SÉRIE 6",
+"de": 2019,
+"ate": 2026,
+"cod": "1789631",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "SCANIA",
+"modelo": "SÉRIE 5",
+"de": 2008,
+"ate": 2018,
+"cod": "1789631",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLVO",
+"modelo": "FH NOVO",
+"de": 2015,
+"ate": 2026,
+"cod": "84081002",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "IVECO",
+"modelo": "CAVALLINO",
+"de": 1998,
+"ate": 2012,
+"cod": "500304249",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "IVECO",
+"modelo": "CURSOR",
+"de": 2009,
+"ate": 2012,
+"cod": "500304249",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "IVECO",
+"modelo": "EURO TRAKKER",
+"de": 1997,
+"ate": 2008,
+"cod": "500304249",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "IVECO",
+"modelo": "EUROCARGO",
+"de": 1998,
+"ate": 2012,
+"cod": "500304249",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "IVECO",
+"modelo": "FIRE",
+"de": 1998,
+"ate": 2012,
+"cod": "500304249",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "IVECO",
+"modelo": "HI ROAD",
+"de": 2019,
+"ate": 2024,
+"cod": "500304249",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "IVECO",
+"modelo": "HI WAY",
+"de": 2013,
+"ate": 2023,
+"cod": "500304249",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "IVECO",
+"modelo": "POWERSTAR",
+"de": 2001,
+"ate": 2004,
+"cod": "500304249",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "IVECO",
+"modelo": "STAR",
+"de": 1998,
+"ate": 2012,
+"cod": "500304249",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "IVECO",
+"modelo": "STRALIS",
+"de": 2004,
+"ate": 2010,
+"cod": "500304249",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "IVECO",
+"modelo": "STRALIS",
+"de": 2011,
+"ate": 2026,
+"cod": "500304249",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "IVECO",
+"modelo": "TECH",
+"de": 1998,
+"ate": 2006,
+"cod": "500304249",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "IVECO",
+"modelo": "TECTOR",
+"de": 2009,
+"ate": 2023,
+"cod": "500304249",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "IVECO",
+"modelo": "TRAKKER",
+"de": 2008,
+"ate": 2017,
+"cod": "500304249",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "MAN",
+"modelo": "TGX",
+"de": 2011,
+"ate": 2021,
+"cod": "2V5955651",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "SCANIA",
+"modelo": "NTG SÉRIE 6",
+"de": 2019,
+"ate": 2026,
+"cod": "1722690",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "SCANIA",
+"modelo": "NTG SÉRIE 6",
+"de": 2019,
+"ate": 2026,
+"cod": "3054425",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "SCANIA",
+"modelo": "SÉRIE 5 COM ESGUICHO",
+"de": 2007,
+"ate": 2019,
+"cod": "1722690",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "SCANIA",
+"modelo": "SÉRIE 5 COM ESGUICHO",
+"de": 2007,
+"ate": 2019,
+"cod": "3054425",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "SCANIA",
+"modelo": "SÉRIE 5 P/G/R",
+"de": 2007,
+"ate": 2019,
+"cod": "1722690",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "SCANIA",
+"modelo": "SÉRIE 5 P/G/R",
+"de": 2007,
+"ate": 2019,
+"cod": "3054425",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "SCANIA",
+"modelo": "XT",
+"de": 2019,
+"ate": 2026,
+"cod": "1722690",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "SCANIA",
+"modelo": "XT",
+"de": 2019,
+"ate": 2026,
+"cod": "3054425",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "SCANIA",
+"modelo": "114",
+"de": 1998,
+"ate": 2007,
+"cod": "1548504",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "SCANIA",
+"modelo": "124",
+"de": 1998,
+"ate": 2007,
+"cod": "1548504",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "SCANIA",
+"modelo": "164",
+"de": 1998,
+"ate": 2007,
+"cod": "1548504",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "SCANIA",
+"modelo": "94",
+"de": 1998,
+"ate": 2007,
+"cod": "1548504",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "SCANIA",
+"modelo": "SÉRIE 4 P/G/T/R",
+"de": 1998,
+"ate": 2007,
+"cod": "1548504",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLVO",
+"modelo": "VM",
+"de": 2003,
+"ate": 2026,
+"cod": "20538410",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLVO",
+"modelo": "FH",
+"de": 1994,
+"ate": 2014,
+"cod": "3980681",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLVO",
+"modelo": "FH",
+"de": 1994,
+"ate": 2014,
+"cod": "8189171",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLVO",
+"modelo": "FM10",
+"de": 2000,
+"ate": 2006,
+"cod": "3980681",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLVO",
+"modelo": "FM10",
+"de": 2000,
+"ate": 2006,
+"cod": "8189171",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLVO",
+"modelo": "FM12",
+"de": 2006,
+"ate": 2019,
+"cod": "3980681",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLVO",
+"modelo": "FM12",
+"de": 2006,
+"ate": 2019,
+"cod": "8189171",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLVO",
+"modelo": "FMX",
+"de": 2010,
+"ate": 2019,
+"cod": "3980681",
+"obs": ""
+},
+{
+"peca": "bomba-limp",
+"marca": "VOLVO",
+"modelo": "FMX",
+"de": 2010,
+"ate": 2019,
+"cod": "8189171",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "NTG SÉRIE 6",
+"de": 2019,
+"ate": 2026,
+"cod": "2617209",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "XT",
+"de": 2019,
+"ate": 2026,
+"cod": "2617209",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "NTG SÉRIE 6",
+"de": 2019,
+"ate": 2026,
+"cod": "2617207",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "XT",
+"de": 2019,
+"ate": 2026,
+"cod": "2617207",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "VOLVO",
+"modelo": "FH NOVO",
+"de": 2015,
+"ate": 2026,
+"cod": "82485664",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "ATEGO",
+"de": 2006,
+"ate": 2026,
+"cod": "95882000144",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "AXOR",
+"de": 2006,
+"ate": 2026,
+"cod": "95882000144",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "FORD",
+"modelo": "CARGO",
+"de": 1985,
+"ate": 2005,
+"cod": "XC4517B589AB",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "FORD",
+"modelo": "CARGO",
+"de": 1985,
+"ate": 2005,
+"cod": "TNA955409",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "FORD",
+"modelo": "CARGO",
+"de": 2006,
+"ate": 2011,
+"cod": "XC4517B589AB",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "FORD",
+"modelo": "CARGO",
+"de": 2006,
+"ate": 2011,
+"cod": "TNA955409",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "VOLVO",
+"modelo": "FH",
+"de": 1994,
+"ate": 2014,
+"cod": "8189632",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "VOLVO",
+"modelo": "FM10",
+"de": 2000,
+"ate": 2006,
+"cod": "8189632",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "VOLVO",
+"modelo": "FM12",
+"de": 2006,
+"ate": 2019,
+"cod": "8189632",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "VOLVO",
+"modelo": "FMX",
+"de": 2010,
+"ate": 2019,
+"cod": "8189632",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "114",
+"de": 1998,
+"ate": 2007,
+"cod": "1380034",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "114",
+"de": 1998,
+"ate": 2007,
+"cod": "1510660",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "124",
+"de": 1998,
+"ate": 2007,
+"cod": "1380034",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "124",
+"de": 1998,
+"ate": 2007,
+"cod": "1510660",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "164",
+"de": 1998,
+"ate": 2007,
+"cod": "1380034",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "164",
+"de": 1998,
+"ate": 2007,
+"cod": "1510660",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "94",
+"de": 1998,
+"ate": 2007,
+"cod": "1380034",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "94",
+"de": 1998,
+"ate": 2007,
+"cod": "1510660",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "SÉRIE 4 P/G/T/R",
+"de": 1998,
+"ate": 2007,
+"cod": "1380034",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "SÉRIE 4 P/G/T/R",
+"de": 1998,
+"ate": 2007,
+"cod": "1510660",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "SÉRIE 5 COM ESGUICHO",
+"de": 2007,
+"ate": 2019,
+"cod": "1380034",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "SÉRIE 5 COM ESGUICHO",
+"de": 2007,
+"ate": 2019,
+"cod": "1510660",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "SÉRIE 5 P/G/R",
+"de": 2007,
+"ate": 2019,
+"cod": "1380034",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "SÉRIE 5 P/G/R",
+"de": 2007,
+"ate": 2019,
+"cod": "1510660",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "DELIVERY",
+"de": 2000,
+"ate": 2017,
+"cod": "2RG955409",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "TITAN TRACTOR",
+"de": 2002,
+"ate": 2005,
+"cod": "2RG955409",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "WORKER",
+"de": 2000,
+"ate": 2017,
+"cod": "2RG955409",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "CONSTELLATION",
+"de": 2006,
+"ate": 2026,
+"cod": "2R2955409",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "DELIVERY",
+"de": 2018,
+"ate": 2026,
+"cod": "23B955409A",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "ATRON",
+"de": 2012,
+"ate": 2021,
+"cod": "6948200144",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "SÉRIE L",
+"de": 2001,
+"ate": 2026,
+"cod": "6948200144",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "SÉRIE LA",
+"de": 2001,
+"ate": 2026,
+"cod": "6948200144",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "SÉRIE LAK",
+"de": 2001,
+"ate": 2026,
+"cod": "6948200144",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "SÉRIE LB",
+"de": 2001,
+"ate": 2026,
+"cod": "6948200144",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "SÉRIE LK",
+"de": 2001,
+"ate": 2026,
+"cod": "6948200144",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "SÉRIE LS",
+"de": 2001,
+"ate": 2026,
+"cod": "6948200144",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "1938 S",
+"de": 1938,
+"ate": 1998,
+"cod": "A0018203744",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "1944 S",
+"de": 1944,
+"ate": 1998,
+"cod": "A0018203744",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "ATEGO",
+"de": 2004,
+"ate": 2006,
+"cod": "A0018203744",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "AXOR",
+"de": 2004,
+"ate": 2006,
+"cod": "A0018203744",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "IVECO",
+"modelo": "CAVALLINO",
+"de": 1998,
+"ate": 2012,
+"cod": "500305927",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "IVECO",
+"modelo": "CURSOR",
+"de": 1998,
+"ate": 2012,
+"cod": "500305927",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "IVECO",
+"modelo": "EUROCARGO",
+"de": 2004,
+"ate": 2012,
+"cod": "500305927",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "IVECO",
+"modelo": "FIRE",
+"de": 1998,
+"ate": 2012,
+"cod": "500305927",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "IVECO",
+"modelo": "STAR",
+"de": 1998,
+"ate": 2012,
+"cod": "500305927",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "IVECO",
+"modelo": "STRALIS",
+"de": 2004,
+"ate": 2010,
+"cod": "500305927",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "IVECO",
+"modelo": "TECH",
+"de": 1998,
+"ate": 2012,
+"cod": "500305927",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "IVECO",
+"modelo": "TECTOR",
+"de": 2004,
+"ate": 2010,
+"cod": "500305927",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "IVECO",
+"modelo": "TRAKKER",
+"de": 2008,
+"ate": 2017,
+"cod": "500305927",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "FORD",
+"modelo": "CARGO",
+"de": 2011,
+"ate": 2026,
+"cod": "BH0X17526AA",
+"obs": "LD"
+},
+{
+"peca": "braco-limp",
+"marca": "FORD",
+"modelo": "CARGO",
+"de": 2011,
+"ate": 2026,
+"cod": "BH0X17526BA",
+"obs": "LE"
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "1114",
+"de": 1988,
+"ate": 2026,
+"cod": "A6888247028",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "709",
+"de": 1988,
+"ate": 2026,
+"cod": "A6888247028",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "710",
+"de": 1988,
+"ate": 2026,
+"cod": "A6888247028",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "711",
+"de": 1988,
+"ate": 2026,
+"cod": "A6888247028",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "712C",
+"de": 1988,
+"ate": 2026,
+"cod": "A6888247028",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "912",
+"de": 1988,
+"ate": 2026,
+"cod": "A6888247028",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "914",
+"de": 1988,
+"ate": 2026,
+"cod": "A6888247028",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "914C",
+"de": 1988,
+"ate": 2026,
+"cod": "A6888247028",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "ATRON LINHA C",
+"de": 2012,
+"ate": 2016,
+"cod": "A6888247028",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "CARA CHATA",
+"de": 1988,
+"ate": 2011,
+"cod": "A6888247028",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "SÉRIE L",
+"de": 1988,
+"ate": 2000,
+"cod": "A6888247028",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "IVECO",
+"modelo": "HI WAY",
+"de": 2014,
+"ate": 2022,
+"cod": "504287761",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "IVECO",
+"modelo": "S-WAY",
+"de": 2022,
+"ate": 2026,
+"cod": "504287761",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "IVECO",
+"modelo": "STRALIS",
+"de": 2011,
+"ate": 2026,
+"cod": "504287761",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "IVECO",
+"modelo": "TECTOR",
+"de": 2011,
+"ate": 2026,
+"cod": "504287761",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "DAF",
+"modelo": "XF",
+"de": 2013,
+"ate": 2024,
+"cod": "1238778",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "DAF",
+"modelo": "XF105",
+"de": 2013,
+"ate": 2019,
+"cod": "1238778",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "VOLVO",
+"modelo": "VM",
+"de": 2003,
+"ate": 2026,
+"cod": "20537657",
+"obs": "LE"
+},
+{
+"peca": "braco-limp",
+"marca": "VOLVO",
+"modelo": "VM",
+"de": 2003,
+"ate": 2026,
+"cod": "688022",
+"obs": "LE"
+},
+{
+"peca": "braco-limp",
+"marca": "VOLVO",
+"modelo": "VM",
+"de": 2003,
+"ate": 2026,
+"cod": "20537658",
+"obs": "LD"
+},
+{
+"peca": "braco-limp",
+"marca": "VOLVO",
+"modelo": "VM",
+"de": 2003,
+"ate": 2026,
+"cod": "688023",
+"obs": "LD"
+},
+{
+"peca": "braco-limp",
+"marca": "VOLKSWAGEN",
+"modelo": "CAMINHÕES",
+"de": 1992,
+"ate": 1999,
+"cod": "TJG955409",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "IVECO",
+"modelo": "DAILY",
+"de": 2007,
+"ate": 2020,
+"cod": "5801353939 Y",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "IVECO",
+"modelo": "DAILY",
+"de": 2007,
+"ate": 2020,
+"cod": "5801353939 X",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "SPRINTER",
+"de": 2019,
+"ate": 2026,
+"cod": "A9108203200",
+"obs": "LE"
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "SPRINTER",
+"de": 2019,
+"ate": 2026,
+"cod": "A9108203300",
+"obs": "LD"
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "SPRINTER",
+"de": 1995,
+"ate": 2012,
+"cod": "A9018200044",
+"obs": "LE"
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "SPRINTER",
+"de": 1995,
+"ate": 2012,
+"cod": "A9018200144",
+"obs": "LD"
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "P 93H",
+"de": 1992,
+"ate": 1997,
+"cod": "1674341",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "SÉRIE 3 113",
+"de": 1992,
+"ate": 1997,
+"cod": "1674341",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "1113",
+"de": 1976,
+"ate": 1988,
+"cod": "3448247428",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "1519",
+"de": 1976,
+"ate": 1988,
+"cod": "3448247428",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "IVECO",
+"modelo": "DAILY",
+"de": 2021,
+"ate": 2026,
+"cod": "5801607101",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "PEUGEOT",
+"modelo": "BOXER",
+"de": 1997,
+"ate": 2005,
+"cod": "1328632080",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "PEUGEOT",
+"modelo": "BOXER",
+"de": 2006,
+"ate": 2017,
+"cod": "1328423080",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "PEUGEOT",
+"modelo": "BOXER",
+"de": 2006,
+"ate": 2017,
+"cod": "6429V3",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "FIAT",
+"modelo": "DUCATO",
+"de": 2018,
+"ate": 2022,
+"cod": "68159680AC",
+"obs": "LE"
+},
+{
+"peca": "braco-limp",
+"marca": "FIAT",
+"modelo": "DUCATO",
+"de": 2018,
+"ate": 2022,
+"cod": "68159679AE",
+"obs": "LD"
+},
+{
+"peca": "braco-limp",
+"marca": "MERCEDES BENZ",
+"modelo": "ACTROS",
+"de": 2010,
+"ate": 2021,
+"cod": "A9418200944",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "111",
+"de": 1975,
+"ate": 1981,
+"cod": "530363",
+"obs": "LE"
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "111",
+"de": 1975,
+"ate": 1981,
+"cod": "530364",
+"obs": "LD"
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "142",
+"de": 1981,
+"ate": 1990,
+"cod": "537371",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "SÉRIE 2",
+"de": 1981,
+"ate": 1990,
+"cod": "537371",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "SCANIA",
+"modelo": "SÉRIE 2 112",
+"de": 1981,
+"ate": 1990,
+"cod": "537371",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "HYUNDAI",
+"modelo": "HR",
+"de": 2005,
+"ate": 2021,
+"cod": "983104F000",
+"obs": "LE"
+},
+{
+"peca": "braco-limp",
+"marca": "HYUNDAI",
+"modelo": "HR",
+"de": 2005,
+"ate": 2021,
+"cod": "983204F000",
+"obs": "LD"
+},
+{
+"peca": "braco-limp",
+"marca": "KIA MOTORS",
+"modelo": "BONGO",
+"de": 2006,
+"ate": 2026,
+"cod": "983104E000",
+"obs": "LE"
+},
+{
+"peca": "braco-limp",
+"marca": "KIA MOTORS",
+"modelo": "BONGO",
+"de": 2006,
+"ate": 2026,
+"cod": "983204E000",
+"obs": "LD"
+},
+{
+"peca": "braco-limp",
+"marca": "DAF",
+"modelo": "XF",
+"de": 2024,
+"ate": 2026,
+"cod": "2206303",
+"obs": ""
+},
+{
+"peca": "braco-limp",
+"marca": "FIAT",
+"modelo": "DUCATO",
+"de": 2023,
+"ate": 2026,
+"cod": "1340684080",
+"obs": "LE"
+},
+{
+"peca": "braco-limp",
+"marca": "PEUGEOT",
+"modelo": "BOXER",
+"de": 2018,
+"ate": 2026,
+"cod": "1340684080",
+"obs": "LE"
+},
+{
+"peca": "braco-limp",
+"marca": "FIAT",
+"modelo": "DUCATO",
+"de": 2023,
+"ate": 2026,
+"cod": "1343899080",
+"obs": "LD"
+},
+{
+"peca": "braco-limp",
+"marca": "PEUGEOT",
+"modelo": "BOXER",
+"de": 2018,
+"ate": 2026,
+"cod": "1343899080",
+"obs": "LD"
+},
+{
+"peca": "galhada",
+"marca": "VOLVO",
+"modelo": "FH",
+"de": 1994,
+"ate": 2014,
+"cod": "8191758",
+"obs": ""
+},
+{
+"peca": "galhada",
+"marca": "VOLVO",
+"modelo": "FH",
+"de": 1994,
+"ate": 2014,
+"cod": "84086988",
+"obs": ""
+},
+{
+"peca": "galhada",
+"marca": "VOLVO",
+"modelo": "FM",
+"de": 2000,
+"ate": 2019,
+"cod": "8191758",
+"obs": ""
+},
+{
+"peca": "galhada",
+"marca": "VOLVO",
+"modelo": "FM",
+"de": 2000,
+"ate": 2019,
+"cod": "84086988",
+"obs": ""
+},
+{
+"peca": "galhada",
+"marca": "VOLVO",
+"modelo": "FMX",
+"de": 2010,
+"ate": 2019,
+"cod": "8191758",
+"obs": ""
+},
+{
+"peca": "galhada",
+"marca": "VOLVO",
+"modelo": "FMX",
+"de": 2010,
+"ate": 2019,
+"cod": "84086988",
+"obs": ""
+},
+{
+"peca": "galhada",
+"marca": "VOLVO",
+"modelo": "NH",
+"de": 1999,
+"ate": 2006,
+"cod": "8191758",
+"obs": ""
+},
+{
+"peca": "galhada",
+"marca": "VOLVO",
+"modelo": "NH",
+"de": 1999,
+"ate": 2006,
+"cod": "84086988",
+"obs": ""
+},
+{
+"peca": "galhada",
+"marca": "VOLVO",
+"modelo": "FH",
+"de": 2015,
+"ate": 2026,
+"cod": "82907420",
+"obs": ""
+},
+{
+"peca": "galhada",
+"marca": "VOLVO",
+"modelo": "FH",
+"de": 2015,
+"ate": 2026,
+"cod": "84194648",
+"obs": ""
+},
+{
+"peca": "galhada",
+"marca": "VOLVO",
+"modelo": "VM",
+"de": 0,
+"ate": 0,
+"cod": "84020338",
+"obs": ""
+},
+{
+"peca": "galhada",
+"marca": "SCANIA",
+"modelo": "NTG SÉRIE 6",
+"de": 2019,
+"ate": 2026,
+"cod": "2372063",
+"obs": ""
+},
+{
+"peca": "galhada",
+"marca": "SCANIA",
+"modelo": "XT",
+"de": 2019,
+"ate": 2026,
+"cod": "2372063",
+"obs": ""
+},
+{
+"peca": "galhada",
+"marca": "DAF",
+"modelo": "XF",
+"de": 2013,
+"ate": 2026,
+"cod": "1335163",
+"obs": ""
+},
+{
+"peca": "galhada",
+"marca": "VOLKSWAGEN",
+"modelo": "CONSTELLATION",
+"de": 2006,
+"ate": 2026,
+"cod": "2R2955023A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "SCANIA",
+"modelo": "114",
+"de": 1998,
+"ate": 2007,
+"cod": "1344404",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "SCANIA",
+"modelo": "124",
+"de": 1998,
+"ate": 2007,
+"cod": "1344404",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "SCANIA",
+"modelo": "164",
+"de": 1998,
+"ate": 2007,
+"cod": "1344404",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "SCANIA",
+"modelo": "94",
+"de": 1998,
+"ate": 2007,
+"cod": "1344404",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "SCANIA",
+"modelo": "SÉRIE 4 P",
+"de": 1998,
+"ate": 2007,
+"cod": "1344404",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "SCANIA",
+"modelo": "SÉRIE 4 R",
+"de": 1998,
+"ate": 2007,
+"cod": "1344404",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "SCANIA",
+"modelo": "SÉRIE 4 T",
+"de": 1998,
+"ate": 2007,
+"cod": "1344404",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "CARGO",
+"de": 2011,
+"ate": 2026,
+"cod": "4132664",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "TRANSIT",
+"de": 2009,
+"ate": 2014,
+"cod": "4132664",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "DELIVERY",
+"de": 2018,
+"ate": 2026,
+"cod": "23B998003B",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "1938 S",
+"de": 1938,
+"ate": 1998,
+"cod": "A0008603247",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "1938 S",
+"de": 1938,
+"ate": 1998,
+"cod": "A0008603347",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "1938LS",
+"de": 1988,
+"ate": 2005,
+"cod": "A0008603247",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "1938LS",
+"de": 1988,
+"ate": 2005,
+"cod": "A0008603347",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "1944 S",
+"de": 1944,
+"ate": 1998,
+"cod": "A0008603247",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "1944 S",
+"de": 1944,
+"ate": 1998,
+"cod": "A0008603347",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "ATEGO",
+"de": 2006,
+"ate": 2026,
+"cod": "A0008603247",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "ATEGO",
+"de": 2006,
+"ate": 2026,
+"cod": "A0008603347",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "ATEGO",
+"de": 2004,
+"ate": 2006,
+"cod": "A0008603247",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "ATEGO",
+"de": 2004,
+"ate": 2006,
+"cod": "A0008603347",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "AXOR",
+"de": 2004,
+"ate": 2006,
+"cod": "A0008603247",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "AXOR",
+"de": 2004,
+"ate": 2006,
+"cod": "A0008603347",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "AXOR",
+"de": 2006,
+"ate": 2026,
+"cod": "A0008603247",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "AXOR",
+"de": 2006,
+"ate": 2026,
+"cod": "A0008603347",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "1113",
+"de": 1976,
+"ate": 1988,
+"cod": "MBB 344.869.72.47",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "1519",
+"de": 1976,
+"ate": 1988,
+"cod": "MBB 344.869.72.47",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "608",
+"de": 1975,
+"ate": 1988,
+"cod": "MBB 344.869.72.47",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "708",
+"de": 1975,
+"ate": 1988,
+"cod": "MBB 344.869.72.47",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "SÉRIE L",
+"de": 1975,
+"ate": 1988,
+"cod": "MBB 344.869.72.47",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "1113",
+"de": 1976,
+"ate": 1988,
+"cod": "MBB 331.869.70.47",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "1519",
+"de": 1976,
+"ate": 1988,
+"cod": "MBB 331.869.70.47",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "608",
+"de": 1975,
+"ate": 1988,
+"cod": "MBB 331.869.70.47",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "708",
+"de": 1975,
+"ate": 1988,
+"cod": "MBB 331.869.70.47",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MERCEDES BENZ",
+"modelo": "SÉRIE L",
+"de": 1975,
+"ate": 1988,
+"cod": "MBB 331.869.70.47",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "SCANIA",
+"modelo": "SÉRIE 2 112",
+"de": 1982,
+"ate": 1991,
+"cod": "300792",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "SCANIA",
+"modelo": "SÉRIE 3 113",
+"de": 1992,
+"ate": 1997,
+"cod": "300792",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "BORA",
+"de": 0,
+"ate": 0,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "BORA",
+"de": 0,
+"ate": 0,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "CROSSFOX",
+"de": 0,
+"ate": 0,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "CROSSFOX",
+"de": 0,
+"ate": 0,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "FOX",
+"de": 0,
+"ate": 0,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "FOX",
+"de": 0,
+"ate": 0,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G3",
+"de": 2000,
+"ate": 2026,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G3",
+"de": 2000,
+"ate": 2026,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G4",
+"de": 2000,
+"ate": 2026,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G4",
+"de": 2000,
+"ate": 2026,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G5",
+"de": 2000,
+"ate": 2026,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G5",
+"de": 2000,
+"ate": 2026,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G6",
+"de": 2000,
+"ate": 2026,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G6",
+"de": 2000,
+"ate": 2026,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G7",
+"de": 2000,
+"ate": 2026,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G7",
+"de": 2000,
+"ate": 2026,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "GOLF",
+"de": 2000,
+"ate": 2014,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "GOLF",
+"de": 2000,
+"ate": 2014,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "NEW BEETLE",
+"de": 0,
+"ate": 0,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "NEW BEETLE",
+"de": 0,
+"ate": 0,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "PARATI G3",
+"de": 2000,
+"ate": 2026,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "PARATI G3",
+"de": 2000,
+"ate": 2026,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "PARATI G4",
+"de": 2000,
+"ate": 2026,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "PARATI G4",
+"de": 2000,
+"ate": 2026,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "PASSAT",
+"de": 1998,
+"ate": 2005,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "PASSAT",
+"de": 1998,
+"ate": 2005,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "POLO",
+"de": 2003,
+"ate": 2015,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "POLO",
+"de": 2003,
+"ate": 2015,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "POLO SEDAN",
+"de": 2003,
+"ate": 2015,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "POLO SEDAN",
+"de": 2003,
+"ate": 2015,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "SAVEIRO G3",
+"de": 2000,
+"ate": 2026,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "SAVEIRO G3",
+"de": 2000,
+"ate": 2026,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "SAVEIRO G4",
+"de": 2000,
+"ate": 2026,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "SAVEIRO G4",
+"de": 2000,
+"ate": 2026,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "SAVEIRO G5",
+"de": 2000,
+"ate": 2026,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "SAVEIRO G5",
+"de": 2000,
+"ate": 2026,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "SAVEIRO G6",
+"de": 2000,
+"ate": 2026,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "SAVEIRO G6",
+"de": 2000,
+"ate": 2026,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "SAVEIRO G7",
+"de": 2000,
+"ate": 2026,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "SAVEIRO G7",
+"de": 2000,
+"ate": 2026,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "SPACEFOX",
+"de": 0,
+"ate": 0,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "SPACEFOX",
+"de": 0,
+"ate": 0,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "UP",
+"de": 0,
+"ate": 0,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "UP",
+"de": 0,
+"ate": 0,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "VOYAGE G3",
+"de": 2000,
+"ate": 2026,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "VOYAGE G3",
+"de": 2000,
+"ate": 2026,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "VOYAGE G4",
+"de": 2000,
+"ate": 2026,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "VOYAGE G4",
+"de": 2000,
+"ate": 2026,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "VOYAGE G5",
+"de": 2000,
+"ate": 2026,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "VOYAGE G5",
+"de": 2000,
+"ate": 2026,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "VOYAGE G6",
+"de": 2000,
+"ate": 2026,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "VOYAGE G6",
+"de": 2000,
+"ate": 2026,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "VOYAGE G7",
+"de": 2000,
+"ate": 2026,
+"cod": "5Z0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "VOYAGE G7",
+"de": 2000,
+"ate": 2026,
+"cod": "6E0955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "AMAROK",
+"de": 2010,
+"ate": 2026,
+"cod": "2H0955987B",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "AMAROK",
+"de": 2010,
+"ate": 2026,
+"cod": "2H0955988D",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "GOLF",
+"de": 2015,
+"ate": 2026,
+"cod": "2H0955987B",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "GOLF",
+"de": 2015,
+"ate": 2026,
+"cod": "2H0955988D",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "JETTA",
+"de": 2006,
+"ate": 2026,
+"cod": "2H0955987B",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "JETTA",
+"de": 2006,
+"ate": 2026,
+"cod": "2H0955988D",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "NIVUS",
+"de": 2020,
+"ate": 2026,
+"cod": "2H0955987B",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "NIVUS",
+"de": 2020,
+"ate": 2026,
+"cod": "2H0955988D",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "PASSAT",
+"de": 2006,
+"ate": 2026,
+"cod": "2H0955987B",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "PASSAT",
+"de": 2006,
+"ate": 2026,
+"cod": "2H0955988D",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "POLO",
+"de": 2018,
+"ate": 2026,
+"cod": "2H0955987B",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "POLO",
+"de": 2018,
+"ate": 2026,
+"cod": "2H0955988D",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "T-CROSS",
+"de": 2018,
+"ate": 2026,
+"cod": "2H0955987B",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "T-CROSS",
+"de": 2018,
+"ate": 2026,
+"cod": "2H0955988D",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "TAOS",
+"de": 2020,
+"ate": 2026,
+"cod": "2H0955987B",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "TAOS",
+"de": 2020,
+"ate": 2026,
+"cod": "2H0955988D",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "TIGUAN",
+"de": 2009,
+"ate": 2026,
+"cod": "2H0955987B",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "TIGUAN",
+"de": 2009,
+"ate": 2026,
+"cod": "2H0955988D",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "TOUAREG",
+"de": 2010,
+"ate": 2018,
+"cod": "2H0955987B",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "TOUAREG",
+"de": 2010,
+"ate": 2018,
+"cod": "2H0955988D",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "VIRTUS",
+"de": 2018,
+"ate": 2026,
+"cod": "2H0955987B",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "VIRTUS",
+"de": 2018,
+"ate": 2026,
+"cod": "2H0955988D",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "AGILE",
+"de": 0,
+"ate": 0,
+"cod": "15173510",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "AGILE",
+"de": 0,
+"ate": 0,
+"cod": "20820073",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "COBALT",
+"de": 0,
+"ate": 0,
+"cod": "15173510",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "COBALT",
+"de": 0,
+"ate": 0,
+"cod": "20820073",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "MONTANA",
+"de": 2011,
+"ate": 2021,
+"cod": "15173510",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "MONTANA",
+"de": 2011,
+"ate": 2021,
+"cod": "20820073",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "ONIX",
+"de": 2013,
+"ate": 2019,
+"cod": "15173510",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "ONIX",
+"de": 2013,
+"ate": 2019,
+"cod": "20820073",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "PRISMA",
+"de": 2013,
+"ate": 2026,
+"cod": "15173510",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "PRISMA",
+"de": 2013,
+"ate": 2026,
+"cod": "20820073",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "S10",
+"de": 2012,
+"ate": 2026,
+"cod": "15173510",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "S10",
+"de": 2012,
+"ate": 2026,
+"cod": "20820073",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "SPIN ATÉ",
+"de": 2023,
+"ate": 2026,
+"cod": "15173510",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "SPIN ATÉ",
+"de": 2023,
+"ate": 2026,
+"cod": "20820073",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "TRAILBLAZER",
+"de": 2012,
+"ate": 2026,
+"cod": "15173510",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "TRAILBLAZER",
+"de": 2012,
+"ate": 2026,
+"cod": "20820073",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "CRUZE",
+"de": 2012,
+"ate": 2016,
+"cod": "95979017",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "SONIC",
+"de": 2012,
+"ate": 2014,
+"cod": "95979017",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "CLASSIC",
+"de": 1994,
+"ate": 2016,
+"cod": "90356178",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "CORSA",
+"de": 1994,
+"ate": 2001,
+"cod": "90356178",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "OMEGA SUPREMA",
+"de": 0,
+"ate": 0,
+"cod": "90356178",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "VECTRA",
+"de": 1996,
+"ate": 2005,
+"cod": "90356178",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "ASTRA",
+"de": 1999,
+"ate": 2011,
+"cod": "13118143",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "ASTRA",
+"de": 1999,
+"ate": 2011,
+"cod": "13118144",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "CORSA NOVO HATCH",
+"de": 2002,
+"ate": 2012,
+"cod": "13118143",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "CORSA NOVO HATCH",
+"de": 2002,
+"ate": 2012,
+"cod": "13118144",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "CORSA NOVO SEDAN",
+"de": 2002,
+"ate": 2012,
+"cod": "13118143",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "CORSA NOVO SEDAN",
+"de": 2002,
+"ate": 2012,
+"cod": "13118144",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "MONTANA",
+"de": 2004,
+"ate": 2011,
+"cod": "13118143",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "MONTANA",
+"de": 2004,
+"ate": 2011,
+"cod": "13118144",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "VECTRA",
+"de": 2006,
+"ate": 2012,
+"cod": "13118143",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "VECTRA",
+"de": 2006,
+"ate": 2012,
+"cod": "13118144",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "MERIVA",
+"de": 0,
+"ate": 0,
+"cod": "93397661",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "TRACKER",
+"de": 2014,
+"ate": 2019,
+"cod": "95238490",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "IPANEMA",
+"de": 0,
+"ate": 0,
+"cod": "93269438",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "KADETT",
+"de": 0,
+"ate": 0,
+"cod": "93269438",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "MONZA",
+"de": 0,
+"ate": 0,
+"cod": "93269438",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "ECOSPORT",
+"de": 2002,
+"ate": 2012,
+"cod": "2N1117666AD",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "FIESTA ROCAM",
+"de": 2002,
+"ate": 2014,
+"cod": "2N1117666AD",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "NEW FIESTA HATCH",
+"de": 2010,
+"ate": 2013,
+"cod": "BE8Z17603A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "NEW FIESTA SEDAN",
+"de": 2010,
+"ate": 2019,
+"cod": "BE8Z17603A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "COURIER",
+"de": 0,
+"ate": 0,
+"cod": "96FG17666AA",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "FIESTA",
+"de": 1996,
+"ate": 2006,
+"cod": "96FG17666AA",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "FOCUS",
+"de": 2000,
+"ate": 2008,
+"cod": "9A6117666AB",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "FOCUS",
+"de": 2000,
+"ate": 2008,
+"cod": "XS4117666AC",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "NEW FIESTA HATCH",
+"de": 2014,
+"ate": 2019,
+"cod": "9A6117666AB",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "NEW FIESTA HATCH",
+"de": 2014,
+"ate": 2019,
+"cod": "XS4117666AC",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "FOCUS",
+"de": 2009,
+"ate": 2026,
+"cod": "4M5117666AD",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "RANGER",
+"de": 1995,
+"ate": 2008,
+"cod": "F77Z17603BA",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "RANGER",
+"de": 1995,
+"ate": 2008,
+"cod": "2L5Z17603AA",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "RANGER",
+"de": 2009,
+"ate": 2012,
+"cod": "3W7Z17603AA",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "RANGER",
+"de": 2013,
+"ate": 2017,
+"cod": "AB3917666AA",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "KA",
+"de": 1997,
+"ate": 2013,
+"cod": "97KG17666AF",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "KA",
+"de": 2014,
+"ate": 2026,
+"cod": "E3B517666AC",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "KA+",
+"de": 2015,
+"ate": 2026,
+"cod": "E3B517666AC",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "EQUINOX",
+"de": 0,
+"ate": 0,
+"cod": "95429754",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "FUSION",
+"de": 2006,
+"ate": 2012,
+"cod": "8E5Z17603A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "FUSION",
+"de": 2013,
+"ate": 2026,
+"cod": "DS7Z17603A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "FIESTA",
+"de": 2002,
+"ate": 2014,
+"cod": "2S6517B650AA",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "KA",
+"de": 2008,
+"ate": 2013,
+"cod": "2S6517B650AA",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "PEUGEOT",
+"modelo": "BOXER",
+"de": 2018,
+"ate": 2026,
+"cod": "6438CS",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FIAT",
+"modelo": "DOBLÒ",
+"de": 2010,
+"ate": 2021,
+"cod": "735277664",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FIAT",
+"modelo": "DOBLÒ",
+"de": 2010,
+"ate": 2021,
+"cod": "53273360",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FIAT",
+"modelo": "DUCATO",
+"de": 2018,
+"ate": 2026,
+"cod": "735277664",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FIAT",
+"modelo": "DUCATO",
+"de": 2018,
+"ate": 2026,
+"cod": "53273360",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FIAT",
+"modelo": "PALIO",
+"de": 1996,
+"ate": 2007,
+"cod": "735277664",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FIAT",
+"modelo": "PALIO",
+"de": 1996,
+"ate": 2007,
+"cod": "53273360",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FIAT",
+"modelo": "PALIO WEEKEND",
+"de": 1996,
+"ate": 2007,
+"cod": "735277664",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FIAT",
+"modelo": "PALIO WEEKEND",
+"de": 1996,
+"ate": 2007,
+"cod": "53273360",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FIAT",
+"modelo": "SIENA",
+"de": 1996,
+"ate": 2007,
+"cod": "735277664",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FIAT",
+"modelo": "SIENA",
+"de": 1996,
+"ate": 2007,
+"cod": "53273360",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FIAT",
+"modelo": "STRADA",
+"de": 1996,
+"ate": 2007,
+"cod": "735277664",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FIAT",
+"modelo": "STRADA",
+"de": 1996,
+"ate": 2007,
+"cod": "53273360",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "IVECO",
+"modelo": "DAILY",
+"de": 2020,
+"ate": 2026,
+"cod": "5801896699",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FIAT",
+"modelo": "PALIO",
+"de": 1996,
+"ate": 2012,
+"cod": "46792184",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FIAT",
+"modelo": "PALIO WEEKEND",
+"de": 1996,
+"ate": 2008,
+"cod": "46792184",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FIAT",
+"modelo": "STILO",
+"de": 2003,
+"ate": 2011,
+"cod": "46792184",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G1",
+"de": 1983,
+"ate": 1999,
+"cod": "3059559851",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G2",
+"de": 1983,
+"ate": 1999,
+"cod": "3059559851",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "PARATI G1",
+"de": 1983,
+"ate": 1999,
+"cod": "3059559851",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "PARATI G2",
+"de": 1983,
+"ate": 1999,
+"cod": "3059559851",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "SAVEIRO G1",
+"de": 1983,
+"ate": 1999,
+"cod": "3059559851",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "SAVEIRO G2",
+"de": 1983,
+"ate": 1999,
+"cod": "3059559851",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "VOYAGE",
+"de": 1987,
+"ate": 2001,
+"cod": "3059559851",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FIAT",
+"modelo": "GRAND SIENA",
+"de": 2012,
+"ate": 2026,
+"cod": "51880019",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FIAT",
+"modelo": "LINEA",
+"de": 2015,
+"ate": 2016,
+"cod": "51880019",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FIAT",
+"modelo": "PALIO",
+"de": 2012,
+"ate": 2026,
+"cod": "51880019",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FIAT",
+"modelo": "PALIO WEEKEND",
+"de": 2012,
+"ate": 2026,
+"cod": "51880019",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FIAT",
+"modelo": "SCUDO",
+"de": 2022,
+"ate": 2026,
+"cod": "9808273980",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "PEUGEOT",
+"modelo": "EXPERT",
+"de": 2018,
+"ate": 2026,
+"cod": "9808273980",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "PEUGEOT",
+"modelo": "206",
+"de": 1999,
+"ate": 2026,
+"cod": "6438J2 / 6438AV",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "PEUGEOT",
+"modelo": "207",
+"de": 2006,
+"ate": 2014,
+"cod": "6438J2 / 6438AV",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "PEUGEOT",
+"modelo": "407",
+"de": 2004,
+"ate": 2026,
+"cod": "6438J2 / 6438AV",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "PEUGEOT",
+"modelo": "HOGGAR",
+"de": 0,
+"ate": 0,
+"cod": "6438J2 / 6438AV",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "PEUGEOT",
+"modelo": "2008",
+"de": 2008,
+"ate": 2015,
+"cod": "6438V8",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "PEUGEOT",
+"modelo": "208",
+"de": 2013,
+"ate": 2026,
+"cod": "6438V8",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "PEUGEOT",
+"modelo": "3008",
+"de": 2011,
+"ate": 2016,
+"cod": "6438V8",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "PEUGEOT",
+"modelo": "307",
+"de": 2002,
+"ate": 2012,
+"cod": "6438V8",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "PEUGEOT",
+"modelo": "308",
+"de": 2012,
+"ate": 2019,
+"cod": "6438V8",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "PEUGEOT",
+"modelo": "408",
+"de": 2011,
+"ate": 2019,
+"cod": "6438V8",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "DUSTER",
+"de": 2011,
+"ate": 2015,
+"cod": "7700846456",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "LOGAN",
+"de": 2007,
+"ate": 2013,
+"cod": "7700846456",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "MEGANE ATÉ",
+"de": 2002,
+"ate": 2026,
+"cod": "7700846456",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "SANDERO",
+"de": 2007,
+"ate": 2014,
+"cod": "7700846456",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "SCENIC",
+"de": 1996,
+"ate": 2010,
+"cod": "7700846456",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "DUSTER",
+"de": 2015,
+"ate": 2026,
+"cod": "289308338R",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "DUSTER",
+"de": 2015,
+"ate": 2026,
+"cod": "289321198R",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "LOGAN",
+"de": 2014,
+"ate": 2026,
+"cod": "289308338R",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "LOGAN",
+"de": 2014,
+"ate": 2026,
+"cod": "289321198R",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "OROCH",
+"de": 2014,
+"ate": 2026,
+"cod": "289308338R",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "OROCH",
+"de": 2014,
+"ate": 2026,
+"cod": "289321198R",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "SANDERO",
+"de": 2015,
+"ate": 2026,
+"cod": "289308338R",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "SANDERO",
+"de": 2015,
+"ate": 2026,
+"cod": "289321198R",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "FLUENCE",
+"de": 0,
+"ate": 0,
+"cod": "8200082347",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "GRAND SENIC",
+"de": 1999,
+"ate": 2012,
+"cod": "8200082347",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "LAGUNA",
+"de": 0,
+"ate": 0,
+"cod": "8200082347",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "MEGANE",
+"de": 2002,
+"ate": 2010,
+"cod": "8200082347",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "MEGANE GRAND TOUR",
+"de": 2006,
+"ate": 2012,
+"cod": "8200082347",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "MASTER",
+"de": 2014,
+"ate": 2026,
+"cod": "289300010R",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "DUSTER",
+"de": 2011,
+"ate": 2015,
+"cod": "7700846317",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "SANDERO",
+"de": 2008,
+"ate": 2014,
+"cod": "7700846317",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "SCENIC",
+"de": 1996,
+"ate": 2010,
+"cod": "7700846317",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "CLIO III",
+"de": 2000,
+"ate": 2026,
+"cod": "7700413545",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "SYMBOL",
+"de": 2008,
+"ate": 2026,
+"cod": "7700413545",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "RENAULT",
+"modelo": "KWID",
+"de": 2016,
+"ate": 2026,
+"cod": "289306561R",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "EDGE",
+"de": 2016,
+"ate": 2026,
+"cod": "FT4Z17603",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "FORD",
+"modelo": "RANGER",
+"de": 2018,
+"ate": 2026,
+"cod": "FT4Z17603",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "HONDA",
+"modelo": "CIVIC",
+"de": 2007,
+"ate": 2011,
+"cod": "76815SNAA01",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "HONDA",
+"modelo": "CR-V",
+"de": 2003,
+"ate": 2012,
+"cod": "76815SNAA01",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "HONDA",
+"modelo": "ACCORD",
+"de": 2010,
+"ate": 2016,
+"cod": "76810T7A003",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "HONDA",
+"modelo": "CIVIC",
+"de": 2017,
+"ate": 2021,
+"cod": "76810T7A003",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "HONDA",
+"modelo": "CR-V",
+"de": 2013,
+"ate": 2016,
+"cod": "76810T7A003",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "HONDA",
+"modelo": "HRV",
+"de": 2016,
+"ate": 2021,
+"cod": "76810T7A003",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "HONDA",
+"modelo": "FIT",
+"de": 2015,
+"ate": 2021,
+"cod": "76810T5NM01",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "HONDA",
+"modelo": "CITY",
+"de": 2008,
+"ate": 2014,
+"cod": "76810-TM0-T01",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "HONDA",
+"modelo": "CIVIC",
+"de": 2012,
+"ate": 2016,
+"cod": "76810TR0A01",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "HONDA",
+"modelo": "FIT",
+"de": 2009,
+"ate": 2014,
+"cod": "76810TF0G01",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "HONDA",
+"modelo": "CITY",
+"de": 2015,
+"ate": 2021,
+"cod": "76810T9LM01",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "JEEP",
+"modelo": "RENEGADE",
+"de": 2014,
+"ate": 2026,
+"cod": "68256068AA / 51973034",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "HYUNDAI",
+"modelo": "CRETA",
+"de": 2021,
+"ate": 2026,
+"cod": "98630G3000",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "KIA MOTORS",
+"modelo": "CERATO",
+"de": 2008,
+"ate": 2013,
+"cod": "986301M100",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "KIA MOTORS",
+"modelo": "CERATO KOUP",
+"de": 0,
+"ate": 0,
+"cod": "986301M100",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "TOYOTA",
+"modelo": "ETIOS",
+"de": 2012,
+"ate": 2026,
+"cod": "85381-0D130",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "TOYOTA",
+"modelo": "CAMRY",
+"de": 2003,
+"ate": 2006,
+"cod": "8538 144010",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "TOYOTA",
+"modelo": "COROLLA",
+"de": 2003,
+"ate": 2008,
+"cod": "8538 144010",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "TOYOTA",
+"modelo": "COROLLA FIELDER",
+"de": 2003,
+"ate": 2008,
+"cod": "8538 144010",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "TOYOTA",
+"modelo": "HILUX",
+"de": 2004,
+"ate": 2015,
+"cod": "8538 144010",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "TOYOTA",
+"modelo": "HILUX SW4",
+"de": 2004,
+"ate": 2015,
+"cod": "8538 144010",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "TOYOTA",
+"modelo": "CAMRY",
+"de": 2007,
+"ate": 2016,
+"cod": "85381-12300",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "TOYOTA",
+"modelo": "COROLLA",
+"de": 2009,
+"ate": 2023,
+"cod": "85381-12300",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "TOYOTA",
+"modelo": "COROLLA CROSS",
+"de": 2022,
+"ate": 2026,
+"cod": "85381-12300",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "TOYOTA",
+"modelo": "HILUX",
+"de": 2016,
+"ate": 2023,
+"cod": "85381-12300",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "TOYOTA",
+"modelo": "HILUX SW4",
+"de": 2016,
+"ate": 2023,
+"cod": "85381-12300",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "TOYOTA",
+"modelo": "PRIUS",
+"de": 2015,
+"ate": 2026,
+"cod": "85381-12300",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "TOYOTA",
+"modelo": "RAV 4",
+"de": 2006,
+"ate": 2026,
+"cod": "85381-12300",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "TOYOTA",
+"modelo": "YARIS",
+"de": 2018,
+"ate": 2026,
+"cod": "85381-12300",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "KIA MOTORS",
+"modelo": "BONGO",
+"de": 0,
+"ate": 0,
+"cod": "0K60A67525",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "KIA MOTORS",
+"modelo": "BONGO",
+"de": 0,
+"ate": 0,
+"cod": "986304e000",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "HYUNDAI",
+"modelo": "HR",
+"de": 2005,
+"ate": 2026,
+"cod": "983704f000",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "HYUNDAI",
+"modelo": "HR",
+"de": 2005,
+"ate": 2026,
+"cod": "983704f500",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "ASX",
+"de": 2008,
+"ate": 2022,
+"cod": "8265A492",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "ASX",
+"de": 2008,
+"ate": 2022,
+"cod": "8265A491",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "L200 SPORT OUTDOOR",
+"de": 2008,
+"ate": 2011,
+"cod": "8265A492",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "L200 SPORT OUTDOOR",
+"de": 2008,
+"ate": 2011,
+"cod": "8265A491",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "L200 TRITON",
+"de": 2008,
+"ate": 2017,
+"cod": "8265A492",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "L200 TRITON",
+"de": 2008,
+"ate": 2017,
+"cod": "8265A491",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "LANCER",
+"de": 2007,
+"ate": 2017,
+"cod": "8265A492",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "LANCER",
+"de": 2007,
+"ate": 2017,
+"cod": "8265A491",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "OUTLANDER",
+"de": 2007,
+"ate": 2013,
+"cod": "8265A492",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "OUTLANDER",
+"de": 2007,
+"ate": 2013,
+"cod": "8265A491",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "PAJERO FULL",
+"de": 2000,
+"ate": 2007,
+"cod": "8265A492",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "PAJERO FULL",
+"de": 2000,
+"ate": 2007,
+"cod": "8265A491",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "PAJERO SPORT",
+"de": 1997,
+"ate": 2017,
+"cod": "8265A492",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "PAJERO SPORT",
+"de": 1997,
+"ate": 2017,
+"cod": "8265A491",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "TR4",
+"de": 2002,
+"ate": 2015,
+"cod": "8265A492",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "TR4",
+"de": 2002,
+"ate": 2015,
+"cod": "8265A491",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "L200 TRITON SPORT",
+"de": 2018,
+"ate": 2022,
+"cod": "8265A739",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "L200 TRITON SPORT",
+"de": 2018,
+"ate": 2022,
+"cod": "8265A740",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "OUTLANDER SPORT",
+"de": 2021,
+"ate": 2026,
+"cod": "8265A739",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "OUTLANDER SPORT",
+"de": 2021,
+"ate": 2026,
+"cod": "8265A740",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "PAJERO DAKAR",
+"de": 2008,
+"ate": 2018,
+"cod": "8265A739",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "PAJERO DAKAR",
+"de": 2008,
+"ate": 2018,
+"cod": "8265A740",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "PAJERO FULL",
+"de": 2007,
+"ate": 2020,
+"cod": "8265A739",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "PAJERO FULL",
+"de": 2007,
+"ate": 2020,
+"cod": "8265A740",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "PAJERO SPORT",
+"de": 2019,
+"ate": 2026,
+"cod": "8265A739",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "MITSUBISHI",
+"modelo": "PAJERO SPORT",
+"de": 2019,
+"ate": 2026,
+"cod": "8265A740",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "MONTANA",
+"de": 2023,
+"ate": 2026,
+"cod": "26212547",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "MONTANA",
+"de": 2023,
+"ate": 2026,
+"cod": "26221736",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "ONIX",
+"de": 2022,
+"ate": 2026,
+"cod": "26212547",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "ONIX",
+"de": 2022,
+"ate": 2026,
+"cod": "26221736",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "ONIX PLUS",
+"de": 2022,
+"ate": 2026,
+"cod": "26212547",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "ONIX PLUS",
+"de": 2022,
+"ate": 2026,
+"cod": "26221736",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "SPIN",
+"de": 2024,
+"ate": 2026,
+"cod": "26212547",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "SPIN",
+"de": 2024,
+"ate": 2026,
+"cod": "26221736",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "TRACKER",
+"de": 2020,
+"ate": 2026,
+"cod": "26212547",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "TRACKER",
+"de": 2020,
+"ate": 2026,
+"cod": "26221736",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "CAPTIVA",
+"de": 2008,
+"ate": 2017,
+"cod": "96673371",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "CHEVROLET",
+"modelo": "TRACKER",
+"de": 2000,
+"ate": 2009,
+"cod": "3848065D00",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "FRONTIER",
+"de": 2002,
+"ate": 2016,
+"cod": "28933AZ60A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "FRONTIER",
+"de": 2002,
+"ate": 2016,
+"cod": "289313S500",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "LIVINA",
+"de": 2005,
+"ate": 2017,
+"cod": "28933AZ60A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "LIVINA",
+"de": 2005,
+"ate": 2017,
+"cod": "289313S500",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "PATHFINDER",
+"de": 1996,
+"ate": 2008,
+"cod": "28933AZ60A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "PATHFINDER",
+"de": 1996,
+"ate": 2008,
+"cod": "289313S500",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "SENTRA",
+"de": 2004,
+"ate": 2014,
+"cod": "28933AZ60A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "SENTRA",
+"de": 2004,
+"ate": 2014,
+"cod": "289313S500",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "X-TERRA",
+"de": 1996,
+"ate": 2008,
+"cod": "28933AZ60A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "X-TERRA",
+"de": 1996,
+"ate": 2008,
+"cod": "289313S500",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "FRONTIER",
+"de": 2002,
+"ate": 2016,
+"cod": "28932AZ60A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "FRONTIER",
+"de": 2002,
+"ate": 2016,
+"cod": "289303S500",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "LIVINA",
+"de": 2005,
+"ate": 2017,
+"cod": "28932AZ60A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "LIVINA",
+"de": 2005,
+"ate": 2017,
+"cod": "289303S500",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "PATHFINDER",
+"de": 1996,
+"ate": 2008,
+"cod": "28932AZ60A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "PATHFINDER",
+"de": 1996,
+"ate": 2008,
+"cod": "289303S500",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "SENTRA",
+"de": 2004,
+"ate": 2014,
+"cod": "28932AZ60A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "SENTRA",
+"de": 2004,
+"ate": 2014,
+"cod": "289303S500",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "X-TERRA",
+"de": 1996,
+"ate": 2008,
+"cod": "28932AZ60A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "X-TERRA",
+"de": 1996,
+"ate": 2008,
+"cod": "289303S500",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "SENTRA",
+"de": 2014,
+"ate": 2020,
+"cod": "28931-3TS0A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "NISSAN",
+"modelo": "SENTRA",
+"de": 2014,
+"ate": 2020,
+"cod": "28932-3SG0A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "SUZUKI",
+"modelo": "GRAND VITARA",
+"de": 1998,
+"ate": 2015,
+"cod": "38480-65J00",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "SUZUKI",
+"modelo": "SWIFT",
+"de": 1991,
+"ate": 2015,
+"cod": "38480-65J00",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "SUZUKI",
+"modelo": "SX4",
+"de": 2008,
+"ate": 2015,
+"cod": "38480-65J00",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "HONDA",
+"modelo": "CIVIC",
+"de": 1996,
+"ate": 2006,
+"cod": "76810S5JM01",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "GOLF",
+"de": 1993,
+"ate": 1999,
+"cod": "VW; 191955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "PASSAT",
+"de": 1985,
+"ate": 1996,
+"cod": "VW; 191955985A",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"marca": "VOLKSWAGEN",
+"modelo": "POLO CLASSIC",
+"de": 1992,
+"ate": 2002,
+"cod": "VW; 191955985A",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA VW GOL GVI S/ SOQUETE",
+"cod": "5U0943021",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA VW GOL GVI C/ SOQUETE",
+"cod": "5U0943021",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA FORD ESCORT .../87 (ACRÍLICO)",
+"cod": "84AU13550A",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA GM MONZA/KADETT /HATCH (ACRÍLICO)",
+"cod": "93269994",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA GM OPALA 80/ CHEVETTE 82",
+"cod": "94623465",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA GM S10 13/...",
+"cod": "52016718",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA FIAT UNO VIVACE/WAY PALIO ATTRACTIVE 08/11 S/ SOQUETE",
+"cod": "51766508",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA RENAULT SANDERO C/ SOQUETE",
+"cod": "7700433414",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA FORD CORCEL II/DEL REY",
+"cod": "B1E13550",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA VW BRASÍLIA/GOL",
+"cod": "105943121-1",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA FIAT UNO VIVACE/WAY PALIO ATTRACTIVE 08/11 C/ SOQUETE",
+"cod": "51766508",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA FIAT UNO (ACRÍLICO)",
+"cod": "93269994",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA VW GOL/VOYAGE/PARATI/SAVEIRO",
+"cod": "307943121-1",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA FORD ESCORT 88/... - ESCORT ZETEC (ACRÍLICO)",
+"cod": "547943021/52255937/542943021",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA GM CORSA/MERIVA/ASTRA/ VECTRA 05/... MONTANA .../11 S/ SOQUETE (ACRÍLICO)",
+"cod": "09164143",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA GM CORSA/MERIVA/ASTRA/ VECTRA 05/... MONTANA .../11 C/ SOQUETE (ACRÍLICO)",
+"cod": "09164143",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA GM CORSA/KADETT GL/GLS .../96 CELTA 07/... (ACRÍLICO)",
+"cod": "90386222",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA GM MONZA .../91 (ACRÍLICO)",
+"cod": "52255937",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA VW GOL 96/... S/ SOQUETE (ACRÍLICO)",
+"cod": "377943021",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA VW GOL 96/... C/ SOQUETE (ACRÍLICO)",
+"cod": "377943021",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA FIAT TEMPRA COMPLETA (ACRÍLICO)",
+"cod": "7679222/50010004",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA FORD KA/FIESTA (ACRÍLICO)",
+"cod": "95GG13550AA",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA HYUNDAI HB-20 S/ SOQUETE",
+"cod": "92501-15000",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA HYUNDAI HB-20 C/ SOQUETE",
+"cod": "92501-15000",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA FIAT STRADA 2002/... LD S/ SOQUETE",
+"cod": "46540637",
+"obs": "LD"
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA FIAT STRADA 2002/... LE S/ SOQUETE",
+"cod": "46540637",
+"obs": "LE"
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA FIAT STRADA 2002/... LD C/ SOQUETE",
+"cod": "46540637",
+"obs": "LD"
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA FIAT STRADA 2002/... LE C/ SOQUETE",
+"cod": "46540637",
+"obs": "LE"
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA GM ASTRA (POLICARBONATO)",
+"cod": "09153163",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA VW KOMBI 98/... (ACRÍLICO)",
+"cod": "237943021-1",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA VW SAVEIRO GIII S/ SOQUETE (ACRÍLICO)",
+"cod": "376943021",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA VW SAVEIRO GIII C/ SOQUETE (ACRÍLICO)",
+"cod": "376943029",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA VW PARATI GIII S/ SOQUETE (ACRÍLICO)",
+"cod": "379943021",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA VW PARATI GIII C/ SOQUETE (ACRÍLICO)",
+"cod": "379943021",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA VW APOLO/VERONA 88/92 / LOGUS",
+"cod": "541943021",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA VW APOLO/VERONA 88/92 / LOGUS",
+"cod": "89AU13550AA",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA GM CELTA .../06 (POLICARBONATO)",
+"cod": "90564968",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA VW FOX/GOL GIV S/ SOQUETE (ACRÍLICO)",
+"cod": "5X0943021",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA VW FOX/GOL GIV C/ SOQUETE (ACRÍLICO)",
+"cod": "5X0943021",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA FIAT UNO MILLE 2004/ SIENA/PALIO FIRE S/ SOQUETE (ACRÍLICO)",
+"cod": "467793190",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA FIAT UNO MILLE 2004 SIENA/PALIO FIRE C/ SOQUETE (ACRÍLICO)",
+"cod": "467793190",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA RENAULT CLIO (POLICARBONATO)",
+"cod": "77004107-54",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA PEUGEOT/CITROEN (POLICARBONATO)",
+"cod": "6340-A3",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA FORD FIESTA 2003/... KA 2008 (POLICARBONATO)",
+"cod": "2565/13550/AC",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA FIAT PALIO 04/08 C/SOQUETE (POLICARBONATO)",
+"cod": "468457360",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA HONDA FIT (POLICARBONATO)",
+"cod": "34100560013",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA FIAT PALIO 04/08 S/SOQUETE (POLICARBONATO)",
+"cod": "468457360",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA TOYOTA ETIOS TODOS S/ SOQUETE",
+"cod": "81270-0D080",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA FORD KA/KA+ 15/... - NEW FIESTA 13/... ECOSPORT 12/... S/ SOQUETE",
+"cod": "6M2A13550AC",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA TOYOTA ETIOS TODOS C/ SOQUETE",
+"cod": "81270-0D080",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA TOYOTA COROLLA 15/...",
+"cod": "81270-0D120",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA GM ONIX/PRISMA 13/... S/ SOQUETE",
+"cod": "13575339",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA FORD KA/KA+ 15/... - NEW FIESTA 13/... ECOSPORT 12/... C/ SOQUETE",
+"cod": "6M2A13550AC",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA GM ONIX/PRISMA 13/... C/ SOQUETE",
+"cod": "13575339",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA NISSAN FRONTIER 08/16",
+"cod": "26514N",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA MITSUBISHI PAJERO TR4 2009/... S/ SOQUETE",
+"cod": "CA540627",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA MITSUBISHI PAJERO TR4 2009/... C/ SOQUETE",
+"cod": "CA540627",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA MITSUBISHI PAJERO OI S/ SOQUETE LD/LE",
+"cod": "MR322630",
+"obs": "LD"
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA MB SPRINTER APÓS 13",
+"cod": "A9069062100",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA RENAULT MASTER APÓS 14",
+"cod": "8200480127",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA JEEP RENEGADE 2015/... SEM SOQUETE",
+"cod": "51953208",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO GM MONZA/CHEVETTE",
+"cod": "94624116",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO FORD CORCEL II",
+"cod": "BD8M12N701A",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO GM MONZA/KADETT/ OPALA/DIPLOMATA",
+"cod": "52272500",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO VW GOL/VOYAGE/SANTANA CAMINHÃO VW",
+"cod": "ZBE94711",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO FIAT UNO/PRÊMIO/ELBA C/ FORRO",
+"cod": "59465670",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO VW MODERNO CAMINHÃO VW (ACRÍLICO)",
+"cod": "113947111-2",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO VW ANTIGO PLAFONIER (ACRÍLICO)",
+"cod": "113947111-1",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO FORD KA 97/00 / FIESTA SEDAN NACIONAL/IMPORTADO (ACRÍLICO)",
+"cod": "13776/AA",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO FORD FIESTA 02/04 / ECOSPORT 03/04",
+"cod": "13776/AB",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO FIAT PALIO 96/00 / SIENA 98/00 STRADA 99/01",
+"cod": "716221631",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO FIAT PALIO 2001 / WEEKEND 2001 SIENA 2001 / STRADA 2002 CINZA",
+"cod": "735289829",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO FIAT PALIO 2001 / WEEKEND 2001 / SIENA 2001 / STRADA 2002 BEGE",
+"cod": "735362771",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO FIAT PALIO 2001/WEEKEND/SIENA (CENTRAL) CINZA",
+"cod": "735316564",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO FIAT PALIO 2001/WEEKEND/SIENA (CENTRAL) BEGE",
+"cod": "735362751-735316751",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO GM CELTA",
+"cod": "193292088",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO VW SANTANA CAMINHÃO VW S/ DIRECIONADOR DE FOCO",
+"cod": "325947111375",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO VW SANTANA CAMINHÃO VW C/ DIRECIONADOR DE FOCO",
+"cod": "3259471114375",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO VW KOMBI 99/ GOL/PARATI S/ TEMPORIZADOR",
+"cod": "94105-94111",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO GM CORSA/VECTRA/ASTRA CRISTAL",
+"cod": "90460774",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO GM CORSA/VECTRA/ASTRA FUMÊ",
+"cod": "90561390",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO FORD KA/ECOSPORT/COURIER FIESTA/FOCUS",
+"cod": "256A13776AB",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL GM VECTRA 06/11 COBALT 12/... ONIX S/ SOQUETE",
+"cod": "13252455/56",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL GM VECTRA 06/11 COBALT 12/... ONIX S/ SOQUETE",
+"cod": "13252455/56",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL GM VECTRA 06/11 COBALT 12/... ONIX C/ SOQUETE",
+"cod": "13252455/56",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL GM VECTRA 06/11 COBALT 12/... ONIX C/ SOQUETE",
+"cod": "13252455/56",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL FORD KA/FIESTA ÂMBAR/CRISTAL/FUMÊ (ACRÍLICO) S/ SOQUETE",
+"cod": "98KU13K376AA",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL HYUNDAI HR S/ SOQUETE ÂMBAR / CRISTAL",
+"cod": "9230526000",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL HYUNDAI HR C/ SOQUETE ÂMBAR / CRISTAL",
+"cod": "9230526000",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL FORD KA/FIESTA ÂMBAR/CRISTAL/FUMÊ (ACRÍLICO) C/ SOQUETE",
+"cod": "98KU13K376AA/456513368AA",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL VW GOLF/POLO/BORA 2002 ÂMBAR/CRISTAL (ACRÍLICO)",
+"cod": "150949117",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL RENAULT TODOS ÂMBAR/CRISTAL/FUMÊ S/ SOQUETE (ACRÍLICO)",
+"cod": "7700410754",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL PEUGEOT/CITROEN 206/307 ÂMBAR/CRISTAL S/ SOQUETE (ACRÍLICO)",
+"cod": "632574",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL RENAULT TODOS ÂMBAR/CRISTAL/FUMÊ C/ SOQUETE (ACRÍLICO)",
+"cod": "7700410754",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL FIAT DUCATO ÂMBAR/CRISTAL C/ SOQUETE (ACRÍLICO)",
+"cod": "1301076080",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL FIAT DUCATO ÂMBAR/CRISTAL S/ SOQUETE (ACRÍLICO)",
+"cod": "1301076080",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL PEUGEOT 307 CRISTAL S/ SOQUETE (ACRÍLICO)",
+"cod": "632563",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL PEUGEOT/CITROEN 206/307 ÂMBAR/CRISTAL C/ SOQUETE (ACRÍLICO)",
+"cod": "632574",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL PEUGEOT 307 CRISTAL C/ SOQUETE (ACRÍLICO)",
+"cod": "6325G3",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL NISSAN FRONTIER 08/16 S/ SOQUETE",
+"cod": "26160-AX00A",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL NISSAN FRONTIER 08/16 C/ SOQUETE",
+"cod": "26160-AX00A",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL RENAULT SANDERO LE ÂMBAR/CRISTAL",
+"cod": "8200602765",
+"obs": "LE"
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL RENAULT SANDERO LD ÂMBAR/CRISTAL",
+"cod": "8200602763",
+"obs": "LD"
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL TOYOTA ETIOS C/ SOQUETE CRISTAL",
+"cod": "817300D050",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL RENAULT MASTER 13/... ÂMBAR/CRISTAL",
+"cod": "261B00001R",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL MB SPRINTER APÓS 13 ÂMBAR/CRISTAL",
+"cod": "A0038202956",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL TOYOTA ETIOS S/ SOQUETE CRISTAL",
+"cod": "817300D050",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL HONDA CIVIC G10 APÓS 2017 CRISTAL",
+"cod": "02267010",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL HONDA CIVIC G10 APÓS 2017 CRISTAL",
+"cod": "02268010",
+"obs": ""
+},
+{
+"peca": "brake-light",
+"texto": "BRAKE LIGHT FORD RANGER 98/12 F250 99/11 COURIER 97/13 VERMELHA (SEM LUZ CAÇAMBA)",
+"cod": "XM3F/13A613/BA",
+"obs": ""
+},
+{
+"peca": "brake-light",
+"texto": "BRAKE LIGHT FORD RANGER 98/12 F250 99/11 COURIER 97/13 BICOLOR (COM LUZ CAÇAMBA)",
+"cod": "XM3F/13A613/BA",
+"obs": ""
+},
+{
+"peca": "brake-light",
+"texto": "BRAKE LIGHT RENAULT MASTER 14/... (FURGÃO) VERMELHA",
+"cod": "265900021R",
+"obs": ""
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FIAT UNO VIVACE/WAY 11/... LD VERMELHO",
+"cod": "51834860",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO HYUNDAI HB-20 LD VERMELHO/CRISTAL",
+"cod": "M9240515000",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FIAT UNO VIVACE/WAY 11/... LE VERMELHO",
+"cod": "51834859",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO HYUNDAI HB-20 LE VERMELHO/CRISTAL",
+"cod": "M9240615000",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FIAT PALIO 12/... LD VERMELHO/CRISTAL",
+"cod": "51849082",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO GM CORSA LD VERMELHO/CRISTAL",
+"cod": "93296737",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FIAT SIENA 01/... LD VERMELHO/CRISTAL",
+"cod": "46795482",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO TOYOTA COROLLA 12/... LD VERMELHO/CRISTAL",
+"cod": "81920-02150",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FIAT PALIO 12/... LE VERMELHO/CRISTAL",
+"cod": "51849080",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO GM CORSA LE VERMELHO/CRISTAL",
+"cod": "93296736",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FIAT SIENA 01/... LE VERMELHO/CRISTAL",
+"cod": "46795483",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO TOYOTA COROLLA 12/... LE VERMELHO/CRISTAL",
+"cod": "81920-02050",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO TOYOTA COROLLA 08/... VERMELHO/CRISTAL",
+"cod": "81910-02050",
+"obs": ""
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FIAT DUCATO VERMELHO/CRISTAL",
+"cod": "1317573080",
+"obs": ""
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FIAT GRAN SIENA LD VERMELHO",
+"cod": "51884324",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FIAT GRAN SIENA LE VERMELHO",
+"cod": "51884323",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO VW JETTA 11/15 LD VERMELHO",
+"cod": "506945106-A",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO VW FOX 11/13 LD VERMELHO",
+"cod": "5C6945106-A",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FORD NEW FIESTA SEDAN LD VERMELHO",
+"cod": "B56513B234-AA",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FORD NEW FIESTA HATCH LD VERMELHO",
+"cod": "8A6117A849-AB",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO VW JETTA 11/15 LE VERMELHO",
+"cod": "506945105-A",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO VW FOX 11/13 LE VERMELHO",
+"cod": "5C6945106-A",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FORD NEW FIESTA SEDAN LE VERMELHO",
+"cod": "B56513B235-AA",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FORD NEW FIESTA HATCH LE VERMELHO",
+"cod": "8A6117A847-AB",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FIAT STRADA ADVENTURE 14/15 LD VERMELHO",
+"cod": "51915669",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO RENAULT DUSTER LD VERMELHO",
+"cod": "2656040000R",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FIAT STRADA ADVENTURE 14/15 LE VERMELHO",
+"cod": "51925934",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO RENAULT DUSTER LE VERMELHO",
+"cod": "265654344R",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO RENAULT LOGAN 11/13 LD VERMELHO",
+"cod": "8200751778",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO RENAULT LOGAN 11/13 LE VERMELHO",
+"cod": "8200751779",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO HYUNDAI HB20 HATCH 16> LD VERMELHO/CRISTAL",
+"cod": "924061S500",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO HYUNDAI HB20 HATCH 16> LE VERMELHO/CRISTAL",
+"cod": "924051S500",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO VW GOL G7 LD VERMELHO",
+"cod": "5U6945105A",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO VW GOL G7 LE VERMELHO",
+"cod": "5U6945106A",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO HONDA HRV LD VERMELHO",
+"cod": "33505-T7S-M01",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO HONDA HRV LE VERMELHO",
+"cod": "33555-T7S-M01",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FORD KA HACTH 11>13 LD VERMELHO",
+"cod": "CS55/13",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FORD KA HACTH 11>13 LD VERMELHO",
+"cod": "234/AA",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FORD KA HACTH 11>13 LE VERMELHO",
+"cod": "CS55/13",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FORD KA HACTH 11>13 LE VERMELHO",
+"cod": "235/AA",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO RENAULT LOGAN/SANDERO 2013> LD VERMELHO",
+"cod": "265600427R",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO RENAULT LOGAN/SANDERO 2013> LE VERMELHO",
+"cod": "265659019R",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FIAT STRADA 2004 >2013 LD VERMELHO",
+"cod": "51728393",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FIAT STRADA 2004 >2013 LE VERMELHO",
+"cod": "51728394",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO HYUNDAI SANTA FÉ 2014>2016 LD VERMELHO",
+"cod": "924062W200",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO HYUNDAI SANTA FÉ 2014>2016 LE VERMELHO",
+"cod": "924052W200",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO VW VOYAGE G6/G7 2013> LD VERMELHO",
+"cod": "5U5945105",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO VW VOYAGE G6/G7 2013> LE VERMELHO",
+"cod": "5U5945106",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO TOYOTA COROLLA 15> LD VERMELHO",
+"cod": "81920-30040",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO TOYOTA COROLLA 15> LE VERMELHO",
+"cod": "81910-30040",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FIAT ARGO 17/... LD VERMELHO",
+"cod": "52045831",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FIAT ARGO 17/... LE VERMELHO",
+"cod": "52045831",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO GM ONIX HATCH 20/... VERMELHO",
+"cod": "26699756",
+"obs": ""
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO GM ONIX HATCH 20/... VERMELHO",
+"cod": "26699755",
+"obs": ""
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO NISSAN SENTRA 12/19 KICKS 17/... VERMELHO",
+"cod": "265655C000",
+"obs": ""
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO NISSAN SENTRA 12/19 KICKS 17/... VERMELHO",
+"cod": "265605C000",
+"obs": ""
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FORD FIESTA HATCH MEXICANO 11/13 VERMELHO",
+"cod": "BE8Z15A448AA",
+"obs": ""
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO FORD FIESTA HATCH MEXICANO 11/13 VERMELHO",
+"cod": "BE8Z15A449AA",
+"obs": ""
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO MITSUBISHI L200 TRITON 07/16 LD VERMELHO",
+"cod": "8355A016",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO MITSUBISHI L200 TRITON 07/16 LE VERMELHO",
+"cod": "8355A015",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "LANTERNA PARACHOQUE TRASEIRO LUZ DE RÉ FIAT TORO 16/... LD BICOLOR",
+"cod": "517180110",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "LANTERNA PARACHOQUE TRASEIRO LUZ DE RÉ FIAT TORO 16/... LE BICOLOR",
+"cod": "517180130",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "LANTERNA PARACHOQUE TRASEIRO NEBLINA FIAT TORO 16/... LE VERMELHA",
+"cod": "518350120",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO RENAULT DUSTER OROCH 17/19 LD VERMELHO",
+"cod": "8200419908",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "REFLETOR DO PARACHOQUE TRASEIRO RENAULT DUSTER OROCH 17/19 LE VERMELHO",
+"cod": "8200419924",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "LANTERNA PARACHOQUE TRASEIRO LUZ DE RÉ FIAT PUNTO 07/12 LD BICOLOR",
+"cod": "51718011",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "LANTERNA PARACHOQUE TRASEIRO LUZ DE RÉ FIAT PUNTO 07/12 LE BICOLOR",
+"cod": "51718013",
+"obs": "LE"
+},
+{
+"peca": "refletor",
+"texto": "LANTERNA PARACHOQUE TRASEIRO NEBLINA HYUNDAI SANTA FÉ 06>10 LD VERMELHO",
+"cod": "92408-2B10",
+"obs": "LD"
+},
+{
+"peca": "refletor",
+"texto": "LANTERNA PARACHOQUE TRASEIRO NEBLINA HYUNDAI SANTA FÉ 06>10 LE VERMELHO",
+"cod": "92409-2B10",
+"obs": "LE"
+},
+{
+"peca": "soquete",
+"texto": "SOQUETE ISOLADO MB/SCÂNIA",
+"cod": "3455440193",
+"obs": ""
+},
+{
+"peca": "soquete",
+"texto": "SOQUETE VW LANTERNA TRASEIRA VW/FAFÁ",
+"cod": "1119452652",
+"obs": ""
+},
+{
+"peca": "soquete",
+"texto": "SOQUETE VW PISCA FUSCA",
+"cod": "113953051-1",
+"obs": ""
+},
+{
+"peca": "soquete",
+"texto": "SOQUETE GM GLOBO ÓPTICO CELTA/S-10/CORSA/FIAT",
+"cod": "90443393",
+"obs": ""
+},
+{
+"peca": "soquete",
+"texto": "SOQUETE NYLON 1 PÓLO S/GARRA (LS119) NYLON 1 PÓLO C/GARRA (LS119-G)",
+"cod": "1119452451",
+"obs": ""
+},
+{
+"peca": "soquete",
+"texto": "SOQUETE NYLON 2 PÓLOS",
+"cod": "1119452452",
+"obs": ""
+},
+{
+"peca": "soquete",
+"texto": "SOQUETE NYLON 2 PÓLOS C/ GARRA",
+"cod": "102945245-2",
+"obs": ""
+},
+{
+"peca": "soquete",
+"texto": "SOQUETE VW LANTERNA DE PLACA GOL 96",
+"cod": "377943117",
+"obs": ""
+},
+{
+"peca": "interruptor-porta",
+"texto": "INTERRUPTOR DE PORTA GM CHEVETTE 84/...",
+"cod": "8940745",
+"obs": ""
+},
+{
+"peca": "interruptor-porta",
+"texto": "INTERRUPTOR DE PORTA VW SEDAN",
+"cod": "1139475612",
+"obs": ""
+},
+{
+"peca": "interruptor-porta",
+"texto": "INTERRUPTOR DE PORTA FIAT CURTO",
+"cod": "4102793",
+"obs": ""
+},
+{
+"peca": "interruptor-porta",
+"texto": "INTERRUPTOR DE PORTA GM OPALA CURTO",
+"cod": "2886712",
+"obs": ""
+},
+{
+"peca": "interruptor-porta",
+"texto": "INTERRUPTOR DE PORTA GM OPALA LONGO - PORTA MALAS",
+"cod": "94611136",
+"obs": ""
+},
+{
+"peca": "interruptor-porta",
+"texto": "INTERRUPTOR DE PORTA GM MONZA CURTO",
+"cod": "90087763",
+"obs": ""
+},
+{
+"peca": "interruptor-porta",
+"texto": "INTERRUPTOR DE PORTA GM MONZA LONGO",
+"cod": "90087763",
+"obs": ""
+},
+{
+"peca": "interruptor-porta",
+"texto": "INTERRUPTOR DE PORTA FORD 1 PÓLO",
+"cod": "542947561A",
+"obs": ""
+},
+{
+"peca": "interruptor-porta",
+"texto": "INTERRUPTOR DE PORTA VW MODERNO",
+"cod": "337947561-D",
+"obs": ""
+},
+{
+"peca": "interruptor-porta",
+"texto": "INTERRUPTOR DE PORTA GM CORSA",
+"cod": "90843756",
+"obs": ""
+},
+{
+"peca": "interruptor-porta",
+"texto": "INTERRUPTOR DE PORTA FORD CORCEL/BELINA",
+"cod": "57714",
+"obs": ""
+},
+{
+"peca": "interruptor-porta",
+"texto": "INTERRUPTOR DE PORTA FIAT UNO",
+"cod": "75273790",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"texto": "BICO EJETOR DE ÁGUA MB 608/1113 ATÉ 2213 CABINE BAIXA 1 SAÍDA",
+"cod": "3318697047",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"texto": "BICO EJETOR DE ÁGUA VW SEDAN/BRASÍLIA/VARIANT/TL",
+"cod": "111955993-1",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"texto": "BICO EJETOR DE ÁGUA GM MONZA TODOS",
+"cod": "93269438",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"texto": "BICO EJETOR DE ÁGUA FIAT UNO/MILLE/PRÊMIO/ELBA",
+"cod": "7656464",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"texto": "BICO EJETOR DE ÁGUA MB 1113 2 SAÍDAS",
+"cod": "3448697247",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"texto": "BICO EJETOR DE ÁGUA SCÂNIA",
+"cod": "1344404",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"texto": "BICO EJETOR DE ÁGUA GM CELTA TODOS",
+"cod": "93260350",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"texto": "BICO EJETOR DE ÁGUA PEUGEOT/CITROEN",
+"cod": "6438J2",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"texto": "BICO EJETOR DE ÁGUA RENAULT CLIO",
+"cod": "7700413545",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"texto": "BICO EJETOR DE ÁGUA CAMINHÃO VW 2001/...",
+"cod": "2R0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"texto": "BICO EJETOR DE ÁGUA TOYOTA COROLLA C/GUARNIÇÃO",
+"cod": "8538144010",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"texto": "BICO EJETOR DE ÁGUA MERCEDES BENZ C/GUARNIÇÃO",
+"cod": "A6648603047",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"texto": "BICO EJETOR DE ÁGUA VW GOL GVI",
+"cod": "6E0955985-B",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"texto": "BICO EJETOR DE ÁGUA FORD CARGO",
+"cod": "4132664",
+"obs": ""
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO UNIVERSAL GRANDE CAMINHÃO/ÔNIBUS FORD/MB/GM LISO OU TEXTURIZADO",
+"cod": "3258101016",
+"obs": ""
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO UNIVERSAL GRANDE CAMINHÃO/ÔNIBUS FORD/MB/GM VIDRO CONVEXO LISO",
+"cod": "3258101016",
+"obs": ""
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO UNIVERSAL MÉDIO CAMINHÃO/ÔNIBUS FORD/MB/GM LISO OU TEXTURIZADO",
+"cod": "6888107216",
+"obs": ""
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO UNIVERSAL MÉDIO CAMINHÃO/ÔNIBUS FORD/MB/GM VIDRO CONVEXO LISO OU TEXTURIZADO",
+"cod": "6888107216",
+"obs": ""
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO UNIVERSAL PEQUENO CAMINHÃO/ÔNIBUS/PICK-UP/ KOMBI/TRAILLER",
+"cod": "3258101017",
+"obs": ""
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO RETROVISOR EXTERNO CAMINHÃO SCÂNIA/VOLVO/ ÔNIBUS RODOVÍARIO LD DUPLO (BI-PARTIDO)",
+"cod": "32707",
+"obs": "LD"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO RETROVISOR EXTERNO CAMINHÃO SCÂNIA/VOLVO/ ÔNIBUS RODOVÍARIO LD DUPLO (BI-PARTIDO)",
+"cod": "32717",
+"obs": "LD"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO MB HPN/COMIL/BUSSCAR VIDRO PLANO",
+"cod": "3848107116",
+"obs": ""
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO CAMINHÃO SCÂNIA/VOLVO/ ÔNIBUS RODOVÍARIO VIDRO PLANO",
+"cod": "32727",
+"obs": ""
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO CAMINHÃO SCÂNIA/VOLVO/ ÔNIBUS RODOVÍARIO VIDRO CONVEXO",
+"cod": "32727",
+"obs": ""
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO MB HPN/COMIL/BUSSCAR VIDRO CONVEXO",
+"cod": "3848107116",
+"obs": ""
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO CAMINHÃO VW 2005 VIDRO PLANO",
+"cod": "2R0857507-A",
+"obs": ""
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO MB HPN/COMIL/BUSSCAR VOLVO NL LD DUPLO (BI-PARTIDO)",
+"cod": "3848107116",
+"obs": "LD"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO UNIVERSAL ÔNIBUS FORD/MB/GM LD DUPLO (BI-PARTIDO)",
+"cod": "3258101016",
+"obs": "LD"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO MB HPN/COMIL/BUSSCAR VOLVO NL LE DUPLO (BI-PARTIDO)",
+"cod": "3848107116",
+"obs": "LE"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO UNIVERSAL ÔNIBUS FORD/MB/GM LE DUPLO (BI-PARTIDO)",
+"cod": "3258101016",
+"obs": "LE"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO MB AXOR/ATEGO VIDRO PLANO",
+"cod": "0028101316",
+"obs": ""
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO MB AXOR/ATEGO VIDRO CONVEXO",
+"cod": "100138",
+"obs": ""
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO MB ACCELO/VW 00/04 VIDRO PLANO",
+"cod": "9798100616",
+"obs": ""
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO VW CONSTELATION MB 1938 VIDRO PLANO",
+"cod": "2R2857513999",
+"obs": ""
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO VW CONSTELATION MB 1938 VIDRO CONVEXO",
+"cod": "2R2857513999-CV",
+"obs": ""
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO VW CONSTELATION MB 1938 DUPLO (BI-PARTIDO)",
+"cod": "2R2857513999-BI",
+"obs": ""
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO FORD CARGO DUPLO (BI-PARTIDO) VIDRO CONVEXO (NAS 2 PARTES)",
+"cod": "2/BG8X17K706CA",
+"obs": ""
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO MB AXOR/ATEGO/1938 MODERNO LE VIDRO CONVEXO",
+"cod": "A0028101316",
+"obs": "LE"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO AUXILIAR MB AXOR/ATEGO/1938 MODERNO LD/LE (BI-LATERAL) VIDRO CONVEXO",
+"cod": "A0028101916",
+"obs": "LD"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO MB AXOR/ATEGO/1938 MODERNO LD VIDRO CONVEXO",
+"cod": "A0028101416",
+"obs": "LD"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO SCANIA S4 TODOS LD COMPLETO C/AUXILIAR SEM DESEMBAÇADOR",
+"cod": "1952574",
+"obs": "LD"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO SCANIA S4 TODOS LE COMPLETO C/AUXILIAR SEM DESEMBAÇADOR",
+"cod": "2256918",
+"obs": "LE"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO SCANIA S4 TODOS LE COMPLETO COM DESEMBAÇADOR",
+"cod": "1952573",
+"obs": "LE"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO SCANIA S4 TODOS LE COMPLETO SEM DESEMBAÇADOR",
+"cod": "1952573-SD",
+"obs": "LE"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO VOLVO NH / FN TODOS LE COMPLETO COM DESEMBAÇADOR",
+"cod": "3980931-20707267",
+"obs": "LE"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO VOLVO NH / FN TODOS LD COMPLETO COM DESEMBAÇADOR",
+"cod": "21097923-21103767-3980933",
+"obs": "LD"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO VOLVO NH / FN TODOS LE COMPLETO SEM DESEMBAÇADOR",
+"cod": "593716031-3980922",
+"obs": "LE"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO VOLVO NH / FN TODOS LD COMPLETO SEM DESEMBAÇADOR",
+"cod": "593716041-3980924",
+"obs": "LD"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO SCANIA S4 TODOS LD COMPLETO C/AUXILIAR COM DESEMBAÇADOR",
+"cod": "1952574",
+"obs": "LD"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO SCANIA S4 TODOS LE COMPLETO C/AUXILIAR COM DESEMBAÇADOR",
+"cod": "2256918",
+"obs": "LE"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO SCANIA S4 CANAVIEIRO LE COMPLETO C/AUXILIAR COM DESEMBAÇADOR",
+"cod": "1484041",
+"obs": "LE"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO SCANIA S4 CANAVIEIRO LE COMPLETO C/AUXILIAR SEM DESEMBAÇADOR",
+"cod": "1484037",
+"obs": "LE"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO SCANIA S4 CANAVIEIRO LD COMPLETO C/AUXILIAR COM DESEMBAÇADOR",
+"cod": "1484042",
+"obs": "LD"
+},
+{
+"peca": "retrovisor",
+"texto": "RETROVISOR EXTERNO SCANIA S4 CANAVIEIRO LD COMPLETO C/AUXILIAR SEM DESEMBAÇADOR",
+"cod": "1484038",
+"obs": "LD"
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA GM S10 13/...",
+"cod": "52016718",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA MB SPRINTER APÓS 13",
+"cod": "A9069062100",
+"obs": ""
+},
+{
+"peca": "luz-placa",
+"texto": "LANTERNA DE PLACA RENAULT MASTER APÓS 14",
+"cod": "8200480127",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO VW CAMINHÃO VW",
+"cod": "ZBE94711",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO VW CAMINHÃO VW (ACRÍLICO)",
+"cod": "113947111-2",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO VW KOMBI 99/ GOL/PARATI S/ TEMPORIZADOR",
+"cod": "94105-94111",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO VW CAMINHÃO VW S/ DIRECIONADOR DE FOCO",
+"cod": "325947111375",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "LANTERNA DE TETO VW CAMINHÃO VW C/ DIRECIONADOR DE FOCO",
+"cod": "3259471114375",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL FIAT DUCATO ÂMBAR/CRISTAL C/ SOQUETE (ACRÍLICO)",
+"cod": "1301076080",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL RENAULT TODOS ÂMBAR/CRISTAL/FUMÊ S/ SOQUETE (ACRÍLICO)",
+"cod": "7700410754",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL RENAULT TODOS ÂMBAR/CRISTAL/FUMÊ C/ SOQUETE (ACRÍLICO)",
+"cod": "7700410754",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL FIAT DUCATO ÂMBAR/CRISTAL S/ SOQUETE (ACRÍLICO)",
+"cod": "1301076080",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL VW CAMINHÃO CONSTELATION ÂMBAR/CRISTAL C/ 2 SOQUETES (ACRÍLICO)",
+"cod": "2R2/953037",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL VW CAMINHÃO CONSTELATION ÂMBAR/CRISTAL C/ 2 SOQUETES (PS)",
+"cod": "2R2/953037",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL ESTRIBO MB CAMINHÃO ATEGO TODOS C/ SOQUETE ÂMBAR/CRISTAL (ACRÍLICO)",
+"cod": "9738200421",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL ESTRIBO MB CAMINHÃO ATEGO TODOS C/ SOQUETE ÂMBAR/CRISTAL (PS)",
+"cod": "9738200421",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL RENAULT MASTER 13/... ÂMBAR/CRISTAL",
+"cod": "261B00001R",
+"obs": ""
+},
+{
+"peca": "pisca-diant",
+"texto": "LANTERNA LATERAL MB SPRINTER APÓS 13 ÂMBAR/CRISTAL",
+"cod": "A0038202956",
+"obs": ""
+},
+{
+"peca": "soquete",
+"texto": "SOQUETE ISOLADO MB/SCÂNIA",
+"cod": "0005451019",
+"obs": ""
+},
+{
+"peca": "soquete",
+"texto": "SOQUETE GM GLOBO ÓPTICO CELTA/S-10/CORSA/FIAT",
+"cod": "90443393",
+"obs": ""
+},
+{
+"peca": "soquete",
+"texto": "SOQUETE INDICADOR DE PAINEL MB ÔNIBUS/CAMINHÃO MODELO ANTIGO",
+"cod": "0015450615",
+"obs": ""
+},
+{
+"peca": "soquete",
+"texto": "SOQUETE INDICADOR DE PAINEL MB ÔNIBUS/CAMINHÃO MODELO MODERNO",
+"cod": "3455457115",
+"obs": ""
+},
+{
+"peca": "soquete",
+"texto": "SOQUETE VW LANTERNA DE PLACA GOL 96",
+"cod": "377943117",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"texto": "BICO EJETOR DE ÁGUA MB 608/1113 ATÉ 2213 CABINE BAIXA 1 SAÍDA",
+"cod": "3318697047",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"texto": "BICO EJETOR DE ÁGUA MB 1113 2 SAÍDAS",
+"cod": "3448697247",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"texto": "BICO EJETOR DE ÁGUA MERCEDES BENZ",
+"cod": "111955993-1",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"texto": "BICO EJETOR DE ÁGUA SCÂNIA",
+"cod": "1344404",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"texto": "BICO EJETOR DE ÁGUA VW CAMINHÃO 2001/...",
+"cod": "2R0955985",
+"obs": ""
+},
+{
+"peca": "esguicho",
+"texto": "BICO EJETOR DE ÁGUA FORD CARGO",
+"cod": "4132664",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "FIAT PALIO 96/00 YOUNG 01/02 SIENA 98/00 STRADA 99/01 PALIO WEEKEND 97/00",
+"cod": "716221631",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "FIAT PALIO 04/ WEEKEND 04/ STRADA 04/ ",
+"cod": "100177560",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "FIAT PALIO 01/03 WEEKEND 01/03 SIENA 01/03 STRADA 02/03",
+"cod": "100177562",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "FIAT SIENA-WEEKEND 04/  IDEA 06/10 UNO 10/  NOVO PALIO 11/ ",
+"cod": "100176278",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "FIAT PALIO 01/03 WEEKEND 01/03 SIENA 01/03",
+"cod": "100152483",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "FIAT UNO-PRÊMIO-SIENA-PALIO WEEKEND",
+"cod": "59465670",
+"obs": ""
+},
+{
+"peca": "luz-teto",
+"texto": "FIAT UNO-PRÊMIO-SIENA-PALIO WEEKEND 96/02",
+"cod": "718642631",
+"obs": ""
+},
+{
+"peca": "mac-int",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL",
+"de": 2009,
+"ate": 2018,
+"cod": "5U0837113",
+"obs": "LE"
+},
+{
+"peca": "mac-int",
+"marca": "VOLKSWAGEN",
+"modelo": "VOYAGE",
+"de": 2009,
+"ate": 2018,
+"cod": "5U0837113",
+"obs": "LE"
+},
+{
+"peca": "mac-int",
+"marca": "VOLKSWAGEN",
+"modelo": "SAVEIRO",
+"de": 2009,
+"ate": 2018,
+"cod": "5U0837113",
+"obs": "LE"
+},
+{
+"peca": "mac-int",
+"marca": "VOLKSWAGEN",
+"modelo": "GOL",
+"de": 2009,
+"ate": 2018,
+"cod": "5U0837114",
+"obs": "LD"
+},
+{
+"peca": "mac-int",
+"marca": "VOLKSWAGEN",
+"modelo": "VOYAGE",
+"de": 2009,
+"ate": 2018,
+"cod": "5U0837114",
+"obs": "LD"
+},
+{
+"peca": "mac-int",
+"marca": "VOLKSWAGEN",
+"modelo": "SAVEIRO",
+"de": 2009,
+"ate": 2018,
+"cod": "5U0837114",
+"obs": "LD"
+}
+]

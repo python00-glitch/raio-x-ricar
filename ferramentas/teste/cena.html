@@ -1,0 +1,20 @@
+<!DOCTYPE html><meta charset="utf-8"><title>…</title><meta name="viewport" content="width=device-width"><link rel="stylesheet" href="../../css/app.css">
+<style>html,body{margin:0;background:#020b4a;overflow:hidden}#g{display:grid;gap:4px;height:100vh}#g>div{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 62%,#0a2380,#020b4a 68%)}</style><div id="g"></div>
+<script type="module">
+// prova da cena: ?v=Gol G5|id & l=zona:conjunto:peca:componente,… & cols=3 & s=segundos
+import { carregar, D, pecasDe, nomeCarro } from '../../js/dados.js';
+import { criarCena } from '../../js/cena.js';
+import { malhaDe } from '../../js/reais.js';
+import { CONJUNTOS } from '../../js/montagem.js';
+const q = new URLSearchParams(location.search), l = (q.get('l') || 'frente:0').split(','), g = document.getElementById('g'), n = +(q.get('cols') || 3);
+g.style.gridTemplateColumns = `repeat(${n}, 1fr)`;
+await carregar('../../data/'); const a = q.get('v') || 'golg5', v = D.v.get(+a) || D.veiculos.find(x => x.x === a) || D.veiculos.find(x => nomeCarro(x) === a);
+window.cs = [];
+for (const it of l) {
+  const [z, k = '0', p, i] = it.split(':'), d = document.createElement('div'); g.append(d); const c = criarCena(d, { nomes: Object.fromEntries(D.zonas.map(z => [z.id, z.n])) }); cs.push(c);
+  const { M, base } = await malhaDe(v, D).catch(() => ({ M: null })); c.carro(v, M, base); if (z === 'geral') { if (k === '1') c.raiox(1); continue; }
+  const todas = pecasDe({ v, ano: null, motor: null }, z), ids = CONJUNTOS[z][+k][2], li = ids.map(id => todas.find(p => p.id === id)).filter(Boolean); c.zona(z, li);
+  if (p) setTimeout(() => { c.peca(D.p.get(p).f, p); if (i) setTimeout(() => c.parte(+i), 1500); }, 1800);
+}
+setTimeout(() => { document.title = 'pronto'; console.log(JSON.stringify(cs.map(c => c.estado()))); }, (+(q.get('s') || 5)) * 1000);
+</script>

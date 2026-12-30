@@ -1,0 +1,4808 @@
+[
+{
+"marca": "Alfa Romeu",
+"modelo": "145",
+"de": 1971,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H1",
+"milha": "H3"
+},
+{
+"marca": "Alfa Romeu",
+"modelo": "155",
+"de": 1971,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H1",
+"milha": "H3"
+},
+{
+"marca": "Alfa Romeu",
+"modelo": "156",
+"de": 1971,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Alfa Romeu",
+"modelo": "164",
+"de": 1971,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H1",
+"milha": "H3"
+},
+{
+"marca": "Alfa Romeu",
+"modelo": "166",
+"de": 1971,
+"ate": 2026,
+"alto": "HB3",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Alfa Romeu",
+"modelo": "Spider",
+"de": 1971,
+"ate": 2026,
+"alto": "HB3",
+"baixo": "HB3",
+"milha": "H3"
+},
+{
+"marca": "Audi",
+"modelo": "A1",
+"de": 2011,
+"ate": 2012,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Audi",
+"modelo": "A3",
+"de": 2001,
+"ate": 2006,
+"alto": "H7",
+"baixo": "H1",
+"milha": "H7"
+},
+{
+"marca": "Audi",
+"modelo": "A3",
+"de": 2007,
+"ate": 2008,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H7"
+},
+{
+"marca": "Audi",
+"modelo": "A3",
+"de": 2003,
+"ate": 2013,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Audi",
+"modelo": "A3",
+"de": 2014,
+"ate": 2026,
+"alto": "H15",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Audi",
+"modelo": "A4",
+"de": 1996,
+"ate": 1998,
+"alto": "H7/H4",
+"baixo": "H7/H4",
+"milha": "H1"
+},
+{
+"marca": "Audi",
+"modelo": "A4",
+"de": 1999,
+"ate": 1999,
+"alto": "H7/H4",
+"baixo": "H7/H4",
+"milha": "H7"
+},
+{
+"marca": "Audi",
+"modelo": "A4",
+"de": 2000,
+"ate": 2008,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Audi",
+"modelo": "A4",
+"de": 2009,
+"ate": 2014,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H11/H8"
+},
+{
+"marca": "Audi",
+"modelo": "A4",
+"de": 2015,
+"ate": 2016,
+"alto": "DS1",
+"baixo": "DS1",
+"milha": "H18"
+},
+{
+"marca": "Audi",
+"modelo": "A5",
+"de": 2007,
+"ate": 2016,
+"alto": "H7/H15",
+"baixo": "H7",
+"milha": "H11/H8"
+},
+{
+"marca": "Audi",
+"modelo": "A6",
+"de": 1997,
+"ate": 2001,
+"alto": "H7",
+"baixo": "H1",
+"milha": "H3"
+},
+{
+"marca": "Audi",
+"modelo": "A6",
+"de": 2002,
+"ate": 2004,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H7"
+},
+{
+"marca": "Audi",
+"modelo": "A6",
+"de": 2005,
+"ate": 2008,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H7"
+},
+{
+"marca": "Audi",
+"modelo": "A6",
+"de": 2009,
+"ate": 2018,
+"alto": "H15",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Audi",
+"modelo": "A7",
+"de": 2011,
+"ate": 2017,
+"alto": "-",
+"baixo": "-",
+"milha": ""
+},
+{
+"marca": "Audi",
+"modelo": "A8",
+"de": 2004,
+"ate": 2008,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Audi",
+"modelo": "A8",
+"de": 2009,
+"ate": 2014,
+"alto": "-",
+"baixo": "-",
+"milha": ""
+},
+{
+"marca": "Audi",
+"modelo": "Q3",
+"de": 2009,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Audi",
+"modelo": "Q5",
+"de": 2009,
+"ate": 2016,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Audi",
+"modelo": "Q7",
+"de": 2006,
+"ate": 2009,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H7"
+},
+{
+"marca": "Audi",
+"modelo": "Q7",
+"de": 2010,
+"ate": 2016,
+"alto": "H15",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Audi",
+"modelo": "R8",
+"de": 2007,
+"ate": 2026,
+"alto": "-",
+"baixo": "-",
+"milha": ""
+},
+{
+"marca": "BMW",
+"modelo": "118i",
+"de": 2009,
+"ate": 2013,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "BMW",
+"modelo": "120i",
+"de": 2005,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "BMW",
+"modelo": "320i",
+"de": 2010,
+"ate": 2013,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "BMW",
+"modelo": "X1",
+"de": 2010,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "BMW",
+"modelo": "X3",
+"de": 2004,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H1",
+"milha": "H11"
+},
+{
+"marca": "BMW",
+"modelo": "X5",
+"de": 2003,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H1",
+"milha": "H11"
+},
+{
+"marca": "BMW",
+"modelo": "X6",
+"de": 2010,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "BMW",
+"modelo": "Z4",
+"de": 2003,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H1",
+"milha": "H11"
+},
+{
+"marca": "Chery",
+"modelo": "Celer",
+"de": 2013,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Chery",
+"modelo": "Cielo",
+"de": 2011,
+"ate": 2012,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H7"
+},
+{
+"marca": "Chery",
+"modelo": "Face",
+"de": 2011,
+"ate": 2014,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Chery",
+"modelo": "QQ",
+"de": 2011,
+"ate": 2019,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Chery",
+"modelo": "S18",
+"de": 2012,
+"ate": 2013,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Chery",
+"modelo": "Tiggo",
+"de": 2009,
+"ate": 2012,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Chery",
+"modelo": "Tiggo",
+"de": 2013,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H7"
+},
+{
+"marca": "Chery",
+"modelo": "Tiggo2",
+"de": 2018,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": ""
+},
+{
+"marca": "Chery",
+"modelo": "Tiggo 3X",
+"de": 2021,
+"ate": 2026,
+"alto": "-",
+"baixo": "-",
+"milha": ""
+},
+{
+"marca": "Chery",
+"modelo": "Tiggo 8",
+"de": 2020,
+"ate": 2026,
+"alto": "-",
+"baixo": "-",
+"milha": ""
+},
+{
+"marca": "Chery",
+"modelo": "Tiggo 7",
+"de": 2020,
+"ate": 2026,
+"alto": "-",
+"baixo": "-",
+"milha": "H3"
+},
+{
+"marca": "Chery",
+"modelo": "Tiggo 5X",
+"de": 2019,
+"ate": 2026,
+"alto": "-",
+"baixo": "-",
+"milha": "H11"
+},
+{
+"marca": "Chery",
+"modelo": "Arizzo 5",
+"de": 2018,
+"ate": 2026,
+"alto": "-",
+"baixo": "-",
+"milha": ""
+},
+{
+"marca": "Chery",
+"modelo": "Arizzo 6",
+"de": 2021,
+"ate": 2026,
+"alto": "-",
+"baixo": "-",
+"milha": ""
+},
+{
+"marca": "Chevrolet",
+"modelo": "Agile",
+"de": 2010,
+"ate": 2011,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Agile",
+"de": 2012,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H27"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Astra",
+"de": 1995,
+"ate": 1998,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Astra",
+"de": 1999,
+"ate": 2012,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Blazer",
+"de": 1995,
+"ate": 1998,
+"alto": "HB3",
+"baixo": "HB4",
+"milha": "HB4"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Bonanza",
+"de": 1989,
+"ate": 1994,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Chevrolet",
+"modelo": "C10",
+"de": 1971,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Chevrolet",
+"modelo": "C20",
+"de": 1971,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Chevrolet",
+"modelo": "Calibra",
+"de": 1994,
+"ate": 1995,
+"alto": "H1",
+"baixo": "H1",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Camaro",
+"de": 2009,
+"ate": 2014,
+"alto": "HB4",
+"baixo": "HB3",
+"milha": "H16"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Camaro",
+"de": 2015,
+"ate": 2026,
+"alto": "H13",
+"baixo": "H13",
+"milha": "H16"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Captiva",
+"de": 2008,
+"ate": 2017,
+"alto": "H11",
+"baixo": "HB3",
+"milha": "H8"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Celta",
+"de": 2000,
+"ate": 2005,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Celta",
+"de": 2006,
+"ate": 2015,
+"alto": "H4",
+"baixo": "H4",
+"milha": "HB4"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Chevette",
+"de": 1973,
+"ate": 1993,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Chevy",
+"de": 1981,
+"ate": 1993,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Classic",
+"de": 2010,
+"ate": 2016,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Cobalt",
+"de": 2011,
+"ate": 2016,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H27"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Cobalt",
+"de": 2017,
+"ate": 2019,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H27"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Corsa",
+"de": 1994,
+"ate": 2001,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Corsa",
+"de": 2002,
+"ate": 2012,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Corsa Classic",
+"de": 2002,
+"ate": 2009,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Cruze",
+"de": 2011,
+"ate": 2016,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H8"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Cruze LT",
+"de": 2017,
+"ate": 2019,
+"alto": "H15 (Sem projetor)",
+"baixo": "H7 (Sem projetor)",
+"milha": "H11"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Cruze LT",
+"de": 2017,
+"ate": 2019,
+"alto": "HB3 (Com projetor)",
+"baixo": "HB3 (Com projetor)",
+"milha": "H11"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Cruze",
+"de": 2020,
+"ate": 2026,
+"alto": "HB3 (Com projetor)",
+"baixo": "HB3 (Com projetor)",
+"milha": ""
+},
+{
+"marca": "Chevrolet",
+"modelo": "D-10/D-20",
+"de": 1997,
+"ate": 1997,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Kadentt",
+"de": 1985,
+"ate": 1996,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Malibu",
+"de": 2010,
+"ate": 2013,
+"alto": "HB3",
+"baixo": "H11",
+"milha": "H8"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Meriva",
+"de": 2002,
+"ate": 2012,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Montana",
+"de": 2003,
+"ate": 2003,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Monza",
+"de": 1982,
+"ate": 1996,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Omega",
+"de": 1992,
+"ate": 1998,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Omega",
+"de": 1999,
+"ate": 2004,
+"alto": "H7",
+"baixo": "DS2",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Omega",
+"de": 2005,
+"ate": 2012,
+"alto": "H9",
+"baixo": "H11",
+"milha": ""
+},
+{
+"marca": "Chevrolet",
+"modelo": "Onix",
+"de": 2012,
+"ate": 2019,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H27"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Onix",
+"de": 2020,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H16"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Opala",
+"de": 1968,
+"ate": 1992,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Caravan",
+"de": 1975,
+"ate": 1992,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Prisma",
+"de": 2006,
+"ate": 2012,
+"alto": "H4",
+"baixo": "H4",
+"milha": "HB4"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Prisma",
+"de": 2013,
+"ate": 2019,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H27"
+},
+{
+"marca": "Chevrolet",
+"modelo": "S10",
+"de": 1995,
+"ate": 2000,
+"alto": "HB3",
+"baixo": "HB4",
+"milha": "HB4"
+},
+{
+"marca": "Chevrolet",
+"modelo": "S10",
+"de": 2001,
+"ate": 2011,
+"alto": "H7",
+"baixo": "H1",
+"milha": "H1"
+},
+{
+"marca": "Chevrolet",
+"modelo": "S10",
+"de": 2012,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Spin",
+"de": 2012,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H27"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Silverado",
+"de": 1997,
+"ate": 2001,
+"alto": "HB3",
+"baixo": "HB4",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Sonic",
+"de": 2012,
+"ate": 2014,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H27"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Tigra",
+"de": 1971,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H1",
+"milha": ""
+},
+{
+"marca": "Chevrolet",
+"modelo": "Tracker",
+"de": 2001,
+"ate": 2009,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Tracker",
+"de": 2013,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Tracker",
+"de": 2017,
+"ate": 2019,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H16"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Tracker",
+"de": 2020,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": ""
+},
+{
+"marca": "Chevrolet",
+"modelo": "Trailblazer",
+"de": 2013,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": ""
+},
+{
+"marca": "Chevrolet",
+"modelo": "Vectra",
+"de": 1993,
+"ate": 1998,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Vectra",
+"de": 1999,
+"ate": 2011,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Vectra GT",
+"de": 2007,
+"ate": 2008,
+"alto": "H3",
+"baixo": "HB4",
+"milha": ""
+},
+{
+"marca": "Chevrolet",
+"modelo": "Zafira",
+"de": 2001,
+"ate": 2004,
+"alto": "HB3",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Zafira",
+"de": 2005,
+"ate": 2012,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Equinox",
+"de": 2017,
+"ate": 2026,
+"alto": "D5S",
+"baixo": "-",
+"milha": "H11"
+},
+{
+"marca": "Chrysler",
+"modelo": "300C",
+"de": 2004,
+"ate": 2011,
+"alto": "HB3",
+"baixo": "HB4",
+"milha": "H10"
+},
+{
+"marca": "Chrysler",
+"modelo": "300C",
+"de": 2012,
+"ate": 2026,
+"alto": "D3S",
+"baixo": "D3S",
+"milha": "H11"
+},
+{
+"marca": "Chrysler",
+"modelo": "Grand Caravan",
+"de": 1996,
+"ate": 2004,
+"alto": "HB5",
+"baixo": "HB5",
+"milha": "H3"
+},
+{
+"marca": "Chrysler",
+"modelo": "Grand Caravan",
+"de": 2005,
+"ate": 2007,
+"alto": "H7",
+"baixo": "HB5",
+"milha": "H3"
+},
+{
+"marca": "Chrysler",
+"modelo": "Neon",
+"de": 1995,
+"ate": 2005,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Chrysler",
+"modelo": "Polara",
+"de": 1973,
+"ate": 1981,
+"alto": "-",
+"baixo": "-",
+"milha": ""
+},
+{
+"marca": "Chrysler",
+"modelo": "PT Cruise",
+"de": 2001,
+"ate": 2010,
+"alto": "HB3",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Chrysler",
+"modelo": "Stratus",
+"de": 1995,
+"ate": 2000,
+"alto": "H4",
+"baixo": "H4",
+"milha": "HB4"
+},
+{
+"marca": "Chrysler",
+"modelo": "Town & Country",
+"de": 2011,
+"ate": 2016,
+"alto": "H11",
+"baixo": "H1",
+"milha": "H11"
+},
+{
+"marca": "Citroën",
+"modelo": "Aircross",
+"de": 2010,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H16"
+},
+{
+"marca": "Citroën",
+"modelo": "Berlingo",
+"de": 1996,
+"ate": 2019,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H1"
+},
+{
+"marca": "Citroën",
+"modelo": "C3",
+"de": 2003,
+"ate": 2012,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Citroën",
+"modelo": "C3",
+"de": 2013,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H16"
+},
+{
+"marca": "Citroën",
+"modelo": "C3 Picasso",
+"de": 2009,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H16"
+},
+{
+"marca": "Citroën",
+"modelo": "C3 XTR",
+"de": 2006,
+"ate": 2012,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H16"
+},
+{
+"marca": "Citroën",
+"modelo": "C4",
+"de": 2010,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7/D1S",
+"milha": "H16"
+},
+{
+"marca": "Citroën",
+"modelo": "C4 Grand Picasso",
+"de": 2006,
+"ate": 2014,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H16"
+},
+{
+"marca": "Citroën",
+"modelo": "C4 Louge",
+"de": 2013,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H16"
+},
+{
+"marca": "Citroën",
+"modelo": "C4 Pallas",
+"de": 2006,
+"ate": 2013,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H16"
+},
+{
+"marca": "Citroën",
+"modelo": "C4 Picasso",
+"de": 2006,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H16"
+},
+{
+"marca": "Citroën",
+"modelo": "C4 Cactus",
+"de": 2018,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Citroën",
+"modelo": "C5",
+"de": 2001,
+"ate": 2004,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Citroën",
+"modelo": "C5",
+"de": 2005,
+"ate": 2007,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H16"
+},
+{
+"marca": "Citroën",
+"modelo": "C5",
+"de": 2008,
+"ate": 2013,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Citroën",
+"modelo": "DS3",
+"de": 2008,
+"ate": 2013,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H16"
+},
+{
+"marca": "Citroën",
+"modelo": "DS4",
+"de": 2013,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H16"
+},
+{
+"marca": "Citroën",
+"modelo": "DS5",
+"de": 2013,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H16"
+},
+{
+"marca": "Citroën",
+"modelo": "Xsara",
+"de": 1997,
+"ate": 2000,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Citroën",
+"modelo": "Xsara",
+"de": 2001,
+"ate": 2004,
+"alto": "H1/H4",
+"baixo": "H7/H4",
+"milha": "H3"
+},
+{
+"marca": "Citroën",
+"modelo": "Xsara Picasso",
+"de": 1996,
+"ate": 2012,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H1"
+},
+{
+"marca": "Citroën",
+"modelo": "Jumpy",
+"de": 2018,
+"ate": 2026,
+"alto": "-",
+"baixo": "-",
+"milha": "H11"
+},
+{
+"marca": "Dodge",
+"modelo": "Dakota",
+"de": 1997,
+"ate": 2004,
+"alto": "HB5",
+"baixo": "HB5",
+"milha": "H11"
+},
+{
+"marca": "Dodge",
+"modelo": "Journey",
+"de": 2008,
+"ate": 2026,
+"alto": "HB3",
+"baixo": "H11",
+"milha": "H11"
+},
+{
+"marca": "Dodge",
+"modelo": "Ram",
+"de": 1994,
+"ate": 2001,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Dodge",
+"modelo": "Ram",
+"de": 1994,
+"ate": 2001,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Dodge",
+"modelo": "Ram",
+"de": 2002,
+"ate": 2005,
+"alto": "-",
+"baixo": "-",
+"milha": ""
+},
+{
+"marca": "Dodge",
+"modelo": "Ram",
+"de": 2005,
+"ate": 2010,
+"alto": "HB3",
+"baixo": "HB4",
+"milha": "HB4"
+},
+{
+"marca": "Fiat",
+"modelo": "147",
+"de": 1976,
+"ate": 1986,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Fiat",
+"modelo": "500 Mexicano",
+"de": 2009,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Fiat",
+"modelo": "500 Polones",
+"de": 2009,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Fiat",
+"modelo": "Argo",
+"de": 2017,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Fiat",
+"modelo": "Cronos",
+"de": 2017,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Fiat",
+"modelo": "Brava",
+"de": 1999,
+"ate": 2003,
+"alto": "H1",
+"baixo": "H1",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Bravo",
+"de": 2010,
+"ate": 2016,
+"alto": "H1",
+"baixo": "D1S",
+"milha": "H11"
+},
+{
+"marca": "Fiat",
+"modelo": "Doblo",
+"de": 2001,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Doblo Adventure",
+"de": 2003,
+"ate": 2009,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Ducato",
+"de": 1998,
+"ate": 2004,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Fiat",
+"modelo": "Ducato",
+"de": 2005,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Elba",
+"de": 1985,
+"ate": 1995,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Fiorino",
+"de": 1990,
+"ate": 2013,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H4"
+},
+{
+"marca": "Fiat",
+"modelo": "Fiorino",
+"de": 2014,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Freemont",
+"de": 2010,
+"ate": 2016,
+"alto": "HB3",
+"baixo": "H1",
+"milha": "H16"
+},
+{
+"marca": "Fiat",
+"modelo": "Grand Siena",
+"de": 2012,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Idea",
+"de": 2005,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Linea",
+"de": 2007,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Marea 1.6/1.8",
+"de": 1971,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H1",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Marea Turbo",
+"de": 1971,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H1",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Mobi",
+"de": 2016,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Fiat",
+"modelo": "Oggi",
+"de": 1971,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Fiat",
+"modelo": "Palio Adventure",
+"de": 2001,
+"ate": 2019,
+"alto": "H1/H4",
+"baixo": "H7/H4",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Palio G1",
+"de": 1996,
+"ate": 2002,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Palio G2",
+"de": 2001,
+"ate": 2007,
+"alto": "H7",
+"baixo": "H1",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Palio G3",
+"de": 2004,
+"ate": 2014,
+"alto": "H7",
+"baixo": "H1",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Palio G4",
+"de": 2008,
+"ate": 2012,
+"alto": "H1/H4",
+"baixo": "H7/H4",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Palio G5",
+"de": 2012,
+"ate": 2017,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Palio Weekend",
+"de": 1996,
+"ate": 2002,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Palio Weekend",
+"de": 2001,
+"ate": 2017,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Panorama",
+"de": 1971,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Fiat",
+"modelo": "Prêmio",
+"de": 1985,
+"ate": 1995,
+"alto": "H4",
+"baixo": "H4",
+"milha": "h1"
+},
+{
+"marca": "Fiat",
+"modelo": "Punto",
+"de": 2008,
+"ate": 2017,
+"alto": "H4",
+"baixo": "H4",
+"milha": "h1"
+},
+{
+"marca": "Fiat",
+"modelo": "Siena G1",
+"de": 1996,
+"ate": 2002,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Siena G2",
+"de": 2002,
+"ate": 2007,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Siena G3",
+"de": 2004,
+"ate": 2008,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Siena G4",
+"de": 2009,
+"ate": 2013,
+"alto": "H1/H4",
+"baixo": "H7/H4",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Siena G5",
+"de": 2013,
+"ate": 2017,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Siena G5",
+"de": 2013,
+"ate": 2017,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Stilo",
+"de": 1971,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Strada G1",
+"de": 1996,
+"ate": 2000,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Strada G2",
+"de": 2001,
+"ate": 2004,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Strada G3",
+"de": 2004,
+"ate": 2008,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Strada G4",
+"de": 2009,
+"ate": 2013,
+"alto": "H1/H4",
+"baixo": "H7/H4",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Strada G5",
+"de": 2014,
+"ate": 2020,
+"alto": "H1/H4",
+"baixo": "H7/H4",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Strada G6",
+"de": 2021,
+"ate": 2026,
+"alto": "-",
+"baixo": "-",
+"milha": "H8"
+},
+{
+"marca": "Fiat",
+"modelo": "Strada G6",
+"de": 2021,
+"ate": 2026,
+"alto": "-",
+"baixo": "-",
+"milha": "H8"
+},
+{
+"marca": "Fiat",
+"modelo": "Tempra",
+"de": 1991,
+"ate": 1995,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H1"
+},
+{
+"marca": "Fiat",
+"modelo": "Tempra",
+"de": 1996,
+"ate": 1999,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Fiat",
+"modelo": "Tipo",
+"de": 1993,
+"ate": 1997,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Fiat",
+"modelo": "Toro",
+"de": 2016,
+"ate": 2021,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H11/H8"
+},
+{
+"marca": "Fiat",
+"modelo": "Uno",
+"de": 1985,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H1"
+},
+{
+"marca": "Ford",
+"modelo": "Belina",
+"de": 1970,
+"ate": 1977,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Ford",
+"modelo": "Belina II",
+"de": 1978,
+"ate": 1991,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Ford",
+"modelo": "Corcel",
+"de": 1968,
+"ate": 1978,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Ford",
+"modelo": "Courier",
+"de": 1996,
+"ate": 1999,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Ford",
+"modelo": "Courier",
+"de": 2000,
+"ate": 2013,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Ford",
+"modelo": "Del Rey",
+"de": 1981,
+"ate": 1984,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Ford",
+"modelo": "Ecosport",
+"de": 2003,
+"ate": 2012,
+"alto": "H4",
+"baixo": "H4",
+"milha": "HB4"
+},
+{
+"marca": "Ford",
+"modelo": "Ecosport",
+"de": 2013,
+"ate": 2017,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Ford",
+"modelo": "Ecosport",
+"de": 2018,
+"ate": 2020,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Ford",
+"modelo": "Edge",
+"de": 2008,
+"ate": 2016,
+"alto": "HB3",
+"baixo": "H11",
+"milha": "H8"
+},
+{
+"marca": "Ford",
+"modelo": "Escot",
+"de": 1983,
+"ate": 1996,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Ford",
+"modelo": "Explore",
+"de": 1995,
+"ate": 2001,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Ford",
+"modelo": "Explore",
+"de": 2002,
+"ate": 2005,
+"alto": "HB5",
+"baixo": "HB5",
+"milha": "H3"
+},
+{
+"marca": "Ford",
+"modelo": "F1000",
+"de": 1979,
+"ate": 1998,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Ford",
+"modelo": "F250",
+"de": 1999,
+"ate": 2004,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Ford",
+"modelo": "F250",
+"de": 2005,
+"ate": 2013,
+"alto": "HB5",
+"baixo": "HB5",
+"milha": ""
+},
+{
+"marca": "Ford",
+"modelo": "Fiesta",
+"de": 1993,
+"ate": 1995,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Ford",
+"modelo": "Fiesta",
+"de": 1996,
+"ate": 2001,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Ford",
+"modelo": "Fiesta",
+"de": 2002,
+"ate": 2006,
+"alto": "H4",
+"baixo": "H4",
+"milha": "HB4"
+},
+{
+"marca": "Ford",
+"modelo": "Fiesta",
+"de": 2007,
+"ate": 2010,
+"alto": "H1",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Ford",
+"modelo": "Fiesta",
+"de": 2011,
+"ate": 2014,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Ford",
+"modelo": "Fiesta Sedan",
+"de": 1996,
+"ate": 1999,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Ford",
+"modelo": "Fiesta Sedan",
+"de": 2000,
+"ate": 2003,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Ford",
+"modelo": "Fiesta Sedan",
+"de": 2002,
+"ate": 2006,
+"alto": "H4",
+"baixo": "H4",
+"milha": "HB4"
+},
+{
+"marca": "Ford",
+"modelo": "Fiesta Sedan",
+"de": 2007,
+"ate": 2011,
+"alto": "H1",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Ford",
+"modelo": "Fiesta Sedan",
+"de": 2011,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Ford",
+"modelo": "Focus",
+"de": 2000,
+"ate": 2004,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Ford",
+"modelo": "Focus",
+"de": 2005,
+"ate": 2019,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Ford",
+"modelo": "Fusion",
+"de": 2006,
+"ate": 2013,
+"alto": "H11",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Ford",
+"modelo": "Fusion",
+"de": 2014,
+"ate": 2016,
+"alto": "H7",
+"baixo": "H11",
+"milha": "H11"
+},
+{
+"marca": "Ford",
+"modelo": "Ka",
+"de": 1997,
+"ate": 2007,
+"alto": "H1",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Ford",
+"modelo": "Ka",
+"de": 2008,
+"ate": 2014,
+"alto": "H4",
+"baixo": "H4",
+"milha": "HB4"
+},
+{
+"marca": "Ford",
+"modelo": "Ka/Ka+",
+"de": 2015,
+"ate": 2020,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Ford",
+"modelo": "Mondeo",
+"de": 1994,
+"ate": 1998,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Ford",
+"modelo": "Mondeo",
+"de": 2001,
+"ate": 2006,
+"alto": "H11",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Ford",
+"modelo": "New Fiesta Mexicano",
+"de": 2011,
+"ate": 2014,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Ford",
+"modelo": "New Fiesta Nacional",
+"de": 2015,
+"ate": 2020,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Ford",
+"modelo": "Pampa/Del rey",
+"de": 1988,
+"ate": 1992,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Ford",
+"modelo": "Ranger",
+"de": 1993,
+"ate": 1997,
+"alto": "HB5",
+"baixo": "HB5",
+"milha": "H3"
+},
+{
+"marca": "Ford",
+"modelo": "Ranger",
+"de": 1998,
+"ate": 2004,
+"alto": "HB5",
+"baixo": "HB5",
+"milha": "HB4"
+},
+{
+"marca": "Ford",
+"modelo": "Ranger",
+"de": 2005,
+"ate": 2012,
+"alto": "H4",
+"baixo": "H4",
+"milha": "HB4"
+},
+{
+"marca": "Ford",
+"modelo": "Ranger",
+"de": 2012,
+"ate": 2016,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Ford",
+"modelo": "Ranger",
+"de": 2017,
+"ate": 2026,
+"alto": "HB3/H15",
+"baixo": "H11",
+"milha": "H11"
+},
+{
+"marca": "Ford",
+"modelo": "Royale",
+"de": 1992,
+"ate": 1996,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Ford",
+"modelo": "Taurus",
+"de": 1986,
+"ate": 1998,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Ford",
+"modelo": "Verona",
+"de": 1990,
+"ate": 1996,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Ford",
+"modelo": "Versailles",
+"de": 1991,
+"ate": 1996,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Honda",
+"modelo": "Accord",
+"de": 1998,
+"ate": 2007,
+"alto": "HB3",
+"baixo": "HB4",
+"milha": ""
+},
+{
+"marca": "Honda",
+"modelo": "Accord",
+"de": 2008,
+"ate": 2016,
+"alto": "HB3",
+"baixo": "D2R",
+"milha": "H11"
+},
+{
+"marca": "Honda",
+"modelo": "City",
+"de": 2009,
+"ate": 2014,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Honda",
+"modelo": "City",
+"de": 2015,
+"ate": 2021,
+"alto": "HB3",
+"baixo": "H11",
+"milha": "H11"
+},
+{
+"marca": "Honda",
+"modelo": "Civic",
+"de": 1992,
+"ate": 2003,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Honda",
+"modelo": "Civic",
+"de": 2004,
+"ate": 2011,
+"alto": "HB3",
+"baixo": "HB3",
+"milha": "H11"
+},
+{
+"marca": "Honda",
+"modelo": "Civic",
+"de": 2012,
+"ate": 2016,
+"alto": "HB3",
+"baixo": "H11",
+"milha": "H11"
+},
+{
+"marca": "Honda",
+"modelo": "Civic",
+"de": 2017,
+"ate": 2026,
+"alto": "H11",
+"baixo": "HB3",
+"milha": "H11"
+},
+{
+"marca": "Honda",
+"modelo": "CR-V",
+"de": 2008,
+"ate": 2017,
+"alto": "HB3",
+"baixo": "H1",
+"milha": "H11"
+},
+{
+"marca": "Honda",
+"modelo": "Fit",
+"de": 2003,
+"ate": 2017,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Honda",
+"modelo": "Fit",
+"de": 2018,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H8"
+},
+{
+"marca": "Honda",
+"modelo": "HR-V",
+"de": 2015,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H8"
+},
+{
+"marca": "Honda",
+"modelo": "WR-V",
+"de": 2017,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Hyundai",
+"modelo": "Azera",
+"de": 2007,
+"ate": 2017,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Hyundai",
+"modelo": "Creta 1.6",
+"de": 2017,
+"ate": 2021,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H8"
+},
+{
+"marca": "Hyundai",
+"modelo": "Creta 2.0",
+"de": 2017,
+"ate": 2021,
+"alto": "HB3",
+"baixo": "HB3",
+"milha": "H8"
+},
+{
+"marca": "Hyundai",
+"modelo": "Elantra",
+"de": 1992,
+"ate": 1998,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Hyundai",
+"modelo": "Elantra",
+"de": 2001,
+"ate": 2004,
+"alto": "H11",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Hyundai",
+"modelo": "Elantra",
+"de": 2011,
+"ate": 2016,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Hyundai",
+"modelo": "Grand Santa Fé",
+"de": 2014,
+"ate": 2016,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Hyundai",
+"modelo": "HB20/HB20s/HB20x",
+"de": 2012,
+"ate": 2015,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H8"
+},
+{
+"marca": "Hyundai",
+"modelo": "HB20/HB20s/HB20x",
+"de": 2016,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": "HB4"
+},
+{
+"marca": "Hyundai",
+"modelo": "HR",
+"de": 2005,
+"ate": 2012,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H27"
+},
+{
+"marca": "Hyundai",
+"modelo": "HR",
+"de": 2013,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H8"
+},
+{
+"marca": "Hyundai",
+"modelo": "I30",
+"de": 2009,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H27"
+},
+{
+"marca": "Hyundai",
+"modelo": "ix35",
+"de": 2010,
+"ate": 2016,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H27"
+},
+{
+"marca": "Hyundai",
+"modelo": "ix35",
+"de": 2010,
+"ate": 2016,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H27"
+},
+{
+"marca": "Hyundai",
+"modelo": "ix35",
+"de": 2017,
+"ate": 2026,
+"alto": "-",
+"baixo": "-",
+"milha": "H8"
+},
+{
+"marca": "Hyundai",
+"modelo": "Santa Fé",
+"de": 2001,
+"ate": 2006,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Hyundai",
+"modelo": "Santa Fé",
+"de": 2007,
+"ate": 2016,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H27"
+},
+{
+"marca": "Hyundai",
+"modelo": "Santa Fé",
+"de": 2018,
+"ate": 2026,
+"alto": "-",
+"baixo": "DS3",
+"milha": ""
+},
+{
+"marca": "Hyundai",
+"modelo": "Sonata",
+"de": 1992,
+"ate": 1998,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Hyundai",
+"modelo": "Sonata",
+"de": 1999,
+"ate": 2001,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Hyundai",
+"modelo": "Sonata",
+"de": 2002,
+"ate": 2008,
+"alto": "H1",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Hyundai",
+"modelo": "Sonata",
+"de": 2010,
+"ate": 2016,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Hyundai",
+"modelo": "Tucson",
+"de": 2013,
+"ate": 2017,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H27"
+},
+{
+"marca": "Hyundai",
+"modelo": "Tucson",
+"de": 2018,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H8"
+},
+{
+"marca": "Hyundai",
+"modelo": "Veloster",
+"de": 2011,
+"ate": 2013,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H27"
+},
+{
+"marca": "Hyundai",
+"modelo": "Vera Cruz",
+"de": 2006,
+"ate": 2012,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H27"
+},
+{
+"marca": "Jac",
+"modelo": "J2",
+"de": 2013,
+"ate": 2016,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Jac",
+"modelo": "J3",
+"de": 2009,
+"ate": 2016,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Jac",
+"modelo": "J5",
+"de": 2012,
+"ate": 2016,
+"alto": "H7",
+"baixo": "H1",
+"milha": "H11"
+},
+{
+"marca": "Jac",
+"modelo": "J6",
+"de": 2009,
+"ate": 2016,
+"alto": "H7",
+"baixo": "H1",
+"milha": "H11"
+},
+{
+"marca": "Jac",
+"modelo": "T8",
+"de": 2014,
+"ate": 2016,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Jeep",
+"modelo": "Compass",
+"de": 2008,
+"ate": 2026,
+"alto": "HB3",
+"baixo": "HB3",
+"milha": "H11"
+},
+{
+"marca": "Jeep",
+"modelo": "Grand Cherokee",
+"de": 1994,
+"ate": 1998,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Jeep",
+"modelo": "Grand Cherokee",
+"de": 1999,
+"ate": 2004,
+"alto": "HB3",
+"baixo": "HB4",
+"milha": "H12"
+},
+{
+"marca": "Jeep",
+"modelo": "Grand Cherokee",
+"de": 2005,
+"ate": 2009,
+"alto": "HB3",
+"baixo": "HB4",
+"milha": "HB4"
+},
+{
+"marca": "Jeep",
+"modelo": "Grand Cherokee",
+"de": 2010,
+"ate": 2014,
+"alto": "D1S",
+"baixo": "D1S",
+"milha": ""
+},
+{
+"marca": "Jeep",
+"modelo": "Grand Sport",
+"de": 1997,
+"ate": 2002,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Jeep",
+"modelo": "Grand Sport",
+"de": 2002,
+"ate": 2005,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H1"
+},
+{
+"marca": "Jeep",
+"modelo": "Grand Sport",
+"de": 2008,
+"ate": 2012,
+"alto": "H13",
+"baixo": "H1",
+"milha": ""
+},
+{
+"marca": "Jeep",
+"modelo": "Patriot",
+"de": 2007,
+"ate": 2016,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H10"
+},
+{
+"marca": "Jeep",
+"modelo": "Renegade",
+"de": 2016,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Kia",
+"modelo": "Besta",
+"de": 1993,
+"ate": 1995,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H1"
+},
+{
+"marca": "Kia",
+"modelo": "Bongo",
+"de": 2005,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Kia",
+"modelo": "Carens",
+"de": 2009,
+"ate": 2013,
+"alto": "H1",
+"baixo": "H7",
+"milha": ""
+},
+{
+"marca": "Kia",
+"modelo": "Carnival",
+"de": 2007,
+"ate": 2016,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Kia",
+"modelo": "Cerato",
+"de": 2003,
+"ate": 2008,
+"alto": "H4",
+"baixo": "H4",
+"milha": "HB4"
+},
+{
+"marca": "Kia",
+"modelo": "Cerato",
+"de": 2009,
+"ate": 2013,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H27"
+},
+{
+"marca": "Kia",
+"modelo": "Cerato",
+"de": 2014,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Kia",
+"modelo": "Cerato",
+"de": 2017,
+"ate": 2019,
+"alto": "H1",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Kia",
+"modelo": "Cerato",
+"de": 2020,
+"ate": 2026,
+"alto": "-",
+"baixo": "-",
+"milha": ""
+},
+{
+"marca": "Kia",
+"modelo": "Clarus",
+"de": 1996,
+"ate": 1999,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H1"
+},
+{
+"marca": "Kia",
+"modelo": "Magentis",
+"de": 2006,
+"ate": 2010,
+"alto": "H1",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Kia",
+"modelo": "Mohave",
+"de": 2008,
+"ate": 2016,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H27"
+},
+{
+"marca": "Kia",
+"modelo": "Optima",
+"de": 2012,
+"ate": 2014,
+"alto": "H1",
+"baixo": "H11",
+"milha": "H8"
+},
+{
+"marca": "Kia",
+"modelo": "Optima",
+"de": 2016,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H11",
+"milha": ""
+},
+{
+"marca": "Kia",
+"modelo": "Picanto",
+"de": 2008,
+"ate": 2016,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H27"
+},
+{
+"marca": "Kia",
+"modelo": "Sephia",
+"de": 1992,
+"ate": 2004,
+"alto": "H4",
+"baixo": "H14",
+"milha": ""
+},
+{
+"marca": "Kia",
+"modelo": "Sorento",
+"de": 2004,
+"ate": 2009,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H27"
+},
+{
+"marca": "Kia",
+"modelo": "Sorento",
+"de": 2010,
+"ate": 2013,
+"alto": "H7",
+"baixo": "H11",
+"milha": "H27"
+},
+{
+"marca": "Kia",
+"modelo": "Sorento",
+"de": 2014,
+"ate": 2017,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Kia",
+"modelo": "Sorento",
+"de": 2018,
+"ate": 2026,
+"alto": "-",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Kia",
+"modelo": "Soul",
+"de": 2009,
+"ate": 2016,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H27"
+},
+{
+"marca": "Kia",
+"modelo": "Sportage",
+"de": 2006,
+"ate": 2010,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H27"
+},
+{
+"marca": "Kia",
+"modelo": "Sportage",
+"de": 2011,
+"ate": 2016,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H27"
+},
+{
+"marca": "Land Rover",
+"modelo": "Defender",
+"de": 2007,
+"ate": 2014,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Land Rover",
+"modelo": "Discovery I",
+"de": 1989,
+"ate": 1999,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Land Rover",
+"modelo": "Discovery II",
+"de": 2000,
+"ate": 2004,
+"alto": "H7/H4",
+"baixo": "H7/H4",
+"milha": "H11/H3"
+},
+{
+"marca": "Land Rover",
+"modelo": "Discovery III",
+"de": 2005,
+"ate": 2009,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Land Rover",
+"modelo": "Discovery IV",
+"de": 2010,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Land Rover",
+"modelo": "Freelander",
+"de": 1996,
+"ate": 2005,
+"alto": "H4/H7",
+"baixo": "H4/H7",
+"milha": "H11"
+},
+{
+"marca": "Land Rover",
+"modelo": "Freelander II",
+"de": 2006,
+"ate": 2016,
+"alto": "HB3",
+"baixo": "HB3",
+"milha": "H8"
+},
+{
+"marca": "Land Rover",
+"modelo": "Ranger Rover",
+"de": 2008,
+"ate": 2012,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Lifan",
+"modelo": "320",
+"de": 2009,
+"ate": 2013,
+"alto": "H7",
+"baixo": "H1",
+"milha": "H3"
+},
+{
+"marca": "Lifan",
+"modelo": "620",
+"de": 2009,
+"ate": 2013,
+"alto": "H1",
+"baixo": "H1",
+"milha": "H3"
+},
+{
+"marca": "Lifan",
+"modelo": "X80",
+"de": 2018,
+"ate": 2026,
+"alto": "-",
+"baixo": "-",
+"milha": ""
+},
+{
+"marca": "Lifan",
+"modelo": "X60",
+"de": 2013,
+"ate": 2016,
+"alto": "-",
+"baixo": "-",
+"milha": "H3"
+},
+{
+"marca": "Lifan",
+"modelo": "530 TALENT",
+"de": 2014,
+"ate": 2026,
+"alto": "-",
+"baixo": "-",
+"milha": ""
+},
+{
+"marca": "Mitsubishi",
+"modelo": "3000GT",
+"de": 1971,
+"ate": 2026,
+"alto": "H4/HB3",
+"baixo": "H4/HB4",
+"milha": "H3"
+},
+{
+"marca": "Mitsubishi",
+"modelo": "Airtrek",
+"de": 2002,
+"ate": 2008,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Mitsubishi",
+"modelo": "ASX",
+"de": 2010,
+"ate": 2026,
+"alto": "H11",
+"baixo": "HB3",
+"milha": "H11"
+},
+{
+"marca": "Mitsubishi",
+"modelo": "Eclipse",
+"de": 1989,
+"ate": 2012,
+"alto": "H4/HB3",
+"baixo": "H4/H7",
+"milha": "H1/H3"
+},
+{
+"marca": "Mitsubishi",
+"modelo": "L200",
+"de": 1986,
+"ate": 2003,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Mitsubishi",
+"modelo": "L200 Triton",
+"de": 2007,
+"ate": 2017,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Mitsubishi",
+"modelo": "Lancer",
+"de": 1991,
+"ate": 2006,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Mitsubishi",
+"modelo": "Lancer",
+"de": 2007,
+"ate": 2026,
+"alto": "HB3",
+"baixo": "HB4",
+"milha": "H11"
+},
+{
+"marca": "Mitsubishi",
+"modelo": "Lancer Evolution",
+"de": 2007,
+"ate": 2015,
+"alto": "HB3",
+"baixo": "HB4",
+"milha": "H11"
+},
+{
+"marca": "Mitsubishi",
+"modelo": "Outlander",
+"de": 2005,
+"ate": 2026,
+"alto": "HB3",
+"baixo": "HB4",
+"milha": "H11"
+},
+{
+"marca": "Mitsubishi",
+"modelo": "Pajero Sport",
+"de": 2007,
+"ate": 2009,
+"alto": "H4",
+"baixo": "H1",
+"milha": "H1"
+},
+{
+"marca": "Mitsubishi",
+"modelo": "TR4",
+"de": 2004,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H1",
+"milha": ""
+},
+{
+"marca": "Nissan",
+"modelo": "March",
+"de": 2014,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Nissan",
+"modelo": "Versa",
+"de": 2016,
+"ate": 2020,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H8"
+},
+{
+"marca": "Nissan",
+"modelo": "Versa",
+"de": 2016,
+"ate": 2020,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H8"
+},
+{
+"marca": "Nissan",
+"modelo": "Frontier",
+"de": 1998,
+"ate": 2016,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Nissan",
+"modelo": "Frontier",
+"de": 2017,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Nissan",
+"modelo": "Kicks",
+"de": 2017,
+"ate": 2020,
+"alto": "H11",
+"baixo": "H11",
+"milha": "H11"
+},
+{
+"marca": "Nissan",
+"modelo": "Livina",
+"de": 2017,
+"ate": 2020,
+"alto": "H11",
+"baixo": "H11",
+"milha": "H11"
+},
+{
+"marca": "Nissan",
+"modelo": "Muruno",
+"de": 2009,
+"ate": 2010,
+"alto": "HB5",
+"baixo": "HB5",
+"milha": "HB4"
+},
+{
+"marca": "Nissan",
+"modelo": "Muruno",
+"de": 2009,
+"ate": 2010,
+"alto": "HB5",
+"baixo": "HB5",
+"milha": "HB4"
+},
+{
+"marca": "Nissan",
+"modelo": "Pathfinder",
+"de": 2006,
+"ate": 2012,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Nissan",
+"modelo": "Sentra",
+"de": 2006,
+"ate": 2012,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Nissan",
+"modelo": "Sentra",
+"de": 2007,
+"ate": 2026,
+"alto": "H13",
+"baixo": "H13",
+"milha": "H11"
+},
+{
+"marca": "Nissan",
+"modelo": "Tiida",
+"de": 2007,
+"ate": 2010,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H8"
+},
+{
+"marca": "Nissan",
+"modelo": "Xterra",
+"de": 2000,
+"ate": 2008,
+"alto": "H13",
+"baixo": "H13",
+"milha": "H8"
+},
+{
+"marca": "Peugeot",
+"modelo": "106",
+"de": 1991,
+"ate": 2003,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Peugeot",
+"modelo": "2008",
+"de": 2015,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Peugeot",
+"modelo": "206",
+"de": 1998,
+"ate": 2003,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H1"
+},
+{
+"marca": "Peugeot",
+"modelo": "206",
+"de": 2004,
+"ate": 2008,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Peugeot",
+"modelo": "206 CC",
+"de": 1971,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Peugeot",
+"modelo": "207",
+"de": 1971,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Peugeot",
+"modelo": "208",
+"de": 2013,
+"ate": 2019,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Peugeot",
+"modelo": "3008",
+"de": 2010,
+"ate": 2014,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Peugeot",
+"modelo": "307",
+"de": 2001,
+"ate": 2006,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Peugeot",
+"modelo": "307",
+"de": 2007,
+"ate": 2012,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Peugeot",
+"modelo": "308",
+"de": 2012,
+"ate": 2019,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Peugeot",
+"modelo": "405",
+"de": 1971,
+"ate": 2026,
+"alto": "H1/H4",
+"baixo": "H7/H4",
+"milha": "H8"
+},
+{
+"marca": "Peugeot",
+"modelo": "406",
+"de": 1971,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Peugeot",
+"modelo": "407",
+"de": 1971,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7/H1",
+"milha": "H8"
+},
+{
+"marca": "Peugeot",
+"modelo": "408",
+"de": 2011,
+"ate": 2019,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Peugeot",
+"modelo": "508",
+"de": 1971,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Peugeot",
+"modelo": "Hoggar",
+"de": 1971,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Peugeot",
+"modelo": "Partner",
+"de": 1999,
+"ate": 2009,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H1"
+},
+{
+"marca": "Peugeot",
+"modelo": "Partner",
+"de": 2014,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Peugeot",
+"modelo": "RCZ",
+"de": 2011,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Peugeot",
+"modelo": "EXPERT",
+"de": 2017,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Peugeot",
+"modelo": "Boxer",
+"de": 2012,
+"ate": 2014,
+"alto": "H7",
+"baixo": "H1",
+"milha": "H1"
+},
+{
+"marca": "Peugeot",
+"modelo": "Boxer",
+"de": 2018,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Renault",
+"modelo": "Duster",
+"de": 2015,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Renault",
+"modelo": "Duster Oroch",
+"de": 2015,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Renault",
+"modelo": "Sandero",
+"de": 2015,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H16"
+},
+{
+"marca": "Renault",
+"modelo": "Captur",
+"de": 2017,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H1",
+"milha": "H16"
+},
+{
+"marca": "Renault",
+"modelo": "Clio",
+"de": 2000,
+"ate": 2003,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H1"
+},
+{
+"marca": "Renault",
+"modelo": "Clio",
+"de": 2004,
+"ate": 2012,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Renault",
+"modelo": "Clio",
+"de": 2012,
+"ate": 2016,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H8"
+},
+{
+"marca": "Renault",
+"modelo": "Duster",
+"de": 2011,
+"ate": 2014,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Renault",
+"modelo": "Fluence",
+"de": 2011,
+"ate": 2018,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Renault",
+"modelo": "Grand Tour",
+"de": 1971,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Renault",
+"modelo": "Kangoo",
+"de": 2000,
+"ate": 2016,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H1"
+},
+{
+"marca": "Renault",
+"modelo": "Kwid",
+"de": 2017,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Renault",
+"modelo": "Laguna",
+"de": 1995,
+"ate": 1998,
+"alto": "H1",
+"baixo": "H1",
+"milha": "H1"
+},
+{
+"marca": "Renault",
+"modelo": "Laguna",
+"de": 1999,
+"ate": 2001,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Renault",
+"modelo": "Logan",
+"de": 2007,
+"ate": 2013,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H8"
+},
+{
+"marca": "Renault",
+"modelo": "Logan",
+"de": 2014,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Renault",
+"modelo": "Master",
+"de": 2002,
+"ate": 2012,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H1"
+},
+{
+"marca": "Renault",
+"modelo": "Master",
+"de": 2013,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Renault",
+"modelo": "Megane",
+"de": 1995,
+"ate": 1999,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H1"
+},
+{
+"marca": "Renault",
+"modelo": "Megane",
+"de": 2000,
+"ate": 2006,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Renault",
+"modelo": "Megane",
+"de": 2007,
+"ate": 2010,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Renault",
+"modelo": "Sandero",
+"de": 2007,
+"ate": 2014,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Renault",
+"modelo": "Sandero",
+"de": 2015,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H1",
+"milha": "H11"
+},
+{
+"marca": "Renault",
+"modelo": "Scenic",
+"de": 1999,
+"ate": 2010,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H1"
+},
+{
+"marca": "Renault",
+"modelo": "Symbol",
+"de": 2009,
+"ate": 2013,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Renault",
+"modelo": "Twingo",
+"de": 1994,
+"ate": 2002,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H1"
+},
+{
+"marca": "Smart",
+"modelo": "Fortwo",
+"de": 2008,
+"ate": 2013,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "SsangYong",
+"modelo": "Actyon",
+"de": 2008,
+"ate": 2013,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H27"
+},
+{
+"marca": "SsangYong",
+"modelo": "Korando",
+"de": 2011,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H27"
+},
+{
+"marca": "SsangYong",
+"modelo": "Kyron",
+"de": 2009,
+"ate": 2013,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H27"
+},
+{
+"marca": "SsangYong",
+"modelo": "Rexton",
+"de": 2002,
+"ate": 2015,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H27"
+},
+{
+"marca": "Subaru",
+"modelo": "Impreza",
+"de": 1993,
+"ate": 2001,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Subaru",
+"modelo": "Impreza",
+"de": 2008,
+"ate": 2014,
+"alto": "HB3",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Subaru",
+"modelo": "Impreza",
+"de": 2015,
+"ate": 2016,
+"alto": "HB3",
+"baixo": "H1",
+"milha": "H8"
+},
+{
+"marca": "Subaru",
+"modelo": "Legacy",
+"de": 1994,
+"ate": 1999,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Subaru",
+"modelo": "Legacy",
+"de": 1998,
+"ate": 2003,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Subaru",
+"modelo": "Legacy",
+"de": 2003,
+"ate": 2006,
+"alto": "HB3",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Subaru",
+"modelo": "Legacy",
+"de": 2007,
+"ate": 2009,
+"alto": "H9",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Subaru",
+"modelo": "Legacy",
+"de": 2009,
+"ate": 2013,
+"alto": "HB3",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Subaru",
+"modelo": "Legacy",
+"de": 2014,
+"ate": 2016,
+"alto": "HB3",
+"baixo": "H11",
+"milha": "H16"
+},
+{
+"marca": "Subaru",
+"modelo": "Outback",
+"de": 1997,
+"ate": 2005,
+"alto": "H7",
+"baixo": "H1",
+"milha": "H3"
+},
+{
+"marca": "Subaru",
+"modelo": "Outback",
+"de": 2010,
+"ate": 2016,
+"alto": "HB3",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Subaru",
+"modelo": "Tribeca",
+"de": 1971,
+"ate": 2026,
+"alto": "H9",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Subaru",
+"modelo": "WRX",
+"de": 2015,
+"ate": 2016,
+"alto": "HB3",
+"baixo": "H11",
+"milha": "H16"
+},
+{
+"marca": "Subaru",
+"modelo": "XV",
+"de": 2013,
+"ate": 2016,
+"alto": "HB3",
+"baixo": "H11",
+"milha": "HB4"
+},
+{
+"marca": "Suzuki",
+"modelo": "SX4",
+"de": 2008,
+"ate": 2013,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Suzuki",
+"modelo": "Swift",
+"de": 1998,
+"ate": 2001,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Suzuki",
+"modelo": "Vitara/Grand Vitara",
+"de": 1999,
+"ate": 2002,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Suzuki",
+"modelo": "Grand Vitara",
+"de": 2008,
+"ate": 2016,
+"alto": "HB3",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Suzuki",
+"modelo": "Vitara",
+"de": 2016,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H1",
+"milha": "H11"
+},
+{
+"marca": "Suzuki",
+"modelo": "jimny",
+"de": 1971,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Toyota",
+"modelo": "Camry",
+"de": 2001,
+"ate": 2006,
+"alto": "H7/H4",
+"baixo": "H7/H4",
+"milha": "H7"
+},
+{
+"marca": "Toyota",
+"modelo": "Camry",
+"de": 2006,
+"ate": 2016,
+"alto": "HB4",
+"baixo": "HB3",
+"milha": "HB4"
+},
+{
+"marca": "Toyota",
+"modelo": "Corolla",
+"de": 1993,
+"ate": 1997,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Toyota",
+"modelo": "Corolla",
+"de": 1998,
+"ate": 2002,
+"alto": "HB4/H4",
+"baixo": "HB3/H4",
+"milha": "H3"
+},
+{
+"marca": "Toyota",
+"modelo": "Corolla",
+"de": 2003,
+"ate": 2007,
+"alto": "HB4/H4",
+"baixo": "HB3/H4",
+"milha": "H3"
+},
+{
+"marca": "Toyota",
+"modelo": "Corolla",
+"de": 2008,
+"ate": 2011,
+"alto": "HB3",
+"baixo": "HB4/D4R",
+"milha": "H11"
+},
+{
+"marca": "Toyota",
+"modelo": "Corolla",
+"de": 2012,
+"ate": 2014,
+"alto": "HB3",
+"baixo": "HB4",
+"milha": "H11"
+},
+{
+"marca": "Toyota",
+"modelo": "Corolla",
+"de": 2015,
+"ate": 2017,
+"alto": "HB3",
+"baixo": "H11",
+"milha": "H16"
+},
+{
+"marca": "Toyota",
+"modelo": "Corolla",
+"de": 2018,
+"ate": 2019,
+"alto": "HB3",
+"baixo": "H11",
+"milha": "H11"
+},
+{
+"marca": "Toyota",
+"modelo": "Etios",
+"de": 2012,
+"ate": 2020,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Toyota",
+"modelo": "Etios Sedan",
+"de": 2012,
+"ate": 2020,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H11"
+},
+{
+"marca": "Toyota",
+"modelo": "Fielder",
+"de": 1971,
+"ate": 2026,
+"alto": "HB3",
+"baixo": "HB4",
+"milha": "H3"
+},
+{
+"marca": "Toyota",
+"modelo": "Hilux",
+"de": 1993,
+"ate": 2005,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Toyota",
+"modelo": "Hilux",
+"de": 2006,
+"ate": 2008,
+"alto": "HB3/H4",
+"baixo": "HB4/H4",
+"milha": "HB4"
+},
+{
+"marca": "Toyota",
+"modelo": "Hilux",
+"de": 2009,
+"ate": 2015,
+"alto": "HB3",
+"baixo": "HB4",
+"milha": "HB4"
+},
+{
+"marca": "Toyota",
+"modelo": "Hilux",
+"de": 2016,
+"ate": 2020,
+"alto": "Sem bloco óptico H4",
+"baixo": "Sem bloco óptico H4",
+"milha": "H11"
+},
+{
+"marca": "Toyota",
+"modelo": "Hilux",
+"de": 2016,
+"ate": 2020,
+"alto": "Com bloco óptico HB3",
+"baixo": "Com bloco óptico HB4",
+"milha": "H11"
+},
+{
+"marca": "Toyota",
+"modelo": "Hilux SW4",
+"de": 2012,
+"ate": 2016,
+"alto": "HB3",
+"baixo": "H11/D4S",
+"milha": "HB4"
+},
+{
+"marca": "Toyota",
+"modelo": "Rav 4",
+"de": 2006,
+"ate": 2013,
+"alto": "HB3",
+"baixo": "H11",
+"milha": "H11"
+},
+{
+"marca": "Toyota",
+"modelo": "Rav 4",
+"de": 2013,
+"ate": 2015,
+"alto": "HB3",
+"baixo": "H11",
+"milha": "H11"
+},
+{
+"marca": "Toyota",
+"modelo": "Rav 4",
+"de": 2016,
+"ate": 2018,
+"alto": "HB3",
+"baixo": "HB3",
+"milha": "H16"
+},
+{
+"marca": "Toyota",
+"modelo": "Rav 4",
+"de": 2020,
+"ate": 2026,
+"alto": "-",
+"baixo": "-",
+"milha": "H11"
+},
+{
+"marca": "Toyota",
+"modelo": "Yaris",
+"de": 2018,
+"ate": 2026,
+"alto": "HB3",
+"baixo": "H11",
+"milha": "H16"
+},
+{
+"marca": "Volvo",
+"modelo": "C30",
+"de": 2007,
+"ate": 2010,
+"alto": "HB3",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Volvo",
+"modelo": "C30",
+"de": 2011,
+"ate": 2016,
+"alto": "H9",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Volvo",
+"modelo": "C70",
+"de": 1971,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Volvo",
+"modelo": "S40",
+"de": 1971,
+"ate": 2026,
+"alto": "HB3",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Volvo",
+"modelo": "S60",
+"de": 2010,
+"ate": 2013,
+"alto": "HB3",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Volvo",
+"modelo": "S60",
+"de": 2014,
+"ate": 2016,
+"alto": "H9",
+"baixo": "H7",
+"milha": ""
+},
+{
+"marca": "Volvo",
+"modelo": "S60",
+"de": 1971,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H1"
+},
+{
+"marca": "Volvo",
+"modelo": "V40",
+"de": 1971,
+"ate": 2026,
+"alto": "H9",
+"baixo": "H7",
+"milha": ""
+},
+{
+"marca": "Volvo",
+"modelo": "V60",
+"de": 2010,
+"ate": 2016,
+"alto": "H9",
+"baixo": "H7",
+"milha": ""
+},
+{
+"marca": "Volvo",
+"modelo": "V60",
+"de": 2009,
+"ate": 2026,
+"alto": "H9",
+"baixo": "H7",
+"milha": ""
+},
+{
+"marca": "Volkswagen",
+"modelo": "Amarok",
+"de": 2010,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Apolo",
+"de": 1990,
+"ate": 1992,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Volkswagen",
+"modelo": "Bora",
+"de": 2000,
+"ate": 2007,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Volkswagen",
+"modelo": "Bora",
+"de": 2008,
+"ate": 2011,
+"alto": "HB7",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Cross Up",
+"de": 1971,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": "HB4"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Cross Fox",
+"de": 2003,
+"ate": 2007,
+"alto": "H1/H4",
+"baixo": "H7/H4",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Cross Fox",
+"de": 2008,
+"ate": 2014,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Cross Fox",
+"de": 2015,
+"ate": 2017,
+"alto": "H1",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Volkswagen",
+"modelo": "EOS",
+"de": 1971,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Fox",
+"de": 2003,
+"ate": 2009,
+"alto": "H1/H4",
+"baixo": "H7/H4",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Fox",
+"de": 2010,
+"ate": 2021,
+"alto": "H1",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Fusca",
+"de": 1950,
+"ate": 1996,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Volkswagen",
+"modelo": "Fusca",
+"de": 2013,
+"ate": 2016,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H8"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Gol G1",
+"de": 1980,
+"ate": 1995,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Gol G2",
+"de": 1996,
+"ate": 2000,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Gol G2 GTI",
+"de": 1996,
+"ate": 2000,
+"alto": "H1",
+"baixo": "H3",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Gol G3",
+"de": 2000,
+"ate": 2005,
+"alto": "H1/H4",
+"baixo": "H7/H4",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Gol G3",
+"de": 2006,
+"ate": 2013,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Gol G5",
+"de": 2008,
+"ate": 2012,
+"alto": "H1/H4",
+"baixo": "H7/H4",
+"milha": "HB4"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Gol G6",
+"de": 2013,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Gol G7",
+"de": 2017,
+"ate": 2019,
+"alto": "H1",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Gol G8",
+"de": 2019,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Golf III Alemão",
+"de": 1992,
+"ate": 1998,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Golf III Mexicano",
+"de": 1992,
+"ate": 1998,
+"alto": "HB3",
+"baixo": "HB4",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Golf IV",
+"de": 1999,
+"ate": 2006,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Golf V",
+"de": 2007,
+"ate": 2013,
+"alto": "H1",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Golf",
+"de": 2014,
+"ate": 2017,
+"alto": "H15",
+"baixo": "H7",
+"milha": "H11"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Golf",
+"de": 2017,
+"ate": 2026,
+"alto": "-",
+"baixo": "D3S/D4S",
+"milha": ""
+},
+{
+"marca": "Volkswagen",
+"modelo": "Jetta",
+"de": 2007,
+"ate": 2018,
+"alto": "H7",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Jetta TSI",
+"de": 2013,
+"ate": 2018,
+"alto": "H7",
+"baixo": "HS5",
+"milha": ""
+},
+{
+"marca": "Volkswagen",
+"modelo": "Kombi",
+"de": 1957,
+"ate": 2016,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Volkswagen",
+"modelo": "Logus",
+"de": 1971,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Volkswagen",
+"modelo": "New Beetle",
+"de": 2000,
+"ate": 2012,
+"alto": "H7",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Polo",
+"de": 2002,
+"ate": 2006,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Polo",
+"de": 2007,
+"ate": 2014,
+"alto": "H1",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Polo",
+"de": 2017,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Parati",
+"de": 1982,
+"ate": 1999,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Parati",
+"de": 2000,
+"ate": 2005,
+"alto": "H1/H4",
+"baixo": "H7/H4",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Parati",
+"de": 2006,
+"ate": 2013,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Passat",
+"de": 1974,
+"ate": 1996,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Passat",
+"de": 1997,
+"ate": 2005,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Passat",
+"de": 2006,
+"ate": 2010,
+"alto": "H7",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Pointer",
+"de": 1971,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Quantum",
+"de": 1985,
+"ate": 1993,
+"alto": "H4",
+"baixo": "H3",
+"milha": ""
+},
+{
+"marca": "Volkswagen",
+"modelo": "Santana",
+"de": 1984,
+"ate": 1996,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Santana",
+"de": 1999,
+"ate": 2006,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H1"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Saveiro G1",
+"de": 1982,
+"ate": 1998,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Saveiro G2",
+"de": 1998,
+"ate": 2000,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Saveiro G3",
+"de": 2000,
+"ate": 2005,
+"alto": "H1/H4",
+"baixo": "H7/H4",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Saveiro G4",
+"de": 2006,
+"ate": 2012,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Saveiro G5",
+"de": 2008,
+"ate": 2012,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Saveiro G6",
+"de": 2013,
+"ate": 2016,
+"alto": "H4",
+"baixo": "H4",
+"milha": "HB4"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Saveiro G7",
+"de": 2017,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Volkswagen",
+"modelo": "SpaceFox",
+"de": 2006,
+"ate": 2009,
+"alto": "H4",
+"baixo": "H4",
+"milha": "H3"
+},
+{
+"marca": "Volkswagen",
+"modelo": "SpaceFox",
+"de": 2010,
+"ate": 2016,
+"alto": "H1",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Volkswagen",
+"modelo": "T-Cross",
+"de": 2019,
+"ate": 2026,
+"alto": "H7",
+"baixo": "H11",
+"milha": "H8/H11"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Tiguan",
+"de": 2007,
+"ate": 2011,
+"alto": "H7",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Tiguan",
+"de": 2012,
+"ate": 2017,
+"alto": "H7/H15",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Tiguan",
+"de": 2018,
+"ate": 2026,
+"alto": "-",
+"baixo": "-",
+"milha": "H8"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Up",
+"de": 2014,
+"ate": 2026,
+"alto": "H4",
+"baixo": "H4",
+"milha": "HB4"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Variante",
+"de": 1969,
+"ate": 1971,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Volkswagen",
+"modelo": "Voyage",
+"de": 1981,
+"ate": 1995,
+"alto": "H4",
+"baixo": "H4",
+"milha": ""
+},
+{
+"marca": "Volkswagen",
+"modelo": "Voyage",
+"de": 2009,
+"ate": 2013,
+"alto": "H1",
+"baixo": "H7",
+"milha": "HB4"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Voyage",
+"de": 2014,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+},
+{
+"marca": "Volkswagen",
+"modelo": "Voyage",
+"de": 2014,
+"ate": 2026,
+"alto": "H1",
+"baixo": "H7",
+"milha": "H8"
+}
+]

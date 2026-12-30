@@ -1,0 +1,1222 @@
+[
+{
+"marca": "Audi",
+"modelo": "A1 1.4",
+"l": "6,2"
+},
+{
+"marca": "Audi",
+"modelo": "A3 1.6/1.8",
+"l": "5,0"
+},
+{
+"marca": "Audi",
+"modelo": "A4",
+"l": "6,2"
+},
+{
+"marca": "Audi",
+"modelo": "A5",
+"l": "6,2"
+},
+{
+"marca": "Audi",
+"modelo": "A6",
+"l": "7,4"
+},
+{
+"marca": "Audi",
+"modelo": "A7",
+"l": "7,4"
+},
+{
+"marca": "Audi",
+"modelo": "A8",
+"l": "12"
+},
+{
+"marca": "Audi",
+"modelo": "Q3 1.4",
+"l": "7,4"
+},
+{
+"marca": "Audi",
+"modelo": "Q5",
+"l": "10"
+},
+{
+"marca": "Audi",
+"modelo": "Q7",
+"l": "12"
+},
+{
+"marca": "Audi",
+"modelo": "RS3/RS5/RS6",
+"l": "10"
+},
+{
+"marca": "BMW",
+"modelo": "Série1 1.6",
+"l": "5,6"
+},
+{
+"marca": "BMW",
+"modelo": "Série2 216i",
+"l": "6,8"
+},
+{
+"marca": "BMW",
+"modelo": "Série3 2.0",
+"l": "7,6"
+},
+{
+"marca": "BMW",
+"modelo": "Série4 420i",
+"l": "9,8"
+},
+{
+"marca": "BMW",
+"modelo": "Série5 520i",
+"l": "9,8"
+},
+{
+"marca": "BMW",
+"modelo": "X1 2.0",
+"l": "6,8"
+},
+{
+"marca": "BMW",
+"modelo": "X2 20i",
+"l": "7,6"
+},
+{
+"marca": "BMW",
+"modelo": "X3 20i",
+"l": "9,0"
+},
+{
+"marca": "BMW",
+"modelo": "X4 35i",
+"l": "9,6"
+},
+{
+"marca": "BMW",
+"modelo": "X5 35i",
+"l": "10,2"
+},
+{
+"marca": "Caoa Chery",
+"modelo": "Arrizo5 1.5T",
+"l": "7,0"
+},
+{
+"marca": "Caoa Chery",
+"modelo": "Arrizo6",
+"l": "7,0"
+},
+{
+"marca": "Caoa Chery",
+"modelo": "Tiggo2",
+"l": "6,4"
+},
+{
+"marca": "Caoa Chery",
+"modelo": "Tiggo5X",
+"l": "9,4"
+},
+{
+"marca": "Caoa Chery",
+"modelo": "Tiggo7",
+"l": "9,4"
+},
+{
+"marca": "Caoa Chery",
+"modelo": "Tiggo8",
+"l": "8,4"
+},
+{
+"marca": "Citroën",
+"modelo": "Aircross 1.6",
+"l": "6,0"
+},
+{
+"marca": "Citroën",
+"modelo": "C3 1.4",
+"l": "4,2"
+},
+{
+"marca": "Citroën",
+"modelo": "C3 1.6",
+"l": "5,6"
+},
+{
+"marca": "Citroën",
+"modelo": "C4 Cactus 1.6",
+"l": "5,6"
+},
+{
+"marca": "Citroën",
+"modelo": "C4 Lounge 1.6T",
+"l": "7,2"
+},
+{
+"marca": "Citroën",
+"modelo": "C4 Pallas 2.0",
+"l": "6,2"
+},
+{
+"marca": "Citroën",
+"modelo": "DS3",
+"l": "7,2"
+},
+{
+"marca": "Citroën",
+"modelo": "DS5",
+"l": "7,2"
+},
+{
+"marca": "Citroën",
+"modelo": "Jumpy 1.6D",
+"l": "10,2"
+},
+{
+"marca": "Citroën",
+"modelo": "Jumper 2.0D",
+"l": "11,4"
+},
+{
+"marca": "Fiat",
+"modelo": "Argo 1.0/1.3/1.8",
+"l": "4,8"
+},
+{
+"marca": "Fiat",
+"modelo": "Bravo",
+"l": "6,6"
+},
+{
+"marca": "Fiat",
+"modelo": "Cronos",
+"l": "5,0"
+},
+{
+"marca": "Fiat",
+"modelo": "Doblò 1.3",
+"l": "5,8"
+},
+{
+"marca": "Fiat",
+"modelo": "Doblò 1.6",
+"l": "6,6"
+},
+{
+"marca": "Fiat",
+"modelo": "Ducato 2.5/2.8",
+"l": "11,0"
+},
+{
+"marca": "Fiat",
+"modelo": "Fastback T200",
+"l": "6,4"
+},
+{
+"marca": "Fiat",
+"modelo": "Fastback T270",
+"l": "7,0"
+},
+{
+"marca": "Fiat",
+"modelo": "Fiorino 1.4/1.5",
+"l": "6,8"
+},
+{
+"marca": "Fiat",
+"modelo": "Freemont",
+"l": "11,0"
+},
+{
+"marca": "Fiat",
+"modelo": "Grand Siena",
+"l": "7,0"
+},
+{
+"marca": "Fiat",
+"modelo": "Idea",
+"l": "7,0"
+},
+{
+"marca": "Fiat",
+"modelo": "Linea",
+"l": "7,0"
+},
+{
+"marca": "Fiat",
+"modelo": "Mobi 1.0",
+"l": "5,2"
+},
+{
+"marca": "Fiat",
+"modelo": "Palio 1.0 16v/1.4",
+"l": "5,2"
+},
+{
+"marca": "Fiat",
+"modelo": "Palio 1.0 8v (EX/ELX/EP)",
+"l": "6,4"
+},
+{
+"marca": "Fiat",
+"modelo": "Palio 1.6/Sport",
+"l": "7,0"
+},
+{
+"marca": "Fiat",
+"modelo": "Palio Weekend 1.0/1.5/1.6",
+"l": "7,2"
+},
+{
+"marca": "Fiat",
+"modelo": "Pulse 1.3",
+"l": "4,8"
+},
+{
+"marca": "Fiat",
+"modelo": "Pulse T200",
+"l": "7,0"
+},
+{
+"marca": "Fiat",
+"modelo": "Punto",
+"l": "7,0"
+},
+{
+"marca": "Fiat",
+"modelo": "Siena 1.0/1.3/1.8",
+"l": "6,8"
+},
+{
+"marca": "Fiat",
+"modelo": "Siena EL 1.6 8v",
+"l": "5,7"
+},
+{
+"marca": "Fiat",
+"modelo": "Siena Sport 1.6 16v",
+"l": "6,6"
+},
+{
+"marca": "Fiat",
+"modelo": "Stilo 1.8",
+"l": "7,2"
+},
+{
+"marca": "Fiat",
+"modelo": "Stilo 2.4 Abarth",
+"l": "9,0"
+},
+{
+"marca": "Fiat",
+"modelo": "Strada 1.3 Fire",
+"l": "6,6"
+},
+{
+"marca": "Fiat",
+"modelo": "Strada Adventure 1.6/1.8",
+"l": "7,2"
+},
+{
+"marca": "Fiat",
+"modelo": "Strada LX 1.6",
+"l": "6,6"
+},
+{
+"marca": "Fiat",
+"modelo": "Strada Trekking 1.6",
+"l": "6,6"
+},
+{
+"marca": "Fiat",
+"modelo": "Strada Working 1.8",
+"l": "6,4"
+},
+{
+"marca": "Fiat",
+"modelo": "Toro 1.8",
+"l": "5,6"
+},
+{
+"marca": "Fiat",
+"modelo": "Uno Mille 1.0 Fire",
+"l": "6,4"
+},
+{
+"marca": "Fiat",
+"modelo": "Uno Vivace/Way 1.0",
+"l": "5,2"
+},
+{
+"marca": "Ford",
+"modelo": "Courier 1.3/1.4",
+"l": "5,4"
+},
+{
+"marca": "Ford",
+"modelo": "Courier 1.6",
+"l": "5,6"
+},
+{
+"marca": "Ford",
+"modelo": "EcoSport 1.0/1.6/2.0",
+"l": "6,2"
+},
+{
+"marca": "Ford",
+"modelo": "F-250/350 diesel",
+"l": "14"
+},
+{
+"marca": "Ford",
+"modelo": "F-250/350 4.2",
+"l": "7,6"
+},
+{
+"marca": "Ford",
+"modelo": "Focus",
+"l": "7,6"
+},
+{
+"marca": "Ford",
+"modelo": "Fusion",
+"l": "7,6"
+},
+{
+"marca": "Ford",
+"modelo": "Ka 1.0/1.3/1.6",
+"l": "5,4"
+},
+{
+"marca": "Ford",
+"modelo": "Ka+ 1.0/1.5",
+"l": "5,4"
+},
+{
+"marca": "Ford",
+"modelo": "New Fiesta 1.6",
+"l": "6,4"
+},
+{
+"marca": "Ford",
+"modelo": "Ranger 2.2D",
+"l": "11,4"
+},
+{
+"marca": "Ford",
+"modelo": "Ranger 2.5",
+"l": "11"
+},
+{
+"marca": "Ford",
+"modelo": "Ranger 3.2D",
+"l": "13,4"
+},
+{
+"marca": "Ford",
+"modelo": "Transit 2.0D",
+"l": "12"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Agile 1.4",
+"l": "6,4"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Blazer 2.4",
+"l": "12"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Captiva",
+"l": "10,8"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Celta 1.0/1.4",
+"l": "5,2"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Classic 1.0",
+"l": "6,4"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Cobalt",
+"l": "6,4"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Corsa 1.0/1.4/1.8",
+"l": "6,0"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Cruze 1.8",
+"l": "7,4"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Novo Cruze 1.4",
+"l": "5,0"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Equinox 1.5",
+"l": "6,6"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Meriva 1.8",
+"l": "6,0"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Montana 1.4/1.8",
+"l": "6,4"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Onix 1.0/1.4",
+"l": "6,0"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Novo Onix 1.0/T",
+"l": "5,4"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Prisma 1.0/1.4",
+"l": "6,0"
+},
+{
+"marca": "Chevrolet",
+"modelo": "S10/Blazer 2.5/2.8",
+"l": "9,0"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Spin 1.8",
+"l": "5,4"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Tracker 1.2T",
+"l": "5,6"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Tracker 1.4/1.8/2.0",
+"l": "6,4"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Tracker 2.0 TD",
+"l": "9,0"
+},
+{
+"marca": "Chevrolet",
+"modelo": "Trailblazer",
+"l": "10,4"
+},
+{
+"marca": "Honda",
+"modelo": "Accord 2.2",
+"l": "5,8"
+},
+{
+"marca": "Honda",
+"modelo": "City 1.5",
+"l": "5,6"
+},
+{
+"marca": "Honda",
+"modelo": "Civic 1.5T",
+"l": "6,0"
+},
+{
+"marca": "Honda",
+"modelo": "Civic 1.7/1.8/2.0",
+"l": "5,0"
+},
+{
+"marca": "Honda",
+"modelo": "Civic Si 2.4",
+"l": "6,2"
+},
+{
+"marca": "Honda",
+"modelo": "CR-V 1.5T",
+"l": "6,2"
+},
+{
+"marca": "Honda",
+"modelo": "Novo Fit 1.5",
+"l": "4,6"
+},
+{
+"marca": "Honda",
+"modelo": "Fit 1.4",
+"l": "5,4"
+},
+{
+"marca": "Honda",
+"modelo": "HR-V",
+"l": "6,2"
+},
+{
+"marca": "Honda",
+"modelo": "WR-V 1.5",
+"l": "4,6"
+},
+{
+"marca": "Hyundai",
+"modelo": "Azera 3.3",
+"l": "7,2"
+},
+{
+"marca": "Hyundai",
+"modelo": "Creta 1.6",
+"l": "5,6"
+},
+{
+"marca": "Hyundai",
+"modelo": "Elantra 2.0",
+"l": "5,6"
+},
+{
+"marca": "Hyundai",
+"modelo": "HB20/HB20S 1.0/1.6",
+"l": "5,6"
+},
+{
+"marca": "Hyundai",
+"modelo": "HR 2.5",
+"l": "8,6"
+},
+{
+"marca": "Hyundai",
+"modelo": "i30",
+"l": "6,0"
+},
+{
+"marca": "Hyundai",
+"modelo": "ix35 2.0",
+"l": "7,2"
+},
+{
+"marca": "Hyundai",
+"modelo": "Santa Fé 3.5",
+"l": "8,2"
+},
+{
+"marca": "Hyundai",
+"modelo": "Sonata 2.0",
+"l": "7,2"
+},
+{
+"marca": "Hyundai",
+"modelo": "Tucson",
+"l": "7,2"
+},
+{
+"marca": "Hyundai",
+"modelo": "Vera Cruz 3.8",
+"l": "10,5"
+},
+{
+"marca": "Jeep",
+"modelo": "Cherokee 3.2",
+"l": "9,4"
+},
+{
+"marca": "Jeep",
+"modelo": "Compass 2.0/JTD",
+"l": "6,4"
+},
+{
+"marca": "Jeep",
+"modelo": "Commander 1.3",
+"l": "8,4"
+},
+{
+"marca": "Jeep",
+"modelo": "Commander 2.0D",
+"l": "6,6"
+},
+{
+"marca": "Jeep",
+"modelo": "Grand Cherokee 3.0D",
+"l": "11,4"
+},
+{
+"marca": "Jeep",
+"modelo": "Grand 3.6",
+"l": "9,8"
+},
+{
+"marca": "Jeep",
+"modelo": "Renegade 1.8",
+"l": "4,8"
+},
+{
+"marca": "Jeep",
+"modelo": "Renegade 2.0",
+"l": "6,4"
+},
+{
+"marca": "Jeep",
+"modelo": "Wrangler 3.6",
+"l": "10,2"
+},
+{
+"marca": "Kia",
+"modelo": "K2500",
+"l": "12,6"
+},
+{
+"marca": "Kia",
+"modelo": "Cerato 2.0",
+"l": "6,6"
+},
+{
+"marca": "Kia",
+"modelo": "Cerato 1.6T",
+"l": "6,8"
+},
+{
+"marca": "Kia",
+"modelo": "Mohave",
+"l": "14"
+},
+{
+"marca": "Kia",
+"modelo": "Optima 2.4",
+"l": "9,4"
+},
+{
+"marca": "Kia",
+"modelo": "Picanto 1.0",
+"l": "5,2"
+},
+{
+"marca": "Kia",
+"modelo": "Sorento",
+"l": "9,4"
+},
+{
+"marca": "Kia",
+"modelo": "Soul 1.6",
+"l": "5,4"
+},
+{
+"marca": "Kia",
+"modelo": "Sportage",
+"l": "8,0"
+},
+{
+"marca": "Land Rover",
+"modelo": "Defender",
+"l": "13"
+},
+{
+"marca": "Land Rover",
+"modelo": "Discovery",
+"l": "11"
+},
+{
+"marca": "Land Rover",
+"modelo": "Discovery Sport",
+"l": "11,2"
+},
+{
+"marca": "Land Rover",
+"modelo": "Freelander",
+"l": "7,8"
+},
+{
+"marca": "Land Rover",
+"modelo": "Range Rover Sport",
+"l": "10,5"
+},
+{
+"marca": "Mercedes",
+"modelo": "CLA",
+"l": "6,8"
+},
+{
+"marca": "Mercedes",
+"modelo": "CLS",
+"l": "14"
+},
+{
+"marca": "Mercedes",
+"modelo": "Classe A",
+"l": "6,8"
+},
+{
+"marca": "Mercedes",
+"modelo": "Classe C",
+"l": "11"
+},
+{
+"marca": "Mercedes",
+"modelo": "Classe E",
+"l": "14"
+},
+{
+"marca": "Mercedes",
+"modelo": "GLA",
+"l": "11,8"
+},
+{
+"marca": "Mercedes",
+"modelo": "GLC",
+"l": "10"
+},
+{
+"marca": "Mercedes",
+"modelo": "Sprinter",
+"l": "12,2"
+},
+{
+"marca": "Mercedes",
+"modelo": "Vito",
+"l": "8,6"
+},
+{
+"marca": "Mitsubishi",
+"modelo": "ASX 2.0",
+"l": "7,4"
+},
+{
+"marca": "Mitsubishi",
+"modelo": "Eclipse Cross 1.5T",
+"l": "6,0"
+},
+{
+"marca": "Mitsubishi",
+"modelo": "L200 Triton",
+"l": "8,0"
+},
+{
+"marca": "Mitsubishi",
+"modelo": "Lancer",
+"l": "7,0"
+},
+{
+"marca": "Mitsubishi",
+"modelo": "Outlander 3.0",
+"l": "9,4"
+},
+{
+"marca": "Mitsubishi",
+"modelo": "Pajero Full 3.2",
+"l": "10,4"
+},
+{
+"marca": "Mitsubishi",
+"modelo": "Dakar 3.5",
+"l": "8,8"
+},
+{
+"marca": "Mitsubishi",
+"modelo": "Sport 2.5/3.5",
+"l": "10"
+},
+{
+"marca": "Mitsubishi",
+"modelo": "TR4 2.0",
+"l": "8,4"
+},
+{
+"marca": "Peugeot",
+"modelo": "2008",
+"l": "7,4"
+},
+{
+"marca": "Peugeot",
+"modelo": "206",
+"l": "5,8"
+},
+{
+"marca": "Peugeot",
+"modelo": "207",
+"l": "7,2"
+},
+{
+"marca": "Peugeot",
+"modelo": "208 1.5/1.6",
+"l": "5,8"
+},
+{
+"marca": "Peugeot",
+"modelo": "3008",
+"l": "7,4"
+},
+{
+"marca": "Peugeot",
+"modelo": "306 2.0",
+"l": "6,4"
+},
+{
+"marca": "Peugeot",
+"modelo": "307",
+"l": "6,4"
+},
+{
+"marca": "Peugeot",
+"modelo": "308 1.6",
+"l": "5,8"
+},
+{
+"marca": "Peugeot",
+"modelo": "408 2.0",
+"l": "7,4"
+},
+{
+"marca": "Peugeot",
+"modelo": "Boxer",
+"l": "13"
+},
+{
+"marca": "Peugeot",
+"modelo": "Expert",
+"l": "8,0"
+},
+{
+"marca": "Peugeot",
+"modelo": "Hoggar",
+"l": "5,8"
+},
+{
+"marca": "Peugeot",
+"modelo": "Partner 1.6",
+"l": "6,4"
+},
+{
+"marca": "Nissan",
+"modelo": "Frontier diesel",
+"l": "13"
+},
+{
+"marca": "Nissan",
+"modelo": "Frontier 3.2 gasolina",
+"l": "10"
+},
+{
+"marca": "Nissan",
+"modelo": "Kicks 1.6",
+"l": "6,6"
+},
+{
+"marca": "Nissan",
+"modelo": "Livina",
+"l": "5,8"
+},
+{
+"marca": "Nissan",
+"modelo": "March",
+"l": "5,8"
+},
+{
+"marca": "Nissan",
+"modelo": "Sentra 1.6",
+"l": "5,8"
+},
+{
+"marca": "Nissan",
+"modelo": "Versa 1.6",
+"l": "8,0"
+},
+{
+"marca": "Renault",
+"modelo": "Captur",
+"l": "6,4"
+},
+{
+"marca": "Renault",
+"modelo": "Clio 1.0/1.6",
+"l": "6,0"
+},
+{
+"marca": "Renault",
+"modelo": "Duster",
+"l": "6,4"
+},
+{
+"marca": "Renault",
+"modelo": "Fluence 2.0",
+"l": "6,4"
+},
+{
+"marca": "Renault",
+"modelo": "Kangoo 1.6",
+"l": "5,0"
+},
+{
+"marca": "Renault",
+"modelo": "Kwid 1.0",
+"l": "4,4"
+},
+{
+"marca": "Renault",
+"modelo": "Logan",
+"l": "6,0"
+},
+{
+"marca": "Renault",
+"modelo": "Master",
+"l": "10,4"
+},
+{
+"marca": "Renault",
+"modelo": "Megane 2.0",
+"l": "7,2"
+},
+{
+"marca": "Renault",
+"modelo": "Oroch",
+"l": "8,0"
+},
+{
+"marca": "Renault",
+"modelo": "Sandero 1.0/1.6/RS",
+"l": "6,4"
+},
+{
+"marca": "Renault",
+"modelo": "Scenic",
+"l": "6,8"
+},
+{
+"marca": "Renault",
+"modelo": "Symbol 1.6",
+"l": "6,0"
+},
+{
+"marca": "Subaru",
+"modelo": "Impreza",
+"l": "6,4"
+},
+{
+"marca": "Subaru",
+"modelo": "Legacy 2.0",
+"l": "6,4"
+},
+{
+"marca": "Subaru",
+"modelo": "Outback 3.6",
+"l": "7,2"
+},
+{
+"marca": "Subaru",
+"modelo": "Tribeca",
+"l": "7,2"
+},
+{
+"marca": "Subaru",
+"modelo": "WRX STI",
+"l": "7,6"
+},
+{
+"marca": "Suzuki",
+"modelo": "Grand Vitara 2.0",
+"l": "7,3"
+},
+{
+"marca": "Suzuki",
+"modelo": "Jimny 1.3",
+"l": "5,9"
+},
+{
+"marca": "Suzuki",
+"modelo": "Jimny Sierra 1.5",
+"l": "5,3"
+},
+{
+"marca": "Suzuki",
+"modelo": "SX4 2.0",
+"l": "5,3"
+},
+{
+"marca": "Suzuki",
+"modelo": "S-Cross 1.4",
+"l": "5,7"
+},
+{
+"marca": "Suzuki",
+"modelo": "S-Cross 1.6",
+"l": "6,2"
+},
+{
+"marca": "Toyota",
+"modelo": "Corolla 2.0",
+"l": "6,2"
+},
+{
+"marca": "Toyota",
+"modelo": "Etios 1.3/1.5",
+"l": "6,0"
+},
+{
+"marca": "Toyota",
+"modelo": "Hilux 2.5/2.7/2.8/3.0D",
+"l": "9,0"
+},
+{
+"marca": "Toyota",
+"modelo": "Hilux 4.0",
+"l": "9,8"
+},
+{
+"marca": "Toyota",
+"modelo": "Prius",
+"l": "7,4"
+},
+{
+"marca": "Toyota",
+"modelo": "RAV4 2.0",
+"l": "6,0"
+},
+{
+"marca": "Toyota",
+"modelo": "RAV4 145/179cv",
+"l": "6,4"
+},
+{
+"marca": "Toyota",
+"modelo": "SW4",
+"l": "9,0"
+},
+{
+"marca": "Toyota",
+"modelo": "Yaris",
+"l": "4,8"
+},
+{
+"marca": "VW",
+"modelo": "Amarok 2.0",
+"l": "7,2"
+},
+{
+"marca": "VW",
+"modelo": "CrossFox",
+"l": "5,2"
+},
+{
+"marca": "VW",
+"modelo": "Fox 1.0/1.6",
+"l": "5,2"
+},
+{
+"marca": "VW",
+"modelo": "Fusca 2.0 TSI",
+"l": "8,0"
+},
+{
+"marca": "VW",
+"modelo": "Gol 1.0 (8v/16v)/1.6",
+"l": "6,2"
+},
+{
+"marca": "VW",
+"modelo": "Golf 1.6/1.8/2.0",
+"l": "6,4"
+},
+{
+"marca": "VW",
+"modelo": "Jetta 2.0 8v",
+"l": "6,6"
+},
+{
+"marca": "VW",
+"modelo": "Jetta 1.4/2.0 TSI",
+"l": "8,0"
+},
+{
+"marca": "VW",
+"modelo": "Kombi 1.4",
+"l": "12"
+},
+{
+"marca": "VW",
+"modelo": "Nivus 1.0T",
+"l": "7,0"
+},
+{
+"marca": "VW",
+"modelo": "Parati",
+"l": "6,0"
+},
+{
+"marca": "VW",
+"modelo": "Passat 2.0 TSI",
+"l": "6,6"
+},
+{
+"marca": "VW",
+"modelo": "Polo 1.0 TSI",
+"l": "8,0"
+},
+{
+"marca": "VW",
+"modelo": "Polo 1.6",
+"l": "5,8"
+},
+{
+"marca": "VW",
+"modelo": "Saveiro 1.6",
+"l": "6,4"
+},
+{
+"marca": "VW",
+"modelo": "SpaceFox/SpaceCross 1.6",
+"l": "6,6"
+},
+{
+"marca": "VW",
+"modelo": "T-Cross",
+"l": "8,0"
+},
+{
+"marca": "VW",
+"modelo": "Taos",
+"l": "8,0"
+},
+{
+"marca": "VW",
+"modelo": "Tiguan 2.0",
+"l": "7,2"
+},
+{
+"marca": "VW",
+"modelo": "Touareg",
+"l": "8,2"
+},
+{
+"marca": "VW",
+"modelo": "up!",
+"l": "5,6"
+},
+{
+"marca": "VW",
+"modelo": "Virtus 1.0 TSI",
+"l": "7,0"
+},
+{
+"marca": "VW",
+"modelo": "Voyage 1.0/1.6",
+"l": "6,6"
+}
+]

@@ -1,0 +1,104 @@
+# foto (nome do arquivo em "itens edicao") | peça do app | aplicação (texto; * = universal) | recorte opcional esq,topo,dir,base em %
+adaptador usb 2 entradas.png|usb|*
+almofada_cinto.png|cinto|*
+amortecedores de porta mala.png|amort-tampa|*
+antena externa palio.png|antena|FIAT PALIO
+antena haste vw.png|antena|VW GOL/ VW FOX/ VW VOYAGE/ VW SAVEIRO/ VW POLO
+antena interna cinoy.png|antena-int|*
+arruela calota.png|arruela-calota|*
+cabo bateria.png|terminal-bat|*
+cabo rca injetado 5 metros.png|cabo-som|*
+cabo_embreagem_strada_97.jpg|cabo-embr|FIAT STRADA
+calha chuva onix ecoflex.png|calha|*
+calota 249ca.png|calota|*
+calota celta 042cb.png|calota|GM CELTA
+calota cronos.png|calota|FIAT CRONOS
+calota fiat mobi 293cb.png|calota|FIAT MOBI
+calota gol 1.png|calota|VW GOL G5/G6/G7
+calota kwid.png|calota|RENAULT KWID
+calota meriva 057cb.png|calota|GM MERIVA
+calota onix.png|calota|GM ONIX|22,38,88,100
+calota_hyundai_187.jpeg|calota|HYUNDAI HB20
+camera dash cam.png|dashcam|*
+capa banco bolinha.png|capa-banco|*
+capa volante.png|capa-volante|*
+centro roda fiat cromado 1.png|centro-roda|FIAT PALIO/ FIAT UNO/ FIAT SIENA/ FIAT STRADA/ FIAT PUNTO/ FIAT IDEA
+centro_roda_gol_g3.png|centro-roda|VW GOL G3
+chicote h11 ete 7179.png|soquete|*
+circuito lant tras stilo 08.png|circuito-lant|FIAT STILO
+coifa cambio gol 87 longa.png|coifa-cambio|VW GOL 87/|0,18,100,100
+emblema calota fiat preto.png|emblema-d|FIAT PALIO/ FIAT UNO/ FIAT SIENA/ FIAT STRADA
+emblema fire fiat.png|emblema-t|FIAT PALIO 01/10/ FIAT UNO 01/13/ FIAT SIENA 01/08
+emblema grade corsa 96.png|emblema-d|GM CORSA 94/02
+farol de uno 04.png|farol|FIAT UNO 04/13
+farol fiesta 94.jpeg|farol|FORD FIESTA 94/95
+farol fiesta 96.png|farol|FORD FIESTA 96/99
+farol fox 03.png|farol|VW FOX 03/09
+farol kadett 89.png|farol|GM KADETT 89/98
+farol led 42 watts.png|farol-led-aux|*
+farol palio 2008 mascara negra.png|farol|FIAT PALIO 08/16
+farol uno.png|farol|FIAT UNO 85/03
+farol-honda-city-2014.png|farol|HONDA CITY 14/21
+fechadura mala fox 03 micro switch.png|fechadura-mala|VW FOX
+fechadura porta uno vivace.png|fechadura|FIAT UNO 10/21
+grade parachoque gol g7.jpeg|grade|VW GOL G7
+kit trava eletrica 4 portas.png|trava-eletrica|*
+lamp h1 comum.png|lamp-farol|*||H1
+lamp h3.png|lamp-milha|*||H3
+lamp h4 comum.png|lamp-farol|*||H4
+lamp h7 comum.png|lamp-farol|*|38,0,100,100|H7
+lamp led farolete canbus.png|lamp-farolete|*
+lamp seta 2p.png|lamp-freio|*
+lamp teto led.png|luz-teto|*
+lant diant megane 96.png|pisca-diant|RENAULT MEGANE 96/05
+lant tampa siena 08 1.png|lanterna-t|FIAT SIENA 08/16
+lant tras brasilia.png|lanterna-t|VW BRASILIA
+lant tras celta 07.jpeg|lanterna-t|GM CELTA 07/15
+lant tras corcel 2.png|lanterna-t|FORD CORCEL 78/86
+lant tras ecosport 03.png|lanterna-t|FORD ECOSPORT 03/07
+lant tras escort 84.png|lanterna-t|FORD ESCORT 84/92
+lant tras escort 93.png|lanterna-t|FORD ESCORT 93/96
+lant tras fiesta 96.png|lanterna-t|FORD FIESTA 96/02
+lant tras ford ranger 98.png|lanterna-t|FORD RANGER 98/12
+lant tras fox 10.png|lanterna-t|VW FOX 10/21
+lant tras kadett.png|lanterna-t|GM KADETT
+lant tras montana 03.png|lanterna-t|GM MONTANA 03/10
+lant tras omega.png|lanterna-t|GM OMEGA 92/98
+lant tras palio weekend 04.png|lanterna-t|FIAT PALIO WEEKEND 04/20
+lant tras prisma arteb fume 1.jpg|lanterna-t|GM PRISMA 06/12
+lant tras triton 06.png|lanterna-t|MITSUBISHI TRITON 07/17
+lant tras uno 04.png|lanterna-t|FIAT UNO 04/13
+lant tras vectra 96.png|lanterna-t|GM VECTRA 97/05
+lanterna traseira corolla 2004.png|lanterna-t|TOYOTA COROLLA 03/07
+lanterna traseira corsa wagon 96 tric.png|lanterna-t|GM CORSA WAGON
+lanterna traseira gol g2 fume.png|lanterna-t|VW GOL G2
+lanterna-traseira-gol-g5.png|lanterna-t|VW GOL G5
+lanterna traseira ranger 12.png|lanterna-t|FORD RANGER 12/23
+lanterna traseira strada 14.png|lanterna-t|FIAT STRADA 14/20
+lanterna-traseira-gm-corsa-hatch-wagon-4-portas-pickup-1996.png|lanterna-t|GM CORSA 94/02
+lente retrovisor gm vectra 07.png|refil-retrov|GM VECTRA 06/11
+lente retrovisor gm vectra 96.png|refil-retrov|GM VECTRA 97/05
+luva p lavar carro.png|lavagem|*
+macaco joelho.png|macaco|*
+macaneta externa gol g3.png|mac-ext|VW GOL G3
+macaneta int palio 04.png|mac-int|FIAT PALIO 04/16
+palheta celta.jpeg|palheta-d|GM CELTA
+palheta fiat strada nova.png|palheta-d|FIAT STRADA 21/
+palheta tcross.jpeg|palheta-d|VW T-CROSS
+palheta ferro.png|palheta-d|*
+parachoque uno vivace.jpg|parachoque-d|FIAT UNO 10/21
+paralama uno 87.png|paralama|FIAT UNO 84/13
+refil fiat argo.png|refil-retrov|FIAT ARGO
+refil vw gol g6.png|refil-retrov|VW GOL G6
+retrov mobi.png|retrovisor|FIAT MOBI
+retrov palio 04.png|retrovisor|FIAT PALIO 04/16
+seta conjugada.png|lamp-seta|*|55,30,100,100
+soquete h4 ceramica.png|soquete|*
+suporte_celular_magnetico_2.png|suporte-cel|*
+tampa reservatorio radiador fiat.png|tampa-reserv|FIAT PALIO/ FIAT UNO/ FIAT SIENA/ FIAT STRADA
+tapa sol comum.png|tapa-sol|*
+tapa sol cortina.png|cortina|*
+tapete universal pvc.png|tapete|*
+tringulo-de-sinalizaco-veicular-automotivo-carro-universal.png|triangulo|*
+chave de roda.png|chave-roda|*|42,0,100,100
+alavanca capo fiat.png|alavanca-capo|FIAT PALIO/ FIAT UNO|40,0,72,100

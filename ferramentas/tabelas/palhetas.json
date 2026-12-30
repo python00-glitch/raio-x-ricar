@@ -1,0 +1,3590 @@
+[
+{
+"marca": "CHEVROLET",
+"modelo": "CELTA",
+"de": 2001,
+"ate": 2015,
+"p": [
+18,
+18,
+13
+],
+"t": 2
+},
+{
+"marca": "CHEVROLET",
+"modelo": "ONIX",
+"de": 2013,
+"ate": 2019,
+"p": [
+24,
+14,
+12
+],
+"t": 2
+},
+{
+"marca": "CHEVROLET",
+"modelo": "PRISMA",
+"de": 2013,
+"ate": 2019,
+"p": [
+24,
+14
+],
+"t": 2
+},
+{
+"marca": "CHEVROLET",
+"modelo": "ONIX",
+"de": 2020,
+"ate": 2026,
+"p": [
+24,
+16,
+12
+],
+"t": 2
+},
+{
+"marca": "FIAT",
+"modelo": "PALIO",
+"de": 1996,
+"ate": 2016,
+"p": [
+22,
+18,
+13
+],
+"t": 2
+},
+{
+"marca": "FIAT",
+"modelo": "UNO",
+"de": 1984,
+"ate": 2013,
+"p": [
+18,
+0,
+13
+],
+"t": 2
+},
+{
+"marca": "FIAT",
+"modelo": "MOBI",
+"de": 2016,
+"ate": 2026,
+"p": [
+24,
+16,
+12
+],
+"t": 2
+},
+{
+"marca": "FORD",
+"modelo": "KA",
+"de": 2015,
+"ate": 2021,
+"p": [
+22,
+16,
+12
+],
+"t": 2
+},
+{
+"marca": "FORD",
+"modelo": "ECOSPORT",
+"de": 2013,
+"ate": 2021,
+"p": [
+22,
+16,
+11
+],
+"t": 2
+},
+{
+"marca": "HYUNDAI",
+"modelo": "HB20",
+"de": 2012,
+"ate": 2019,
+"p": [
+24,
+16,
+12
+],
+"t": 2
+},
+{
+"marca": "HYUNDAI",
+"modelo": "HB20",
+"de": 2020,
+"ate": 2026,
+"p": [
+26,
+16,
+12
+],
+"t": 2
+},
+{
+"marca": "TOYOTA",
+"modelo": "COROLLA",
+"de": 2009,
+"ate": 2014,
+"p": [
+26,
+16
+],
+"t": 2
+},
+{
+"marca": "TOYOTA",
+"modelo": "COROLLA",
+"de": 2015,
+"ate": 2019,
+"p": [
+26,
+14
+],
+"t": 2
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "GOL",
+"de": 2008,
+"ate": 2023,
+"p": [
+22,
+16,
+13
+],
+"t": 2
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "FOX",
+"de": 2013,
+"ate": 2021,
+"p": [
+22,
+15,
+10
+],
+"t": 2
+},
+{
+"marca": "HONDA",
+"modelo": "CIVIC",
+"de": 2012,
+"ate": 2016,
+"p": [
+26,
+22
+],
+"t": 2
+},
+{
+"marca": "JEEP",
+"modelo": "RENEGADE",
+"de": 2015,
+"ate": 2026,
+"p": [
+22,
+20,
+10
+],
+"t": 2
+},
+{
+"marca": "FORD",
+"modelo": "KA",
+"de": 2008,
+"ate": 2013,
+"p": [
+19,
+17
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "MONTANA",
+"de": 2020,
+"ate": 2022,
+"p": [
+21,
+18
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "S10 NOVA",
+"de": 2020,
+"ate": 2026,
+"p": [
+21,
+18
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "TRAILBLAZER",
+"de": 2020,
+"ate": 2026,
+"p": [
+21,
+18
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "POLO",
+"de": 2007,
+"ate": 2014,
+"p": [
+21,
+18
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "AGILE",
+"de": 2012,
+"ate": 2014,
+"p": [
+21,
+18
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "MONTANA",
+"de": 2011,
+"ate": 2019,
+"p": [
+21,
+18
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "S10",
+"de": 2012,
+"ate": 2019,
+"p": [
+21,
+18
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "TRAILBLAZER",
+"de": 2018,
+"ate": 2019,
+"p": [
+21,
+18
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "TRAILBLAZER",
+"de": 2012,
+"ate": 2017,
+"p": [
+21,
+18
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "VECTRA",
+"de": 2009,
+"ate": 2012,
+"p": [
+21,
+19
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "VECTRA GT",
+"de": 2007,
+"ate": 2012,
+"p": [
+21,
+19
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "GOLF G5",
+"de": 2008,
+"ate": 2014,
+"p": [
+21,
+19
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "CROSSFOX",
+"de": 2013,
+"ate": 2026,
+"p": [
+22,
+15
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "FOX",
+"de": 2013,
+"ate": 2026,
+"p": [
+22,
+15
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "SPACECROSS",
+"de": 2013,
+"ate": 2026,
+"p": [
+22,
+15
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "SPACEFOX",
+"de": 2013,
+"ate": 2026,
+"p": [
+22,
+15
+],
+"t": 0
+},
+{
+"marca": "BMW",
+"modelo": "SÉRIE 1",
+"de": 2008,
+"ate": 2019,
+"p": [
+22,
+16
+],
+"t": 0
+},
+{
+"marca": "FORD",
+"modelo": "FIESTA II",
+"de": 2011,
+"ate": 2014,
+"p": [
+22,
+16
+],
+"t": 0
+},
+{
+"marca": "FORD",
+"modelo": "FIESTA SEDAN II",
+"de": 2011,
+"ate": 2014,
+"p": [
+22,
+16
+],
+"t": 0
+},
+{
+"marca": "JAGUAR",
+"modelo": "XF",
+"de": 2015,
+"ate": 2026,
+"p": [
+22,
+16
+],
+"t": 0
+},
+{
+"marca": "JAGUAR",
+"modelo": "XJ",
+"de": 2017,
+"ate": 2026,
+"p": [
+22,
+16
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G6",
+"de": 2013,
+"ate": 2016,
+"p": [
+22,
+16
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "GOL G7",
+"de": 2017,
+"ate": 2026,
+"p": [
+22,
+16
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "SAVEIRO G6",
+"de": 2013,
+"ate": 2026,
+"p": [
+22,
+16
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "VOYAGE",
+"de": 2013,
+"ate": 2026,
+"p": [
+22,
+16
+],
+"t": 0
+},
+{
+"marca": "FORD",
+"modelo": "ECOSPORT",
+"de": 2013,
+"ate": 2017,
+"p": [
+22,
+16
+],
+"t": 0
+},
+{
+"marca": "FORD",
+"modelo": "KA",
+"de": 2014,
+"ate": 2026,
+"p": [
+22,
+16
+],
+"t": 0
+},
+{
+"marca": "FORD",
+"modelo": "KA+",
+"de": 2015,
+"ate": 2026,
+"p": [
+22,
+16
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "SPIN",
+"de": 2024,
+"ate": 2026,
+"p": [
+22,
+20
+],
+"t": 0
+},
+{
+"marca": "FORD",
+"modelo": "BRONCO",
+"de": 2021,
+"ate": 2026,
+"p": [
+22,
+20
+],
+"t": 0
+},
+{
+"marca": "JEEP",
+"modelo": "RENEGADE",
+"de": 2015,
+"ate": 2026,
+"p": [
+22,
+20
+],
+"t": 0
+},
+{
+"marca": "RENAULT",
+"modelo": "DUSTER",
+"de": 2023,
+"ate": 2026,
+"p": [
+22,
+20
+],
+"t": 0
+},
+{
+"marca": "RENAULT",
+"modelo": "DUSTER",
+"de": 2020,
+"ate": 2022,
+"p": [
+22,
+20
+],
+"t": 0
+},
+{
+"marca": "RENAULT",
+"modelo": "LOGAN",
+"de": 2014,
+"ate": 2026,
+"p": [
+22,
+20
+],
+"t": 0
+},
+{
+"marca": "RENAULT",
+"modelo": "SANDERO",
+"de": 2015,
+"ate": 2026,
+"p": [
+22,
+20
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "ONIX JOY",
+"de": 2019,
+"ate": 2021,
+"p": [
+24,
+14
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "ONIX JOY PLUS",
+"de": 2019,
+"ate": 2021,
+"p": [
+24,
+14
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "PRISMA",
+"de": 2019,
+"ate": 2020,
+"p": [
+24,
+14
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "500",
+"de": 2009,
+"ate": 2010,
+"p": [
+24,
+14
+],
+"t": 0
+},
+{
+"marca": "HONDA",
+"modelo": "CITY",
+"de": 2010,
+"ate": 2014,
+"p": [
+24,
+14
+],
+"t": 0
+},
+{
+"marca": "HONDA",
+"modelo": "FIT",
+"de": 2019,
+"ate": 2026,
+"p": [
+24,
+14
+],
+"t": 0
+},
+{
+"marca": "JAC MOTORS",
+"modelo": "E-JS1",
+"de": 2022,
+"ate": 2026,
+"p": [
+24,
+14
+],
+"t": 0
+},
+{
+"marca": "JAC MOTORS",
+"modelo": "IEV40",
+"de": 2019,
+"ate": 2026,
+"p": [
+24,
+14
+],
+"t": 0
+},
+{
+"marca": "JAC MOTORS",
+"modelo": "J5",
+"de": 2015,
+"ate": 2016,
+"p": [
+24,
+14
+],
+"t": 0
+},
+{
+"marca": "JAC MOTORS",
+"modelo": "T40",
+"de": 2017,
+"ate": 2026,
+"p": [
+24,
+14
+],
+"t": 0
+},
+{
+"marca": "JAC MOTORS",
+"modelo": "T5",
+"de": 2016,
+"ate": 2026,
+"p": [
+24,
+14
+],
+"t": 0
+},
+{
+"marca": "JAC MOTORS",
+"modelo": "T50",
+"de": 2018,
+"ate": 2026,
+"p": [
+24,
+14
+],
+"t": 0
+},
+{
+"marca": "JAC MOTORS",
+"modelo": "T60",
+"de": 2019,
+"ate": 2026,
+"p": [
+24,
+14
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "ONIX",
+"de": 2012,
+"ate": 2019,
+"p": [
+24,
+14
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "PRISMA",
+"de": 2013,
+"ate": 2018,
+"p": [
+24,
+14
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "IDEA",
+"de": 2011,
+"ate": 2013,
+"p": [
+24,
+14
+],
+"t": 0
+},
+{
+"marca": "AUDI",
+"modelo": "A1",
+"de": 2013,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "BYD",
+"modelo": "SONG PRO",
+"de": 2024,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "BYD",
+"modelo": "YUAN PLUS EV",
+"de": 2022,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "CHERY",
+"modelo": "ARRIZO",
+"de": 2018,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "CHERY",
+"modelo": "TIGGO 5X",
+"de": 2018,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "CHERY",
+"modelo": "TIGGO 7",
+"de": 2018,
+"ate": 2022,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "CHERY",
+"modelo": "TIGGO 8",
+"de": 2022,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "MONTANA",
+"de": 2023,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "ONIX",
+"de": 2020,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "ONIX PLUS",
+"de": 2021,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "TRACKER",
+"de": 2020,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "CITROËN",
+"modelo": "AIR CROSS",
+"de": 2009,
+"ate": 2015,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "CITROËN",
+"modelo": "C3 PICASSO",
+"de": 2009,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "BRAVO",
+"de": 2010,
+"ate": 2016,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "GRAND SIENA",
+"de": 2012,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "PALIO",
+"de": 2012,
+"ate": 2016,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "FORD",
+"modelo": "RANGER",
+"de": 2017,
+"ate": 2022,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "HYUNDAI",
+"modelo": "CRETA",
+"de": 2025,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "JAC MOTORS",
+"modelo": "E-J7",
+"de": 2022,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "JAC MOTORS",
+"modelo": "E-JS4",
+"de": 2022,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "PEUGEOT",
+"modelo": "2008",
+"de": 2008,
+"ate": 2025,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "PEUGEOT",
+"modelo": "208",
+"de": 2021,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "BMW",
+"modelo": "M2",
+"de": 2017,
+"ate": 2020,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "ARGO",
+"de": 2017,
+"ate": 2022,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "CRONOS",
+"de": 2018,
+"ate": 2022,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "IDEA",
+"de": 2014,
+"ate": 2017,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "PULSE",
+"de": 2021,
+"ate": 2021,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "UNO VIVACE",
+"de": 2015,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "CLA",
+"de": 2013,
+"ate": 2015,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "CLASSE A",
+"de": 2013,
+"ate": 2014,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "CLASSE GLA",
+"de": 2014,
+"ate": 2015,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "CITROËN",
+"modelo": "AIRCROSS",
+"de": 2015,
+"ate": 2023,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "CITROËN",
+"modelo": "C3",
+"de": 2012,
+"ate": 2022,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "CITROËN",
+"modelo": "C4 CACTUS",
+"de": 2019,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "CITROËN",
+"modelo": "DS3",
+"de": 2012,
+"ate": 2017,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "ARGO",
+"de": 2023,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "CRONOS",
+"de": 2023,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "FASTBACK",
+"de": 2022,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "FIORINO",
+"de": 2022,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "MOBI",
+"de": 2020,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "PULSE",
+"de": 2022,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "STRADA",
+"de": 2022,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "PEUGEOT",
+"modelo": "2008",
+"de": 2008,
+"ate": 2020,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "PEUGEOT",
+"modelo": "208",
+"de": 2019,
+"ate": 2020,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "PEUGEOT",
+"modelo": "PARTNER",
+"de": 2023,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "RENAULT",
+"modelo": "FLUENCE",
+"de": 2011,
+"ate": 2015,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "RENAULT",
+"modelo": "SYMBOL",
+"de": 2009,
+"ate": 2013,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "AUDI",
+"modelo": "A1",
+"de": 2010,
+"ate": 2012,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "FORD",
+"modelo": "RANGER",
+"de": 2023,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "RENAULT",
+"modelo": "KARDIAN",
+"de": 2024,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "UP",
+"de": 2014,
+"ate": 2026,
+"p": [
+24,
+16
+],
+"t": 0
+},
+{
+"marca": "FORD",
+"modelo": "TERRITORY",
+"de": 2023,
+"ate": 2026,
+"p": [
+24,
+18
+],
+"t": 0
+},
+{
+"marca": "HYUNDAI",
+"modelo": "I30",
+"de": 2008,
+"ate": 2012,
+"p": [
+24,
+18
+],
+"t": 0
+},
+{
+"marca": "RAM",
+"modelo": "RAMPAGE",
+"de": 2023,
+"ate": 2026,
+"p": [
+24,
+18
+],
+"t": 0
+},
+{
+"marca": "BMW",
+"modelo": "X5",
+"de": 2012,
+"ate": 2018,
+"p": [
+24,
+18
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "CRUZE",
+"de": 2011,
+"ate": 2016,
+"p": [
+24,
+18
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "EQUINOX",
+"de": 2022,
+"ate": 2026,
+"p": [
+24,
+18
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "EQUINOX",
+"de": 2018,
+"ate": 2021,
+"p": [
+24,
+18
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "TORO",
+"de": 2016,
+"ate": 2026,
+"p": [
+24,
+18
+],
+"t": 0
+},
+{
+"marca": "JEEP",
+"modelo": "COMPASS",
+"de": 2022,
+"ate": 2023,
+"p": [
+24,
+18
+],
+"t": 0
+},
+{
+"marca": "JEEP",
+"modelo": "COMPASS",
+"de": 2016,
+"ate": 2021,
+"p": [
+24,
+18
+],
+"t": 0
+},
+{
+"marca": "KIA MOTORS",
+"modelo": "QUORIS",
+"de": 2015,
+"ate": 2016,
+"p": [
+24,
+18
+],
+"t": 0
+},
+{
+"marca": "MITSUBISHI",
+"modelo": "ECLIPSE CROSS",
+"de": 2019,
+"ate": 2026,
+"p": [
+24,
+18
+],
+"t": 0
+},
+{
+"marca": "AUDI",
+"modelo": "A3",
+"de": 2007,
+"ate": 2012,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "BMW",
+"modelo": "SÉRIE 3",
+"de": 2010,
+"ate": 2026,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "BMW",
+"modelo": "SÉRIE 4",
+"de": 2015,
+"ate": 2026,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "BMW",
+"modelo": "X1",
+"de": 2011,
+"ate": 2014,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "LAND ROVER",
+"modelo": "FREELANDER",
+"de": 2007,
+"ate": 2015,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "A200",
+"de": 2013,
+"ate": 2014,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "A250",
+"de": 2013,
+"ate": 2014,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "A45 AMG",
+"de": 2013,
+"ate": 2014,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "CLA200",
+"de": 2013,
+"ate": 2015,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "CLA250",
+"de": 2015,
+"ate": 2015,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "CLA45 AMG",
+"de": 2013,
+"ate": 2015,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "GLA200",
+"de": 2014,
+"ate": 2015,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "GLA250",
+"de": 2014,
+"ate": 2015,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "GLA45 AMG",
+"de": 2014,
+"ate": 2015,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "AUDI",
+"modelo": "A4",
+"de": 2009,
+"ate": 2026,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "AUDI",
+"modelo": "A5",
+"de": 2009,
+"ate": 2026,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "AUDI",
+"modelo": "Q3",
+"de": 2012,
+"ate": 2026,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "AUDI",
+"modelo": "Q5",
+"de": 2011,
+"ate": 2026,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "BYD",
+"modelo": "SEAL",
+"de": 2023,
+"ate": 2026,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "BYD",
+"modelo": "SHARK",
+"de": 2025,
+"ate": 2026,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "BYD",
+"modelo": "YUAN PRO",
+"de": 2025,
+"ate": 2026,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "HONDA",
+"modelo": "CIVIC",
+"de": 2023,
+"ate": 2026,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "HONDA",
+"modelo": "CIVIC TYPE R",
+"de": 2024,
+"ate": 2026,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "HONDA",
+"modelo": "CR-V",
+"de": 2024,
+"ate": 2026,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "JETTA",
+"de": 2011,
+"ate": 2018,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "PASSAT CC",
+"de": 2012,
+"ate": 2017,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "PASSAT G7",
+"de": 2012,
+"ate": 2014,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "VOLVO",
+"modelo": "C40",
+"de": 2022,
+"ate": 2026,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "VOLVO",
+"modelo": "XC40",
+"de": 2018,
+"ate": 2026,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "VOLVO",
+"modelo": "XC90",
+"de": 2016,
+"ate": 2026,
+"p": [
+24,
+19
+],
+"t": 0
+},
+{
+"marca": "AUDI",
+"modelo": "TT",
+"de": 2015,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "BMW",
+"modelo": "X6",
+"de": 2013,
+"ate": 2014,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "MALIBU",
+"de": 2010,
+"ate": 2013,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "HYUNDAI",
+"modelo": "VERA CRUZ",
+"de": 2007,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "LAND ROVER",
+"modelo": "EVOQUE",
+"de": 2012,
+"ate": 2018,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "ML",
+"de": 2012,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "JETTA",
+"de": 2007,
+"ate": 2010,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "JETTA VARIANT",
+"de": 2008,
+"ate": 2014,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "PASSAT CC",
+"de": 2008,
+"ate": 2011,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "PASSAT G5",
+"de": 2005,
+"ate": 2011,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "PASSAT VARIANT G5",
+"de": 2005,
+"ate": 2011,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "TIGUAN",
+"de": 2010,
+"ate": 2017,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "A200",
+"de": 2015,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "A250",
+"de": 2015,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "A45 AMG",
+"de": 2015,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "CLA 200 SPORT",
+"de": 2016,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "CLA 200 URBAN",
+"de": 2016,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "CLA 200 VISON",
+"de": 2016,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "CLASSE A",
+"de": 2015,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "CLASSE E",
+"de": 2015,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "CLASSE GLA",
+"de": 2016,
+"ate": 2022,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "CLS",
+"de": 2020,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "E250",
+"de": 2016,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "E300",
+"de": 2016,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "E400",
+"de": 2016,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "E43 AMG",
+"de": 2016,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "E63 AMG",
+"de": 2016,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "GLA200",
+"de": 2016,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "GLA250",
+"de": 2016,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "GLA45 AMG",
+"de": 2016,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "GLB 200",
+"de": 2020,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "GLB 35 AMG",
+"de": 2020,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "GLS 450",
+"de": 2020,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "GLS 600",
+"de": 2020,
+"ate": 2026,
+"p": [
+24,
+20
+],
+"t": 0
+},
+{
+"marca": "AUDI",
+"modelo": "A7",
+"de": 2012,
+"ate": 2026,
+"p": [
+24,
+21
+],
+"t": 0
+},
+{
+"marca": "FORD",
+"modelo": "MAVERICK",
+"de": 2022,
+"ate": 2026,
+"p": [
+24,
+21
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "TIGUAN ALLSPACE",
+"de": 2018,
+"ate": 2026,
+"p": [
+24,
+21
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "AMAROK",
+"de": 2010,
+"ate": 2013,
+"p": [
+24,
+24
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "AMAROK",
+"de": 2014,
+"ate": 2026,
+"p": [
+24,
+24
+],
+"t": 0
+},
+{
+"marca": "BYD",
+"modelo": "SONG PLUS",
+"de": 2022,
+"ate": 2026,
+"p": [
+25,
+16
+],
+"t": 0
+},
+{
+"marca": "FORD",
+"modelo": "NEW FIESTA",
+"de": 2011,
+"ate": 2026,
+"p": [
+25,
+16
+],
+"t": 0
+},
+{
+"marca": "HONDA",
+"modelo": "CIVIC",
+"de": 2017,
+"ate": 2022,
+"p": [
+25,
+16
+],
+"t": 0
+},
+{
+"marca": "JAC MOTORS",
+"modelo": "T80",
+"de": 2018,
+"ate": 2026,
+"p": [
+25,
+16
+],
+"t": 0
+},
+{
+"marca": "SUBARU",
+"modelo": "XV",
+"de": 2018,
+"ate": 2026,
+"p": [
+25,
+16
+],
+"t": 0
+},
+{
+"marca": "VOLVO",
+"modelo": "EX30",
+"de": 2024,
+"ate": 2026,
+"p": [
+25,
+16
+],
+"t": 0
+},
+{
+"marca": "AUDI",
+"modelo": "A3 HATCH",
+"de": 2013,
+"ate": 2026,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "AUDI",
+"modelo": "A3 SEDAN",
+"de": 2014,
+"ate": 2020,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "AUDI",
+"modelo": "E-TRON",
+"de": 2021,
+"ate": 2026,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "AUDI",
+"modelo": "Q7",
+"de": 2016,
+"ate": 2026,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "AUDI",
+"modelo": "Q8",
+"de": 2020,
+"ate": 2026,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "AUDI",
+"modelo": "RS5 AVANT",
+"de": 2019,
+"ate": 2026,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "AUDI",
+"modelo": "S3/S3 SPORTBACK",
+"de": 2012,
+"ate": 2026,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "JAGUAR",
+"modelo": "I-PACE",
+"de": 2020,
+"ate": 2026,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "KIA MOTORS",
+"modelo": "SPORTAGE",
+"de": 2022,
+"ate": 2026,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "LAMBORGHINI",
+"modelo": "URUS",
+"de": 2019,
+"ate": 2026,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "LEXUS",
+"modelo": "RX 450H",
+"de": 2019,
+"ate": 2026,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "PORSCHE",
+"modelo": "MACAN",
+"de": 2014,
+"ate": 2026,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "GOLF G6",
+"de": 2015,
+"ate": 2019,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "GOLF VARIANT G6",
+"de": 2015,
+"ate": 2017,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "ID.4",
+"de": 2023,
+"ate": 2026,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "JETTA",
+"de": 2019,
+"ate": 2026,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "NIVUS",
+"de": 2021,
+"ate": 2026,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "POLO",
+"de": 2018,
+"ate": 2026,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "T-CROSS",
+"de": 2019,
+"ate": 2026,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "TAOS",
+"de": 2021,
+"ate": 2026,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "VOLKSWAGEN",
+"modelo": "VIRTUS",
+"de": 2018,
+"ate": 2026,
+"p": [
+25,
+18
+],
+"t": 0
+},
+{
+"marca": "AUDI",
+"modelo": "Q7",
+"de": 2012,
+"ate": 2015,
+"p": [
+25,
+25
+],
+"t": 0
+},
+{
+"marca": "FORD",
+"modelo": "FUSION",
+"de": 2013,
+"ate": 2026,
+"p": [
+25,
+25
+],
+"t": 0
+},
+{
+"marca": "IVECO",
+"modelo": "DAILY",
+"de": 2021,
+"ate": 2026,
+"p": [
+25,
+25
+],
+"t": 0
+},
+{
+"marca": "BYD",
+"modelo": "DOLPHIN",
+"de": 2023,
+"ate": 2026,
+"p": [
+26,
+14
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "TRACKER",
+"de": 2013,
+"ate": 2019,
+"p": [
+26,
+14
+],
+"t": 0
+},
+{
+"marca": "HONDA",
+"modelo": "CITY",
+"de": 2018,
+"ate": 2021,
+"p": [
+26,
+14
+],
+"t": 0
+},
+{
+"marca": "HONDA",
+"modelo": "FIT",
+"de": 2009,
+"ate": 2014,
+"p": [
+26,
+14
+],
+"t": 0
+},
+{
+"marca": "HONDA",
+"modelo": "HR-V",
+"de": 2019,
+"ate": 2022,
+"p": [
+26,
+14
+],
+"t": 0
+},
+{
+"marca": "HONDA",
+"modelo": "WR-V",
+"de": 2021,
+"ate": 2026,
+"p": [
+26,
+14
+],
+"t": 0
+},
+{
+"marca": "HYUNDAI",
+"modelo": "ELANTRA",
+"de": 2011,
+"ate": 2015,
+"p": [
+26,
+14
+],
+"t": 0
+},
+{
+"marca": "LEXUS",
+"modelo": "UX 250H",
+"de": 2019,
+"ate": 2026,
+"p": [
+26,
+14
+],
+"t": 0
+},
+{
+"marca": "SUZUKI",
+"modelo": "SX4",
+"de": 2009,
+"ate": 2017,
+"p": [
+26,
+14
+],
+"t": 0
+},
+{
+"marca": "SUZUKI",
+"modelo": "VITARA",
+"de": 2017,
+"ate": 2019,
+"p": [
+26,
+14
+],
+"t": 0
+},
+{
+"marca": "TOYOTA",
+"modelo": "COROLLA",
+"de": 2016,
+"ate": 2026,
+"p": [
+26,
+14
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "OMEGA",
+"de": 2008,
+"ate": 2013,
+"p": [
+26,
+15
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "SONIC",
+"de": 2012,
+"ate": 2014,
+"p": [
+26,
+15
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "LINEA",
+"de": 2008,
+"ate": 2026,
+"p": [
+26,
+15
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "PUNTO",
+"de": 2007,
+"ate": 2017,
+"p": [
+26,
+15
+],
+"t": 0
+},
+{
+"marca": "HYUNDAI",
+"modelo": "HB20",
+"de": 2020,
+"ate": 2026,
+"p": [
+26,
+15
+],
+"t": 0
+},
+{
+"marca": "HYUNDAI",
+"modelo": "HB20S",
+"de": 2020,
+"ate": 2026,
+"p": [
+26,
+15
+],
+"t": 0
+},
+{
+"marca": "PEUGEOT",
+"modelo": "2008",
+"de": 2008,
+"ate": 2014,
+"p": [
+26,
+15
+],
+"t": 0
+},
+{
+"marca": "PEUGEOT",
+"modelo": "208",
+"de": 2012,
+"ate": 2018,
+"p": [
+26,
+15
+],
+"t": 0
+},
+{
+"marca": "RENAULT",
+"modelo": "CAPTUR",
+"de": 2017,
+"ate": 2026,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "BMW",
+"modelo": "530E",
+"de": 2020,
+"ate": 2026,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "BMW",
+"modelo": "5I M60",
+"de": 2024,
+"ate": 2026,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "BMW",
+"modelo": "X1",
+"de": 2015,
+"ate": 2022,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "HONDA",
+"modelo": "ZR-V",
+"de": 2023,
+"ate": 2026,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "LAMBORGHINI",
+"modelo": "HURACAN",
+"de": 2015,
+"ate": 2023,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "HONDA",
+"modelo": "CR-V",
+"de": 2017,
+"ate": 2023,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "HYUNDAI",
+"modelo": "CRETA",
+"de": 2016,
+"ate": 2024,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "HYUNDAI",
+"modelo": "ELANTRA",
+"de": 2017,
+"ate": 2026,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "HYUNDAI",
+"modelo": "KONA",
+"de": 2022,
+"ate": 2026,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "HYUNDAI",
+"modelo": "TUCSON",
+"de": 2017,
+"ate": 2026,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "KIA MOTORS",
+"modelo": "CERATO",
+"de": 2020,
+"ate": 2026,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "KIA MOTORS",
+"modelo": "NIRO",
+"de": 2022,
+"ate": 2026,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "KIA MOTORS",
+"modelo": "RIO",
+"de": 2020,
+"ate": 2026,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "KIA MOTORS",
+"modelo": "STONIC",
+"de": 2022,
+"ate": 2026,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "NISSAN",
+"modelo": "SENTRA",
+"de": 2024,
+"ate": 2026,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "SUBARU",
+"modelo": "WRX",
+"de": 2016,
+"ate": 2026,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "TOYOTA",
+"modelo": "COROLLA",
+"de": 2009,
+"ate": 2015,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "TOYOTA",
+"modelo": "COROLLA CROSS",
+"de": 2021,
+"ate": 2026,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "TOYOTA",
+"modelo": "RAV 4",
+"de": 2015,
+"ate": 2019,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "TOYOTA",
+"modelo": "RAV 4",
+"de": 2019,
+"ate": 2026,
+"p": [
+26,
+16
+],
+"t": 0
+},
+{
+"marca": "BMW",
+"modelo": "SÉRIE 6",
+"de": 2012,
+"ate": 2026,
+"p": [
+26,
+17
+],
+"t": 0
+},
+{
+"marca": "BMW",
+"modelo": "X3",
+"de": 2010,
+"ate": 2016,
+"p": [
+26,
+17
+],
+"t": 0
+},
+{
+"marca": "BMW",
+"modelo": "X4",
+"de": 2015,
+"ate": 2018,
+"p": [
+26,
+17
+],
+"t": 0
+},
+{
+"marca": "BMW",
+"modelo": "X6",
+"de": 2010,
+"ate": 2012,
+"p": [
+26,
+17
+],
+"t": 0
+},
+{
+"marca": "FORD",
+"modelo": "FOCUS",
+"de": 2009,
+"ate": 2013,
+"p": [
+26,
+17
+],
+"t": 0
+},
+{
+"marca": "BMW",
+"modelo": "220I",
+"de": 2016,
+"ate": 2023,
+"p": [
+26,
+19
+],
+"t": 0
+},
+{
+"marca": "BMW",
+"modelo": "225I",
+"de": 2016,
+"ate": 2023,
+"p": [
+26,
+19
+],
+"t": 0
+},
+{
+"marca": "BMW",
+"modelo": "X5",
+"de": 2019,
+"ate": 2026,
+"p": [
+26,
+19
+],
+"t": 0
+},
+{
+"marca": "BMW",
+"modelo": "X6",
+"de": 2020,
+"ate": 2026,
+"p": [
+26,
+19
+],
+"t": 0
+},
+{
+"marca": "BYD",
+"modelo": "HAM EV",
+"de": 2022,
+"ate": 2026,
+"p": [
+26,
+19
+],
+"t": 0
+},
+{
+"marca": "JAGUAR",
+"modelo": "F-PACE",
+"de": 2018,
+"ate": 2026,
+"p": [
+26,
+19
+],
+"t": 0
+},
+{
+"marca": "LAND ROVER",
+"modelo": "VELAR",
+"de": 2018,
+"ate": 2026,
+"p": [
+26,
+19
+],
+"t": 0
+},
+{
+"marca": "VOLVO",
+"modelo": "C30",
+"de": 2008,
+"ate": 2012,
+"p": [
+26,
+19
+],
+"t": 0
+},
+{
+"marca": "VOLVO",
+"modelo": "S60",
+"de": 2010,
+"ate": 2026,
+"p": [
+26,
+19
+],
+"t": 0
+},
+{
+"marca": "VOLVO",
+"modelo": "S80",
+"de": 2006,
+"ate": 2026,
+"p": [
+26,
+19
+],
+"t": 0
+},
+{
+"marca": "VOLVO",
+"modelo": "V40",
+"de": 2014,
+"ate": 2019,
+"p": [
+26,
+19
+],
+"t": 0
+},
+{
+"marca": "VOLVO",
+"modelo": "V60",
+"de": 2014,
+"ate": 2017,
+"p": [
+26,
+19
+],
+"t": 0
+},
+{
+"marca": "VOLVO",
+"modelo": "V70",
+"de": 2008,
+"ate": 2023,
+"p": [
+26,
+19
+],
+"t": 0
+},
+{
+"marca": "VOLVO",
+"modelo": "XC60",
+"de": 2008,
+"ate": 2016,
+"p": [
+26,
+19
+],
+"t": 0
+},
+{
+"marca": "CITROËN",
+"modelo": "JUMPY",
+"de": 2020,
+"ate": 2026,
+"p": [
+26,
+20
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "SCUDO",
+"de": 2022,
+"ate": 2026,
+"p": [
+26,
+20
+],
+"t": 0
+},
+{
+"marca": "PEUGEOT",
+"modelo": "EXPERT",
+"de": 2018,
+"ate": 2026,
+"p": [
+26,
+20
+],
+"t": 0
+},
+{
+"marca": "RENAULT",
+"modelo": "GRAND SENIC",
+"de": 2008,
+"ate": 2009,
+"p": [
+26,
+20
+],
+"t": 0
+},
+{
+"marca": "RENAULT",
+"modelo": "SCENIC",
+"de": 2005,
+"ate": 2010,
+"p": [
+26,
+20
+],
+"t": 0
+},
+{
+"marca": "CITROËN",
+"modelo": "JUMPER",
+"de": 2018,
+"ate": 2026,
+"p": [
+26,
+22
+],
+"t": 0
+},
+{
+"marca": "FIAT",
+"modelo": "DUCATO",
+"de": 2023,
+"ate": 2026,
+"p": [
+26,
+22
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "GLE",
+"de": 2017,
+"ate": 2026,
+"p": [
+26,
+22
+],
+"t": 0
+},
+{
+"marca": "PEUGEOT",
+"modelo": "BOXER",
+"de": 2018,
+"ate": 2026,
+"p": [
+26,
+22
+],
+"t": 0
+},
+{
+"marca": "HONDA",
+"modelo": "CIVIC",
+"de": 2013,
+"ate": 2016,
+"p": [
+26,
+23
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "SPRINTER",
+"de": 2013,
+"ate": 2018,
+"p": [
+26,
+24
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "SPRINTER",
+"de": 2019,
+"ate": 2026,
+"p": [
+26,
+24
+],
+"t": 0
+},
+{
+"marca": "PEUGEOT",
+"modelo": "3008",
+"de": 2017,
+"ate": 2023,
+"p": [
+27,
+17
+],
+"t": 0
+},
+{
+"marca": "PEUGEOT",
+"modelo": "5008",
+"de": 2018,
+"ate": 2026,
+"p": [
+27,
+17
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "BOLT",
+"de": 2022,
+"ate": 2026,
+"p": [
+27,
+24
+],
+"t": 0
+},
+{
+"marca": "CHEVROLET",
+"modelo": "CRUZE",
+"de": 2017,
+"ate": 2026,
+"p": [
+27,
+24
+],
+"t": 0
+},
+{
+"marca": "HONDA",
+"modelo": "CIVIC",
+"de": 2007,
+"ate": 2012,
+"p": [
+27,
+24
+],
+"t": 0
+},
+{
+"marca": "MERCEDES BENZ",
+"modelo": "VITO",
+"de": 2016,
+"ate": 2026,
+"p": [
+28,
+18
+],
+"t": 0
+},
+{
+"marca": "CITROËN",
+"modelo": "C4 HACTH",
+"de": 2007,
+"ate": 2012,
+"p": [
+28,
+25
+],
+"t": 0
+},
+{
+"marca": "CITROËN",
+"modelo": "C4 PALLAS",
+"de": 2008,
+"ate": 2013,
+"p": [
+28,
+25
+],
+"t": 0
+},
+{
+"marca": "CITROËN",
+"modelo": "C4 VTR",
+"de": 2006,
+"ate": 2009,
+"p": [
+28,
+25
+],
+"t": 0
+},
+{
+"marca": "CITROËN",
+"modelo": "C5",
+"de": 2008,
+"ate": 2012,
+"p": [
+28,
+25
+],
+"t": 0
+},
+{
+"marca": "FORD",
+"modelo": "EDGE",
+"de": 2016,
+"ate": 2026,
+"p": [
+28,
+25
+],
+"t": 0
+},
+{
+"marca": "PEUGEOT",
+"modelo": "307",
+"de": 2006,
+"ate": 2012,
+"p": [
+28,
+25
+],
+"t": 0
+},
+{
+"marca": "FORD",
+"modelo": "FOCUS",
+"de": 2014,
+"ate": 2026,
+"p": [
+29,
+29
+],
+"t": 0
+},
+{
+"marca": "FORD",
+"modelo": "TRANSIT",
+"de": 2022,
+"ate": 2026,
+"p": [
+30,
+20
+],
+"t": 0
+},
+{
+"marca": "CITROËN",
+"modelo": "C4 LOUNGE",
+"de": 2013,
+"ate": 2026,
+"p": [
+30,
+26
+],
+"t": 0
+},
+{
+"marca": "CITROËN",
+"modelo": "DS4",
+"de": 2012,
+"ate": 2018,
+"p": [
+30,
+26
+],
+"t": 0
+},
+{
+"marca": "CITROËN",
+"modelo": "DS5",
+"de": 2013,
+"ate": 2026,
+"p": [
+30,
+26
+],
+"t": 0
+},
+{
+"marca": "PEUGEOT",
+"modelo": "308",
+"de": 2012,
+"ate": 2026,
+"p": [
+30,
+26
+],
+"t": 0
+},
+{
+"marca": "PEUGEOT",
+"modelo": "408",
+"de": 2012,
+"ate": 2026,
+"p": [
+30,
+26
+],
+"t": 0
+},
+{
+"marca": "PEUGEOT",
+"modelo": "508",
+"de": 2012,
+"ate": 2014,
+"p": [
+30,
+26
+],
+"t": 0
+},
+{
+"marca": "CITROËN",
+"modelo": "C4 PICASSO",
+"de": 2016,
+"ate": 2019,
+"p": [
+31,
+28
+],
+"t": 0
+},
+{
+"marca": "PEUGEOT",
+"modelo": "3008",
+"de": 2012,
+"ate": 2017,
+"p": [
+31,
+28
+],
+"t": 0
+},
+{
+"marca": "PEUGEOT",
+"modelo": "5008",
+"de": 2012,
+"ate": 2017,
+"p": [
+31,
+28
+],
+"t": 0
+}
+]

@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><base href="/"><title>Peças que se abrem</title><link rel="stylesheet" href="css/app.css"><style>
+body{margin:0;width:1600px;height:620px;overflow:hidden;background:none}body::before{display:none}.f{position:absolute;inset:0;background:radial-gradient(900px 460px at 800px 250px,#1a5cc4 0,transparent 75%),linear-gradient(#051a74,#020b4a)}canvas{position:absolute;inset:0}
+span{position:absolute;bottom:38px;width:400px;text-align:center;font:800 36px/1 "Saira Estreita";color:#f1f7ff}
+</style></head><body><div class="f"></div><canvas width="1600" height="620"></canvas>
+<script type="module">
+import { pronto, criarPalco, porPeca, mirar, forte, T } from '/ferramentas/midia/palco.js';
+await pronto(); const W = 1600, H = 620, DUR = 6, P = criarPalco(W, H, 1.5), L = (new URLSearchParams(location.search).get('l') || 'farol,Farol,2;pinca,Pinça de freio,2.4;alternador,Alternador,2.25;amortecedor,Amortecedor,2.7').split(';').map(x => x.split(',')), ctx = document.querySelector('canvas').getContext('2d'); ctx.imageSmoothingQuality = 'high';
+const I = L.map(([f, n], i) => { const p = porPeca(f); P.cena.add(p.g); const s = document.createElement('span'); s.textContent = n; s.style.left = i * 400 + 'px'; document.body.append(s); return p; }), poses = { x: [-32, 26], y: [-34, 20], z: [-46, 26] };
+P.cam.fov = 24; P.cam.updateProjectionMatrix(); mirar(P.cam, [0, 0, 0], 0, 0, 10); const larg = 2 * Math.tan(12 * Math.PI / 180) * 10 * W / H;
+window.quadro = t => { I.forEach((p, i) => { const k = ((t / DUR + 1 - i * .07) % 1), a = k < .12 ? 0 : k < .36 ? forte((k - .12) / .24) : k < .74 ? 1 : 1 - forte((k - .74) / .22), [y, x] = poses[p.geo.eixo]; p.por((i - 1.5) * larg / 4, .24, 0, +L[i][2], a, y + 16 * Math.sin(t / DUR * 2 * Math.PI + i * .5), x); }); P.r.clear(); P.r.render(P.cena, P.cam); ctx.clearRect(0, 0, W, H); ctx.drawImage(P.tela, 0, 0, W, H); };
+</script></body></html>

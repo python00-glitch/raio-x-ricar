@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nome">Raio-X RiCar</string>
+    <color name="fundo">#04135c</color>
+    <style name="Tema" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/fundo</item>
+        <item name="android:statusBarColor">@color/fundo</item>
+        <item name="android:navigationBarColor">#020b4a</item>
+        <item name="android:colorAccent">#8fcbff</item>
+    </style>
+</resources>

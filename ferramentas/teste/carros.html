@@ -1,0 +1,25 @@
+<!DOCTYPE html><meta charset="utf-8"><title>teste</title>
+<style>body{margin:0;background:#020b4a;color:#fff;font:12px Arial}div{position:absolute}</style>
+<script type="module">
+import { montarCarro, raioX, T } from '../../js/carro3d.js';
+import { carregarReal } from '../../js/reais.js';
+const fetch0 = window.fetch; window.fetch = (u, o) => fetch0(String(u).startsWith('./') ? '../../' + String(u).slice(2) : u, o);
+const q = new URLSearchParams(location.search), nomes = (q.get('x') || 'golg5').split(','), rx = +(q.get('rx') || 0), ang = +(q.get('a') || 35), el = +(q.get('e') || 14);
+const { veiculos } = await (await fetch('../../data/veiculos.json')).json(), caras = q.get('cara') === '0' ? {} : await (await fetch('../../data/caras.json')).json(); for (const v of veiculos) v.cara = caras[v.id];
+const cols = +(q.get('c') || 3), W = innerWidth, H = innerHeight, rows = Math.ceil(nomes.length / cols), w = W / cols, h = H / rows;
+const r = new T.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true }); r.setSize(W, H); r.setClearColor(0, 0); r.autoClear = false; r.setScissorTest(true); document.body.append(r.domElement);
+const t0 = performance.now();
+for (let i = 0; i < nomes.length; i++) { const n = nomes[i], n0 = n.split(':')[0];
+  try {
+    const v = (/^\d+$/.test(n0) && veiculos.find(v => v.id == n0)) || veiculos.find(v => v.x === n0) || veiculos.find(v => (v.n + ' ' + v.g).toLowerCase().includes(n.toLowerCase()));
+    const bid = n.split(':')[1] || (q.get('real') !== '0' && v.cara?.b), real = q.get('real') === '0' ? null : await carregarReal(bid || v.id), lms = window.lms ??= await (await fetch('./data/bases.json')).json(), c = bid ? montarCarro(v, real, { v: veiculos.find(q => q.id == bid), lm: lms[bid] }) : montarCarro(v, real), s = new T.Scene(); s.add(c.raiz); raioX(c, rx); if (q.get('p')) for (const g of c.portas) g.rotation.y = -g.userData.s * +q.get('p');
+    if (q.get('z')) { const cor = { frente: 0xff8866, motor: 0xffdd44, parabrisa: 0x66ffcc, 'porta-d': 0xcc66ff, 'porta-t': 0xff66cc, traseira: 0x66ff44, roda: 0xffffff }; for (const [z, l] of Object.entries(c.zonas)) for (const m of l) if (!m.userData.linha && cor[z] && !m.userData.dentro) { m.material = m.material.clone(); m.material.uniforms.cor.value.set(...new T.Color(cor[z]).toArray()); } }
+    const cam = new T.PerspectiveCamera(28, w / h, .1, 60), d = (c.f.L * .5 + .7) / Math.tan(14 * Math.PI / 180) / Math.min(1.35, w / h) * 1.02, a = ang * Math.PI / 180, e = el * Math.PI / 180;
+    cam.position.set(-Math.sin(a) * Math.cos(e) * d * 1, c.f.A * .45 + Math.sin(e) * d, Math.cos(a) * Math.cos(e) * d); cam.lookAt(0, c.f.A * .45, 0); if (q.get('foco')) { const k = +q.get('foco'), Z = +(q.get('m') || 1); cam.position.set(k * (c.f.L / 2 + 2.2 * Z), .62, 0); cam.lookAt(k * c.f.L / 2, .58, 0); if (q.get('reg')) for (let i = 0; i <= 10; i++) { const g = new T.Mesh(new T.BoxGeometry(.004, .004, i % 5 ? .06 : .9), new T.MeshBasicMaterial({ color: 0xff40ff })); g.position.set(k * (c.f.L / 2 + .05), i / 10 * c.f.A, i % 5 ? .42 : 0); s.add(g); } }
+    const x = (i % cols) * w, y = Math.floor(i / cols) * h;
+    r.setViewport(x, H - y - h, w, h); r.setScissor(x, H - y - h, w, h); r.clear(); r.render(s, cam);
+    const L = document.createElement('div'); L.style.cssText = `left:${x + 8}px;top:${y + 6}px`; L.textContent = `${v.id}:${bid || ''} ${v.n} ${v.g} — ${r.info.render.triangles} tri ${r.info.render.calls} calls`; document.body.append(L);
+  } catch (e) { const L = document.createElement('div'); L.style.top = i * 40 + 'px'; L.textContent = n + ': ' + e.stack; document.body.append(L); }
+}
+document.title = 'pronto ' + (performance.now() - t0 | 0);
+</script>

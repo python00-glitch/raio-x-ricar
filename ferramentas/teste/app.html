@@ -1,0 +1,6 @@
+<!DOCTYPE html><meta charset="utf-8"><style>body{margin:0}iframe{border:0;display:block}</style><script>
+// abre o app já com um carro escolhido, numa rota: ?r=zona-porta-d&v=5&ano=2010&motor=...&w=375&h=812&vis=0
+const p=new URLSearchParams(location.search); localStorage.setItem('raiox-ricar',JSON.stringify({placa:p.get('placa')??'ABC1D23',vid:+(p.get('v')||5),ano:+(p.get('ano'))||null,motor:p.get('motor')||null,lista:JSON.parse(p.get('l')||'[]')}));
+document.write(`<iframe width="${p.get('w')||375}" height="${p.get('h')||812}" src="../../index.html?teste=1#${p.get('r')||'inicio'}"></iframe>`);
+const f=document.querySelector('iframe'); setTimeout(()=>{const d=f.contentDocument; if(p.get('c')) d.querySelector(p.get('c'))?.click(); if(p.get('q')){const i=d.querySelector('#q')||d.querySelector('#busca-marca'); i.value=p.get('q'); i.dispatchEvent(new Event('input',{bubbles:true}))} if(p.get('y')){const e=d.querySelector('#painel'); e.scrollTop=+p.get('y'); f.contentWindow.scrollTo(0,+p.get('y'))}},1800);
+</script>

@@ -1,0 +1,335 @@
+# PEÇAS DO RAIO-X RICAR
+# Cada zona é uma parte clicável do carro 3D. Uma linha por peça:
+# id | nome | forma 3D | posição x,y,z | tipo | busca no estoque (regex) | o que é | sinais | o que conferir (separado por ;)
+# posição: x 0 = frente do carro e 1 = traseira; y 0 = chão e 1 = teto; z 0 = meio e 1 = lateral. Nas portas, x e y são dentro da porta.
+# tipo: ext acabamento externo, int acabamento interno, mec mecânica, ele elétrica, ace acessório
+
+@ frente | Frente e faróis | Para-choque, faróis, grade, capô
+farol | Farol principal | farol | .06,.48,.72 | ele | ^(FAROL|LENTE FAROL|ARO FAROL)(?!.*(MILHA|AUX|LED|UNIVERSAL|NEBLINA)) | Ilumina a rua à noite, com luz baixa e alta. | Lente amarelada, água dentro, refletor queimado ou suporte quebrado. | Lado (motorista ou passageiro);Fundo cromado ou máscara negra;Um ou dois refletores;Com ou sem lugar para motor de regulagem
+lamp-farol | Lâmpada do farol | bulbo | .07,.52,.6 | ele | ^LAMP (LED )?(H1|H3|H4|H7|H8|H9|H11|H16|H27|HB3|HB4|D1S|D2S|D3S)\b(?!.*24V) | A lâmpada que acende dentro do farol. | Um farol apagado, luz fraca ou amarelada. | Modelo do encaixe (H4, H7, H1...);Voltagem 12 V;Troque as duas juntas para a luz ficar igual
+lamp-milha | Lâmpada do farol de milha | bulbo | .05,.28,.68 | ele | ^LAMP (LED )?(H3|H8|H11|H16|H27|HB4|H1)\b(?!.*24V) | Lâmpada do farol auxiliar, que fica no para-choque. | Milha apagada de um lado. | Modelo do encaixe;Voltagem 12 V
+farol-milha | Farol de milha ou neblina | faroldemilha | .04,.27,.66 | ele | FAROL.*(MILHA|AUX|NEBLINA)|^MOLD.*MILHA|^GRADE MILHA|KIT MILHA | Farol pequeno e baixo que ajuda na chuva e na neblina. | Lente quebrada por pedra, água dentro. | Lado;Formato redondo ou retangular;Se o carro já tem a moldura e o botão
+farol-led-aux | Farol de LED auxiliar | farolled | .02,.36,.35 | ace | FAROL.*LED|FAROL.*UNIVERSAL|BARRA LED | Farol extra de LED para trilha, estrada escura ou trabalho. | Quer mais luz do que o farol original dá. | Quantos watts;Redondo ou quadrado;Use com relé e fusível
+lente-farol | Lente do farol ou da lanterna | lente | .055,.5,.74 | ext | ^LENTE(?!.*RETROV) | Só o vidro ou acrílico, sem o farol inteiro. | Lente trincada com o refletor ainda bom. | Lado;Vidro ou policarbonato;Colada ou com presilha
+lamp-farolete | Lâmpada do farolete (pingo) | pingo | .08,.45,.5 | ele | LAMP.*(PINGO|FAROLETE|T10|ESMAGADINHA|PAINEL) | A luzinha de posição que fica acesa junto com a lanterna. | Um lado sem luz de posição. | Encaixe sem casquilho (T10) ou com casquilho;12 V 5 W;LED ou comum
+pisca-diant | Pisca dianteiro (lanterna de seta) | pisca | .07,.44,.88 | ele | ^LANT.*(DIANT|PISCA|SETA|PARALAMA)|^PISCA | A luz laranja que avisa a curva, ao lado do farol ou no para-lama. | Lente quebrada, água dentro, pisca rápido demais. | Lado;Cor cristal, âmbar ou fumê;Com ou sem soquete
+lamp-seta | Lâmpada da seta | bulbo2 | .08,.4,.8 | ele | LAMP.*(SETA|67|1P|1 POLO) | Lâmpada âmbar ou clara de um polo que pisca. | A seta pisca rápido: sinal de lâmpada queimada. | 1 polo, 21 W;Pino alinhado ou desencontrado;Lente clara pede lâmpada âmbar
+parachoque-d | Para-choque dianteiro | parachoque | .02,.32,0 | ext | ^(PCH|PARACHOQUE|PARA-CHOQUE)(?!.*TRAS) | Absorve batidas leves e dá o acabamento da frente. | Trincado, desalinhado ou solto. | Com ou sem furo de milha;Preto, primer ou texturizado;Ano exato da frente
+guia-pch-d | Guia do para-choque dianteiro | suporte | .06,.35,.92 | ext | ^(GUIA|SUPORTE).*(PCH|PARACHOQUE)(?!.*TRAS)|^GUIA(?!.*TRAS) | O encaixe plástico que segura a ponta do para-choque. | Para-choque aberto no canto, perto do para-lama. | Lado;Dianteiro ou traseiro;Ano da frente
+grade | Grade dianteira | grade | .03,.45,0 | ext | ^GRADE|^MOLD.*GRADE | A tela na frente que deixa o ar passar para o radiador. | Quebrada, desbotada ou faltando pedaço. | Preta, cromada ou com friso;Com ou sem lugar do emblema;Grade de cima ou do para-choque
+emblema-d | Emblema da grade | emblema | .02,.47,0 | ext | EMBLEMA.*(GRADE|DIANT|CAPO|LOGO) | O símbolo da montadora na frente. | Descascado, sem brilho ou furtado. | Diâmetro em milímetros;Encaixe por pino ou adesivo;Cor
+capo | Capô | capo | .16,.6,0 | ext | ^CAPO\b | A tampa do motor. | Amassado, com ferrugem ou batendo. | Ano da frente;Se tem furo de esguicho
+trava-capo | Fecho e trava do capô | fechocapo | .07,.55,0 | mec | (FECHADURA|FECHO|TRAVA).*CAPO | Prende o capô e solta quando você puxa a alavanca. | Capô não fecha ou não abre. | Com ou sem mola;Conferir também o cabo
+cabo-capo | Cabo do capô | cabo | .2,.55,.6 | mec | CABO.*CAPO | O cabo de aço que liga a alavanca de dentro ao fecho. | Alavanca solta, capô não abre. | Comprimento;Modelo e ano
+alavanca-capo | Alavanca do capô | alavanca | .3,.35,.7 | int | ALAVANCA.*CAPO|PUXADOR.*CAPO | A peça que você puxa por dentro para abrir o capô. | Quebrou na mão ou gira sem puxar. | Cor;Modelo e ano
+vareta-capo | Vareta ou haste do capô | vareta | .2,.6,.5 | ext | (VARETA|HASTE).*CAPO|PRESILHA.*VARETA | Segura o capô aberto. | Capô não para aberto, presilha quebrada. | Comprimento;Presilha junto ou separada
+batente-capo | Batente do capô | batente | .09,.57,.5 | ext | BATENTE.*CAPO | Borrachinha que evita o capô bater na lata. | Barulho de lata na frente. | Rosca ou encaixe;Altura
+paralama | Para-lama dianteiro | paralama | .14,.48,.95 | ext | ^PARALAMA|^PARA-LAMA | A lata em volta da roda da frente. | Amassado ou com ferrugem embaixo. | Lado;Com ou sem furo do pisca
+parabarro | Para-barro (protetor da caixa de roda) | parabarro | .16,.34,.85 | ext | PARABARRO|PARA-BARRO|^P/ ?BARRO | Forro plástico dentro da caixa de roda. | Barulho de plástico raspando no pneu. | Lado;Dianteiro ou traseiro;Grampos novos na montagem
+grampo-frente | Grampos da frente | grampopino | .05,.4,.4 | ext | (GRAMPO|BUCHA|PRESILHA).*(PARACHOQUE|PARA-CHOQUE|PCH|GRADE|PARABARRO|CAPO|FAROL|DEFLETOR|PROTETOR|PARALAMA|RADIADOR|CHURRASQ) | Presilhas plásticas do para-choque, grade e para-barro. | Peça solta ou batendo depois de desmontar. | Onde vai preso;Diâmetro do furo;Cor
+defletor | Defletor inferior (spoiler) | defletor | .05,.18,0 | ext | (DEFLETOR|SPOILER)(?!.*TRAS)|SAIA DIANT | A borracha ou plástico embaixo do para-choque. | Rasgado em lombada. | Original de borracha ou esportivo
+rebocador | Tampa do gancho de reboque | tampareb | .02,.3,.4 | ext | TAMPA.*(REBOCADOR|REBOQUE|GANCHO) | A tampinha que esconde a rosca do gancho. | Buraco aberto no para-choque. | Lado;Pintar na cor do carro
+placa-moldura | Suporte e parafusos da placa | placa | .01,.32,0 | ace | ^(PLACA|SUPORTE PLACA|PAR.*PLACA|MOLD.*PLACA|(BUCHA|GRAMPO|PARAFUSO).*PLACA) | Fixa a placa no para-choque. | Placa solta ou vibrando. | Padrão Mercosul;Parafuso antifurto
+daylight | Luz diurna (DRL) | daylight | .035,.36,.6 | ele | ^$ | A linha de LED que fica acesa de dia. | Um lado apagado ou piscando. | 12 V;Ligação pelo pós-chave;Com ou sem função de seta
+kit-led | Kit de LED ou xênon do farol | kitled | .08,.55,.62 | ele | ^$ | Troca a lâmpada comum do farol por LED ou xênon. | Quer mais luz e cor mais branca. | Encaixe igual ao da lâmpada original;Espaço atrás do farol para o cooler;Consulte a regra do Contran antes de trocar
+moldura-milha | Moldura do farol de milha | molduramilha | .035,.25,.72 | ext | ^$ | O acabamento em volta do farol de milha. | Quebrada, solta ou desbotada. | Lado;Com ou sem furo da milha;Com ou sem friso cromado
+alma-pch | Alma de aço e suporte do para-choque | alma | .045,.33,.2 | ext | ^$ | A barra e os suportes que ficam por trás do para-choque. | Para-choque mole ou desalinhado depois de batida. | Dianteira ou traseira;Ano da frente
+painel-d | Painel dianteiro (frontal) | painelfrontal | .09,.45,.25 | ext | ^$ | A estrutura que segura radiador, faróis e fecho do capô. | Farol e capô desalinhados. | Motor e ano;Com ou sem ar-condicionado
+lant-lateral | Lanterna lateral e pisca do para-lama | setalat | .17,.52,.97 | ele | ^$ | A luz pequena na lateral do carro. | Lente quebrada ou caída. | Cor âmbar, cristal ou fumê;Com ou sem soquete
+alargador | Moldura e alargador do para-lama | alargador | .15,.4,.99 | ext | ^$ | O acabamento plástico em volta da caixa de roda. | Solto, rachado ou desbotado. | Lado e roda;Vai com grampo ou parafuso
+
+@ motor | Motor e fluidos | Correias, filtros, velas, bateria, radiador
+filtro-oleo | Filtro de óleo | filtrooleo | .17,.35,.2 | mec | FILTRO.*OLEO | Segura a sujeira do óleo do motor. | Troca em toda troca de óleo. | Motor exato;Rosca ou cartucho (refil)
+filtro-ar | Filtro de ar do motor | filtroar | .14,.55,.4 | mec | FILTRO.*AR(?! COND).*(MOTOR|\|)(?!.*(CONDICIONADO|CABINE)) | Limpa o ar que entra no motor. | Carro fraco, gastando mais. | Motor e ano;Redondo ou de painel
+filtro-comb | Filtro de combustível | filtrocomb | .75,.25,.3 | mec | FILTRO.*COMB | Limpa o combustível antes dos bicos. | Falha em subida, dificuldade para pegar. | Injeção ou carburador;Engate rápido ou mangueira
+vela | Velas de ignição | vela | .15,.5,.1 | mec | ^(VELA|JOGO VELA) | Soltam a faísca que queima o combustível. | Falhando, consumo alto, luz da injeção. | Motor e combustível;Jogo completo (3, 4 ou mais);Abertura do eletrodo
+cabo-vela | Cabos de vela | cabovela | .16,.55,.15 | ele | CABO.*VELA | Levam a energia da bobina até as velas. | Engasga na chuva ou em aceleração. | Motor exato;Carros com bobina individual não usam
+bobina | Bobina de ignição | bobina | .18,.55,.25 | ele | BOBINA | Transforma os 12 V da bateria na faísca. | Falha em um cilindro, luz da injeção piscando. | Motor exato;Quantidade de pinos
+correia-dentada | Kit correia dentada | correia | .12,.4,.3 | mec | CORREIA.*DENTADA|TENSOR.*DENTADA | Sincroniza o motor. Se arrebenta, pode entortar válvulas. | Passou da quilometragem ou de 4 a 5 anos. | Motor exato;Trocar junto com o tensor;Alguns motores usam corrente
+correia-acess | Correia do alternador (poly-V) | correiav | .11,.45,.35 | mec | CORREIA(?!.*DENTADA) | Gira alternador, ar-condicionado e direção. | Chiado ao ligar, rachaduras. | Com ou sem ar-condicionado;Com ou sem direção hidráulica;Número gravado na correia
+bomba-agua | Bomba d'água | bomba | .13,.38,.2 | mec | BOMBA.*(AGUA|D.AGUA) | Faz o líquido do radiador circular. | Vazamento, barulho, motor esquentando. | Motor exato;Trocar o líquido junto
+termostatica | Válvula termostática | valvula | .16,.5,.25 | mec | TERMOSTATIC | Abre e fecha a passagem de água para o radiador. | Demora a esquentar ou esquenta demais. | Motor;Temperatura de abertura
+radiador | Radiador | radiador | .07,.4,0 | mec | ^RADIADOR | Esfria o líquido que passou pelo motor. | Vazamento, aletas podres, superaquecimento. | Com ou sem ar;Câmbio manual ou automático
+ventoinha | Eletroventilador (ventoinha) | ventoinha | .09,.42,0 | ele | VENTOINHA|ELETROVENTILADOR|HELICE | Puxa ar para o radiador quando o carro está parado. | Esquenta no trânsito, não arma. | Com ou sem ar;Com ou sem defletor
+reservatorio-agua | Reservatório do radiador (expansão) | reservatorio | .18,.56,.55 | mec | RESERVATORIO.*(RADIADOR|AGUA|EXPANSAO|\|)(?!.*(FREIO|PARABRISA|LIMP|PARTIDA))|^RESERVATORIO | Guarda o líquido de arrefecimento. | Trincado, amarelado, nível sempre baixando. | Modelo e ano;Trocar a tampa junto
+tampa-reserv | Tampa do reservatório | tampa | .18,.62,.55 | mec | TAMPA.*(RESERV|RADIADOR) | Mantém a pressão do sistema de arrefecimento. | Água saindo pela tampa, motor esquentando. | Pressão gravada na tampa (bar);Rosca
+tampa-oleo | Tampa do óleo do motor | tampa | .14,.6,.1 | mec | TAMPA.*(OLEO|MOTOR) | Fecha o bocal onde se coloca óleo. | Óleo respingado em volta do bocal. | Rosca ou baioneta
+mangueira-rad | Mangueiras do radiador | mangueira | .1,.48,.3 | mec | MANGUEIRA(?!.*(COMB|FREIO|AR)) | Ligam o motor ao radiador. | Inchada, rachada, vazando na ponta. | Superior ou inferior;Motor;Abraçadeiras novas
+abracadeira | Abraçadeiras | abracadeira | .1,.45,.35 | ace | ^(ABRACADEIRA|ABRAÇADEIRA) | Apertam mangueiras e prendem fios. | Vazamento na ponta da mangueira. | Diâmetro em milímetros;Metal ou nylon
+bateria | Bateria | bateria | .19,.52,.5 | ele | ^BATERIA | Dá partida e alimenta a parte elétrica. | Partida fraca, luzes apagando. | Amperagem (Ah);Polo positivo direito ou esquerdo;Tamanho da caixa
+terminal-bat | Terminal e cabo da bateria | terminalbat | .19,.6,.45 | ele | (TERMINAL|CABO).*BATERIA | Liga a bateria ao carro. | Zinabre (pó verde ou branco), falha na partida. | Positivo ou negativo;Bitola do cabo
+alternador | Alternador | alternador | .12,.35,.35 | ele | ^(ALTERNADOR|REGULADOR|POLIA ALT|ROLAMENTO ALT) | Recarrega a bateria com o motor ligado. | Luz da bateria acesa, farol fraco. | Amperagem;Com ou sem ar;Só o regulador ou completo
+motor-partida | Motor de partida (arranque) | partida | .2,.3,.25 | ele | (MOTOR|AUTOMATICO|BENDIX).*(PARTIDA|ARRANQUE) | Gira o motor quando você vira a chave. | Faz clique e não gira. | Motor e câmbio;Dá para trocar só o automático
+coxim-motor | Coxim do motor | coxim | .13,.3,.5 | mec | COXIM(?!.*AMORT) | Borracha que segura o motor e tira a vibração. | Tremedeira parado, pancada ao engatar. | Lado do motor ou do câmbio;Hidráulico ou comum
+junta | Juntas e retentores do motor | junta | .15,.47,0 | mec | ^(JUNTA|RETENTOR) | Vedam as partes do motor. | Vazamento de óleo ou de água. | Qual parte vaza;Motor exato
+sensor-motor | Sensores da injeção | sensor | .17,.45,.3 | ele | ^SENSOR(?!.*(ESTAC|RE\b|PORTA)) | Informam temperatura, rotação e ar ao módulo. | Luz da injeção acesa. | Código de falha lido no scanner;Quantidade de pinos
+interruptor-oleo | Interruptor de pressão do óleo (cebolinha) | sensor | .16,.36,.3 | ele | INTERRUPTOR.*OLEO|CEBOLINHA | Acende a luz do óleo no painel. | Luz do óleo acesa ou vazamento no sensor. | Se a luz acender, pare e confira o nível antes de rodar
+bico-injetor | Bicos injetores | bico | .15,.53,.2 | mec | BICO.*INJ|OR INJEC | Pulverizam o combustível. | Falhando, consumo alto. | Limpeza ou troca;Motor exato
+fluido-freio | Fluido de freio | frasco | .22,.6,.35 | mec | ^OLEO FREIO|FLUIDO.*FREIO | Leva a força do pedal até as rodas. | Pedal baixo ou borrachudo, luz do freio acesa. | DOT 3, DOT 4 ou DOT 5.1: siga o que está na tampa;Troque a cada 1 ou 2 anos;Veja a aba Fluidos
+oleo-motor | Óleo do motor | galao | .14,.45,.05 | mec | ^OLEO MOTOR | Lubrifica o motor por dentro. | Prazo ou quilometragem vencidos, óleo preto. | Viscosidade do manual;Quantidade em litros;Veja a aba Fluidos
+aditivo | Aditivo do radiador | galao | .08,.5,.2 | mec | ^ADITIVO|AGUA.*DESMIN | Protege contra ferrugem e fervura. | Água barrenta, prazo vencido. | Concentrado ou pronto para uso;Tipo indicado no manual;Veja a aba Fluidos
+distribuidor | Distribuidor, tampa e rotor | distribuidor | .19,.5,.3 | ele | ^$ | Manda a faísca para cada vela nos motores mais antigos. | Falha com umidade, não pega de manhã. | Marca do sistema (Bosch, Marelli...);Com platinado ou eletrônico
+modulo-ign | Módulo de ignição | modulo | .2,.56,.4 | ele | ^$ | A eletrônica que comanda a bobina. | Motor apaga quente e volta depois. | Número gravado na peça;Quantidade de pinos
+regulador | Regulador de voltagem e retificador | regulador | .13,.38,.4 | ele | ^$ | Controla a carga que o alternador manda para a bateria. | Luz da bateria acesa, lâmpadas queimando. | Marca do alternador;14 V
+pecas-altern | Peças do alternador | alternador | .13,.42,.45 | ele | ^$ | Polia, rotor, estator, escovas e tampas do alternador. | Alternador roncando ou sem carga. | Marca e amperagem do alternador
+pecas-partida | Peças do motor de partida | partida | .21,.28,.35 | ele | ^$ | Bendix, automático, escovas, induzido e buchas do arranque. | Gira em falso, estala e não vira. | Marca do motor de partida;Número de dentes do bendix
+tbi | Corpo de borboleta e marcha lenta | tbi | .16,.6,.3 | mec | ^$ | Controla o ar que entra no motor. | Marcha lenta oscilando, carro morrendo. | Sistema de injeção;Número gravado
+reparo-inj | Reparo e filtro do bico injetor | reparobico | .17,.52,.12 | mec | ^$ | Anéis, filtros e capas que se trocam na limpeza dos bicos. | Vazamento de combustível no bico. | Código do bico;Quantidade de bicos
+carburador | Carburador e reparos | carburador | .17,.62,.1 | mec | ^$ | Mistura ar e combustível nos carros sem injeção. | Afoga, engasga, gasta demais. | Marca e modelo do carburador;Gasolina ou álcool
+eletrovalvula | Eletroválvulas e solenoides | eletrovalvula | .2,.6,.5 | mec | ^$ | Válvulas elétricas do motor: cânister, vácuo e pressão. | Luz da injeção acesa, cheiro de combustível. | Número gravado;Quantidade de saídas
+retentor | Retentores | retentor | .15,.32,.05 | mec | ^$ | Anel de borracha que segura o óleo no eixo que gira. | Óleo pingando na frente ou atrás do motor. | Medida interna, externa e altura;Onde vai
+anel-ved | Anéis de vedação e selos | anelved | .16,.4,.15 | mec | ^$ | Anéis de borracha e selos que vedam água, óleo e combustível. | Vazamento pequeno na emenda. | Medida interna e espessura;Material para óleo, água ou combustível
+mang-ar | Mangueira e duto do filtro de ar | mangar | .12,.58,.35 | mec | ^$ | Leva o ar do filtro até o motor. | Rachada, chiando ou solta. | Motor;Com ou sem saída lateral
+vareta-oleo | Vareta do nível do óleo | varetaoleo | .17,.55,.22 | mec | ^$ | Mede quanto óleo tem no motor. | Quebrou, sumiu ou o anel gastou. | Motor;Comprimento
+tubo-agua | Tubos, flanges e conexões de água | tuboagua | .15,.45,.3 | mec | ^$ | Canos e saídas por onde passa a água do motor. | Vazamento de aditivo, trinca no plástico. | Motor;Vem com anel de vedação
+antichama | Válvula anti-chama e respiro | antichama | .16,.62,.2 | mec | ^$ | Devolve os gases do motor para a admissão. | Óleo na mangueira do filtro, marcha lenta ruim. | Motor;Mangueira junto ou separada
+tensor | Tensores e polias da correia | tensor | .13,.4,.2 | mec | ^$ | Mantém a correia esticada. | Correia chiando ou barulho de rolamento. | Troque junto com a correia;Motor
+capa-correia | Capa da correia dentada | capacorreia | .13,.5,.1 | mec | ^$ | Protege a correia de sujeira e água. | Quebrada ou raspando. | Superior, inferior ou jogo;Motor
+parafuso-motor | Parafusos e prisioneiros do motor | parafusos | .18,.45,.05 | mec | ^$ | Fixam cabeçote, coletor e tampas. | Espanado, quebrado ou esticado. | Rosca e comprimento;Jogo completo
+coletor | Coletor, tampa de válvulas e internos | coletor | .17,.55,.02 | mec | ^$ | Coletor de admissão, tampa de válvulas e peças internas. | Vazamento de óleo ou entrada falsa de ar. | Motor;Com ou sem junta
+carter | Cárter de óleo | carter | .17,.2,.1 | mec | ^$ | O reservatório de óleo embaixo do motor. | Amassado ou trincado depois de pancada. | Motor;Vem com bujão?
+sup-bateria | Suporte da bateria | supbateria | .12,.44,.6 | mec | ^$ | Prende a bateria no lugar. | Bateria solta. | Modelo;Com parafuso
+grampo-motor | Grampos do capô e do motor | grampopino | .1,.62,.3 | mec | ^$ | Presilhas da manta do capô, da capa do motor e dos chicotes. | Manta caída, capa vibrando. | Diâmetro do furo;Onde vai preso
+
+@ parabrisa | Para-brisa e teto | Palhetas, vidro, esguicho, antena
+palheta-d | Palhetas dianteiras | palheta | .3,.72,.3 | ext | ^PALHETA(?!.*TRAS) | Limpam o para-brisa. | Riscando, fazendo barulho, deixando faixa de água. | Tamanho em polegadas dos dois lados;Tipo de encaixe do braço
+braco-limp | Braço do limpador | braco | .27,.66,.35 | ext | BRACO.*(LIMP|PALHETA) | Segura e pressiona a palheta. | Palheta não encosta no vidro. | Lado motorista ou passageiro
+motor-limp | Motor do limpador | motorlimp | .24,.6,.1 | ele | MOTOR.*LIMP | Move os limpadores. | Limpador lento ou parado. | Dianteiro ou traseiro;Conferir fusível antes
+galhada | Mecanismo do limpador (galhada) | galhada | .25,.6,.2 | mec | GALHADA|MECANISMO.*LIMP | Hastes que ligam o motor aos dois braços. | Um lado para ou anda fora de sincronia. | Só as buchas ou completo
+esguicho | Esguicho do para-brisa (brucutu) | bicoesguicho | .22,.64,.3 | ext | BRUCUTU|ESGUICHO|BICO.*LAVADOR | Joga água no vidro. | Não sai água ou sai torta. | Um ou dois furos;Dianteiro ou traseiro
+bomba-limp | Bombinha do reservatório de água | bombinha | .13,.4,.75 | ele | BOMBA.*(LIMP|PARABRISA|AGUA PARA|ESGUICHO|RESERV)|ELETROBOMBA | Manda a água até o esguicho. | Aperta e não sai água, sem barulho. | Uma ou duas saídas;12 V
+reserv-limp | Reservatório e tampa do limpador | reservatorio | .12,.45,.8 | ext | (RESERVATORIO|TAMPA).*(LIMP|PARABRISA|ESGUICHO) | Guarda a água do para-brisa. | Vazando ou tampa perdida. | Modelo e ano
+vidro-parabrisa | Para-brisa (vidro) | vidropb | .32,.78,0 | ext | ^(VIDRO )?PARABRISA|VIDRO.*PARABRISA | O vidro da frente. | Trinca, riscos na visão do motorista. | Com ou sem sensor de chuva;Com ou sem faixa degradê;Com ou sem antena;Peça instalada por especialista
+borracha-pb | Borracha do para-brisa | borracha | .3,.8,.6 | ext | BORRACHA.*(PARABRISA|VIDRO) | Veda o vidro contra água. | Água entrando no painel. | Dianteiro ou traseiro;Com ou sem friso
+churrasqueira | Grade do limpador (churrasqueira) | churrasqueira | .23,.62,0 | ext | CHURRASQUEIRA|GRADE.*LIMP | O acabamento entre o capô e o vidro. | Quebrada ou ressecada. | Ano;Peça inteira ou em duas
+antena | Antena do teto | antena | .55,1,0 | ext | ^ANTENA(?!.*(DECOR|TV)) | Capta o rádio. | Rádio chiando, haste quebrada. | Só a haste ou completa;Rosca da haste
+antena-deco | Antena decorativa (tubarão) | tubarao | .75,.98,0 | ace | ANTENA.*(DECOR|TUBARAO|SHARK) | Acabamento esportivo no teto. | Quer mudar o visual. | Funcional ou só decorativa;Cor
+rack | Rack ou travessa de teto | rack | .5,1,.7 | ace | ^RACK|TRAVESSA|BAGAGEIRO | Leva bagagem no teto. | Precisa de espaço extra. | Modelo e número de portas;Peso máximo
+luz-teto | Lâmpada e lanterna do teto | luzteto | .42,.93,0 | ele | (LANT|LAMP|LUZ).*TETO | Ilumina dentro do carro. | Luz não acende ao abrir a porta. | Lâmpada torpedo: meça em milímetros;Interruptor da porta
+grampo-teto-ext | Grampos da churrasqueira e do friso do teto | grampo | .3,.8,.4 | ext | ^$ | Presilhas da grade sob o para-brisa e dos frisos do teto. | Peça batendo com o vento. | Diâmetro do furo;Cor
+
+@ porta-d | Porta dianteira | Maçanetas, vidro, fechadura, forro
+maq-vidro | Máquina de vidro | maqvidro | .5,.4 | mec | MAQUINA.*VIDRO(?!.*(MOTOR|TRAS)) | O mecanismo que sobe e desce o vidro. | Vidro caído, torto ou travado. | Lado;Manual ou elétrica;Duas ou quatro portas;Dianteira ou traseira
+motor-vidro | Motor da máquina de vidro | motorvidro | .42,.32 | ele | MOTOR.*(VIDRO|MAQUINA) | O motor elétrico do vidro. | Clica e não sobe. | Lado;Número de dentes ou encaixe
+mac-int | Maçaneta interna | macint | .22,.52 | int | (MACANETA|MAÇANETA).*INT(?!.*TRAS)|^MACANETA(?!.*(EXT|TRAS|MALA|TAMPA|CACAMBA)) | A alavanca que abre a porta por dentro. | Puxa e a porta não abre, quebrou na mão. | Lado;Cor (preta, cinza ou cromada);Só a alavanca ou com moldura
+mac-ext | Maçaneta externa | macext | .85,.58 | ext | (MACANETA|MAÇANETA).*EXT(?!.*[^/ ] ?.?TRAS)|EXT.*DIANT/ TRAS | Abre a porta por fora. | Dura, solta ou não volta. | Lado;Com ou sem furo de chave;Preta, primer ou cromada
+fechadura | Fechadura da porta | fechadura | .95,.42 | mec | ^FECHADURA(?!.*(MALA|TAMPA|CAPO|TRAS|CACAMBA|LUVA)) | Prende a porta fechada. | Porta não fecha ou não abre nem por fora. | Lado;Manual ou elétrica;Dianteira ou traseira
+cilindro | Cilindro e chave (miolo) | cilindro | .88,.55 | mec | ^CILINDRO(?!.*(FREIO|MESTRE|RODA|EMBR|IGNI|MALA|TAMPA))|^CILINDRO.*PORTA | Onde a chave entra. | Chave dura ou girando em falso. | Lado;Kit com o mesmo segredo;Porta, ignição ou porta-malas
+trava-eletrica | Trava elétrica (atuador) | atuador | .8,.3 | ele | TRAVA.*ELET|KIT TRAVA | Tranca as portas com o botão ou o alarme. | Uma porta não tranca com as outras. | 2 ou 5 fios;Porta do motorista é mestre;Kit 2 ou 4 portas
+retrovisor | Retrovisor externo | retrov | .05,.72 | ext | ^RETROV(?!.*(INT|REFIL|LENTE|CAPA|UNIVERSAL)) | O espelho de fora, inteiro. | Quebrado ou solto. | Lado;Manual, com controle ou elétrico;Com ou sem pisca;Cor
+refil-retrov | Lente do retrovisor (refil) | espelho | .03,.75 | ext | ^REFIL|LENTE.*RETROV | Só o espelho, sem a carcaça. | Espelho trincado ou manchado. | Lado;Com ou sem base plástica;Convexo ou plano
+capa-retrov | Capa do retrovisor | capa | .02,.78 | ext | CAPA.*RETROV | O acabamento por fora do retrovisor. | Riscada ou perdida. | Lado;Preta, primer ou cromada
+forro-porta | Forro da porta | forro | .5,.45 | int | ^FORRO.*PORTA|^FORRACAO | O acabamento interno da porta. | Rasgado, descolado. | Lado;Duas ou quatro portas;Tecido ou plástico
+grampo-porta | Grampos do forro da porta | grampo | .3,.15 | int | (GRAMPO|BUCHA|PRESILHA).*(PORTA(?!.*MALA)|FORR|FECHADURA|VIDRO|FRISO|BORRACHAO) | Presilhas que prendem o forro. | Forro batendo ou solto. | Formato da cabeça;Cor;Compre alguns a mais
+manivela | Manivela do vidro | manivela | .4,.35 | int | ^MANIVELA | Gira para subir o vidro manual. | Espanada, girando em falso. | Encaixe estriado;Cor
+botao-vidro | Botão do vidro elétrico | botao | .3,.45 | ele | (BOTAO|INTERRUPTOR|TECLA).*VIDRO | Aciona o vidro elétrico. | Só funciona às vezes ou só para um lado. | Simples, duplo ou conjunto de quatro;Quantidade de pinos
+puxador | Puxador e apoio da porta | puxador | .45,.5 | int | PUXADOR.*PORTA|^PUXADOR|APOIO.*PORTA | A alça para fechar a porta. | Quebrado ou frouxo. | Lado;Cor
+desc-braco | Descansa-braço da porta | puxador | .55,.48 | int | ^DESC.*BRACO|DESCANSA.?BRACO|APOIO.*BRACO | O apoio onde o cotovelo descansa e onde se puxa a porta. | Rasgado, solto ou com a alça quebrada. | Lado;Dianteiro ou traseiro;Cor
+falante-d | Alto-falante da porta | falante | .2,.2 | ele | ALTO.?FALANTE|FALANTE | O som da porta. | Chiado, som rasgado ou mudo. | Tamanho (5 ou 6 polegadas, 6x9);Potência em RMS;Impedância 4 ohms
+pestana | Pestana do vidro | pestana | .5,.62 | ext | PESTANA | A borracha que raspa a água do vidro. | Vidro riscando, água dentro da porta. | Interna ou externa;Lado
+borracha-porta | Borracha da porta | borracha | .5,.05 | ext | BORRACHA.*PORTA|GUARNICAO.*PORTA | Veda a porta contra água e vento. | Barulho de vento, água no assoalho. | Dianteira ou traseira;Comprimento
+canaleta | Canaleta do vidro | canaleta | .5,.9 | ext | CANALETA | O trilho de borracha onde o vidro corre. | Vidro lento ou batendo. | Lado;Dianteira ou traseira
+vidro-porta | Vidro da porta | vidro | .5,.82 | ext | VIDRO.*PORTA | O vidro que sobe e desce. | Quebrado ou muito riscado. | Lado;Duas ou quatro portas;Verde ou incolor
+limitador | Limitador da porta | limitador | .04,.4 | mec | LIMITADOR | Segura a porta aberta no lugar. | Porta fecha sozinha ou estala. | Dianteiro ou traseiro
+dobradica | Dobradiça da porta | dobradica | .02,.3 | mec | DOBRADICA.*PORTA|PINO.*DOBRADICA | Onde a porta gira. | Porta caída, difícil de fechar. | Pode ser só o pino e a bucha
+cabo-porta | Cabo de abertura da porta | cabo | .6,.47 | mec | ^CABO.*(PORTA(?!.*MALA)|MACANETA|FECHADURA|VIDRO|MAQ) | Liga a maçaneta à fechadura, ou move o vidro. | A maçaneta mexe e a porta não abre. | Lado;Dianteiro ou traseiro;Comprimento
+batente-porta | Batente e pino da porta | batente | .99,.4 | mec | ^(BATENTE|PINO).*PORTA(?!.*MALA) | A peça na coluna onde a fechadura prende. | Porta batendo com o carro andando. | Regulagem antes de trocar
+interruptor-porta | Interruptor da luz da porta | interruptor | .99,.6 | ele | INTERRUPTOR.*PORTA | Acende a luz do teto ao abrir. | Luz não acende ou não apaga. | Um ou dois terminais
+calha | Calha de chuva | calha | .5,.98 | ace | ^CALHA | Deixa o vidro aberto na chuva sem molhar. | Quer ar sem se molhar. | Duas ou quatro portas;Ano da carroceria;Colada com fita
+friso-porta | Friso e moldura da porta | friso | .5,.2 | ext | FRISO|BORRACHAO|MOLD.*PORTA | Protege a porta de batidas de estacionamento. | Descolado ou desbotado. | Lado;Largura;Cor
+estribo | Estribos | estribo | .5,.02,.9 | ace | ^$ | O degrau e o acabamento embaixo da porta. | Quebrado, solto ou quer facilitar a subida. | Medida da cabine;Interno ou externo
+porta-lata | Porta e lateral (lataria) | portalata | .5,.3,.95 | ext | ^$ | A folha da porta e as chapas da lateral. | Amassado grande ou ferrugem. | Lado;Duas ou quatro portas
+grampo-lateral | Grampos de frisos e soleiras | grampometal | .5,.3,.95 | ext | ^$ | Presilhas do friso lateral, spoiler e soleira. | Friso solto no meio da porta. | Largura do trilho do friso;Diâmetro do furo
+
+@ porta-t | Porta traseira | Vidro, maçaneta, forro
+maq-vidro-t | Máquina de vidro traseira | maqvidro | .5,.4 | mec | MAQUINA.*VIDRO.*TRAS | Sobe e desce o vidro de trás. | Vidro caído ou travado. | Lado;Manual ou elétrica
+mac-int-t | Maçaneta interna traseira | macint | .22,.52 | int | (MACANETA|MAÇANETA).*INT(?!.*DIANT) | Abre a porta de trás por dentro. | Puxa e não abre. Confira se a trava de criança está ligada. | Lado;Cor
+mac-ext-t | Maçaneta externa traseira | macext | .85,.58 | ext | (MACANETA|MAÇANETA).*EXT(?!.*DIANT) | Abre a porta de trás por fora. | Dura ou solta. | Lado;Sem furo de chave
+fechadura-t | Fechadura traseira | fechadura | .95,.42 | mec | FECHADURA.*PORTA.*TRAS | Prende a porta de trás. | Porta não fecha. | Lado;Trava de criança
+grampo-porta-t | Grampos do forro | grampo | .3,.15 | int | (GRAMPO|BUCHA|PRESILHA).*(PORTA(?!.*MALA)|FORR|FRISO|BORRACHAO) | Presilhas que prendem o forro. | Forro batendo. | Formato e cor
+manivela-t | Manivela do vidro traseiro | manivela | .4,.35 | int | ^MANIVELA | Sobe o vidro manual. | Girando em falso. | Encaixe e cor
+falante-t | Alto-falante traseiro | falante | .2,.2 | ele | ALTO.?FALANTE|FALANTE | O som de trás. | Chiado ou mudo. | Tamanho;Potência RMS
+vidro-porta-t | Vidro da porta traseira | vidro | .5,.82 | ext | VIDRO.*PORTA.*TRAS | O vidro que sobe e desce atrás. | Quebrado. | Lado;Verde, fumê ou incolor
+cortina | Cortina e quebra-sol lateral | cortina | .5,.8 | ace | (TAPA.?SOL|CORTINA|QUEBRA.?SOL).*(CORTINA|LATERAL|RETRATIL)|CORTINA | Protege quem vai atrás do sol. | Criança ou pet no banco de trás. | Com ventosa ou magnética;Tamanho
+calha-t | Calha de chuva (jogo 4 portas) | calha | .5,.98 | ace | ^CALHA.*4P | Deixa o vidro aberto na chuva. | Quer ar sem se molhar. | Jogo para quatro portas
+
+@ traseira | Traseira e porta-malas | Lanternas, tampa, amortecedor, sensor de ré
+lanterna-t | Lanterna traseira | lanterna | .97,.52,.78 | ele | ^LANT(?!.*(DIANT|PLACA|TETO|LATERAL|PISCA|SETA|PARALAMA|CAMINH)) | As luzes de trás: freio, ré, seta e posição. | Lente quebrada, água dentro. | Lado;Tricolor, bicolor ou fumê;Com ou sem circuito;Da lataria ou da tampa
+circuito-lant | Circuito da lanterna | circuito | .95,.5,.7 | ele | ^CIRCUITO | A base com os contatos das lâmpadas. | Lâmpada boa, mas não acende. | Lado;Tipo de encaixe
+lamp-freio | Lâmpada do freio e lanterna (2 polos) | bulbo2 | .96,.55,.7 | ele | LAMP.*(2P|2 POLOS|FREIO|69|RE\b) | Acende fraca na lanterna e forte no freio. | Luz de freio apagada: dá multa. | 2 polos, 21/5 W;Pino desencontrado;Troque o par
+soquete | Soquetes e chicotes de lâmpada | soquete | .94,.48,.65 | ele | ^SOQUETE|^CHICOTE | Onde a lâmpada encaixa. | Plástico derretido, mau contato. | Tipo da lâmpada;Um ou dois polos
+brake-light | Terceira luz de freio (brake light) | brake | .93,.85,0 | ele | BRAKE|TERCEIRA LUZ | A luz de freio no alto. | LED queimado em parte. | De tampa, vidro ou aerofólio
+luz-placa | Luz da placa | luzplaca | .985,.45,.15 | ele | (LANT|LAMP|LUZ).*PLACA | Ilumina a placa de trás. | Apagada: dá multa. | Lanterna completa ou só a lâmpada
+amort-tampa | Amortecedor do porta-malas | strut | .92,.8,.6 | mec | AMORTECEDOR.*(MALA|TAMPA|VIGIA|CAPO|CAÇAMBA|CACAMBA) | O pistão a gás que segura a tampa aberta. | Tampa cai na cabeça. | Troque o par;Força e comprimento;Com ou sem aerofólio
+fechadura-mala | Fechadura do porta-malas | fechadura | .98,.42,0 | mec | FECHADURA.*(MALA|TAMPA|TRAS|CACAMBA|CAÇAMBA)|FECHO.*(MALA|TAMPA) | Tranca a tampa traseira. | Não abre com a chave ou com o botão. | Manual ou elétrica;Micro switch
+cilindro-mala | Cilindro e botão da tampa | cilindro | .985,.48,.1 | mec | (CILINDRO|BOTAO|MACANETA).*(MALA|TAMPA) | Onde se aperta ou gira a chave. | Botão mole, chave não gira. | Com ou sem chave
+batente-mala | Batente do porta-malas | batente | .95,.7,.5 | mec | ^BATENTE.*(MALA|TAMPA|VIGIA) | Borracha que apoia a tampa fechada. | Tampa batendo em rua ruim. | Rosca ou encaixe;Altura
+emblema-t | Emblemas e letreiros traseiros | emblema | .985,.55,.45 | ext | ^EMBLEMA | Nome do carro, motor e montadora. | Faltando letra, desbotado. | Texto exato;Cromado, preto ou adesivo;Medida
+parachoque-t | Para-choque traseiro | parachoque | .985,.33,0 | ext | ^(PCH|PARACHOQUE|PARA-CHOQUE).*TRAS | Protege e dá acabamento atrás. | Trincado ou desalinhado. | Com ou sem furo de sensor;Primer, preto ou texturizado
+guia-pch-t | Guia do para-choque traseiro | suporte | .93,.36,.92 | ext | (GUIA|SUPORTE).*(PCH.*TRAS|TRAS) | Segura a ponta do para-choque. | Canto aberto. | Lado
+refletor | Refletor do para-choque | refletor | .985,.28,.7 | ext | ^REFLETOR|OLHO DE GATO | O olho de gato vermelho. | Faltando ou quebrado. | Lado;Só refletor ou com luz
+palheta-t | Palheta traseira | palheta | .95,.75,0 | ext | PALHETA.*TRAS | Limpa o vidro de trás. | Deixa faixa de água. | Tamanho em polegadas;Só palheta ou com braço
+vidro-vigia | Vidro traseiro (vigia) | vidropb | .92,.78,0 | ext | VIDRO.*(VIGIA|TRAS) | O vidro de trás. | Quebrado, desembaçador falhando. | Com desembaçador;Com furo do limpador;Peça instalada por especialista
+sensor-re | Sensor de estacionamento | sensorre | .985,.35,.5 | ace | SENSOR.*(ESTAC|\bRE\b) | Apita quando algo está perto na ré. | Quer estacionar sem encostar. | 4 pontos;Cor igual à do para-choque;Com ou sem display
+camera-re | Câmera de ré | camera | .98,.52,.08 | ace | CAMERA.*(RE\b)|CAMERA | Mostra a traseira na tela. | Quer ver a ré na central. | Precisa de tela com entrada de vídeo
+aerofolio | Aerofólio | aerofolio | .93,.95,0 | ace | AEROFOLIO | A asa no alto da tampa. | Quer visual esportivo. | Modelo do carro;Com ou sem brake light;Primer
+engate | Engate de reboque | engate | .99,.25,0 | ace | ENGATE|TOMADA.*REBOQUE|BOLA.*ENGATE | Puxa carretinha. | Precisa rebocar. | Modelo e ano;Capacidade em quilos;Tomada de 6 ou 7 pinos
+gancho-cacamba | Gancho e cabo de aço da caçamba | gancho | .9,.62,.8 | ext | ^(CABO ACO|GANCHO CACAMBA) | Segura a tampa da picape e a lona. | Tampa caindo, gancho quebrado. | Modelo e ano;Medida do cabo
+cabo-tampa | Cabo da tampa traseira e do tanque | cabo | .7,.3,.6 | mec | ^CABO.*(TAMPA|MALA|TANQUE|PORTINHOLA) | Abre a tampa por dentro. | Alavanca solta. | Comprimento;Modelo
+grampo-tras | Grampos da traseira | grampo | .94,.4,.4 | ext | (GRAMPO|BUCHA|PRESILHA).*(MALA|TAMPA|TRAS|LANT|VIGIA) | Presilhas do acabamento da tampa. | Barulho atrás. | Onde vai preso;Cor
+tampao | Tampão e forro do porta-malas | tampao | .85,.6,0 | int | ^TAMPAO(?!.*ASSOALHO)|BAGAGITO|FORRO.*MALA|TAPETE.*MALA|PUXADOR.*MALA|CORDAO | Cobre a bagagem. | Quebrado ou faltando a cordinha. | Modelo;Com furo de alto-falante
+friso-teto | Friso de teto e pingadeira | friso | .5,.98,.8 | ext | ^$ | A borracha que cobre a canaleta do teto. | Soltando, ressecada ou batendo com o vento. | Comprimento;Duas ou quatro portas
+tampa-tras | Tampa traseira (lataria) | capo | .96,.6,.1 | ext | ^$ | A tampa do porta-malas ou da caçamba. | Amassada ou enferrujada. | Com ou sem furo do brake light;Ano
+capa-estepe | Capa de estepe | capaestepe | .99,.5,.2 | ace | ^$ | Cobre o estepe de fora do carro. | Rasgada, desbotada ou furtada. | Aro e medida do pneu;Rígida ou de tecido
+capota | Capota marítima | capota | .85,.62,0 | ace | ^$ | A lona que cobre a caçamba da picape. | Rasgada, solta ou deixando entrar água. | Cabine simples, estendida ou dupla;Com ou sem grade
+tomada-reboque | Tomada elétrica do reboque | tomadareb | .98,.25,.3 | ele | ^$ | Liga as luzes da carretinha no carro. | Luz da carretinha não acende. | 7 polos;Macho ou fêmea
+
+@ roda | Rodas e freios | Calota, parafuso, pastilha, disco
+calota | Calota | calota | .18,.24,1 | ext | ^CALOTA | A capa plástica da roda de ferro. | Perdeu uma, está riscada. | Aro da roda (13, 14, 15);Furos do parafuso;Unidade ou jogo
+centro-roda | Centro da roda (calotinha) | centroroda | .18,.24,1.02 | ext | CENTRO.*RODA|CALOTINHA|EMBLEMA.*(CALOTA|RODA) | A tampinha no meio da roda. | Faltando ou desbotada. | Diâmetro em milímetros;Cor
+parafuso-roda | Parafuso ou porca de roda | parafuso | .17,.25,1 | mec | PARAFUSO.*RODA|PORCA.*RODA | Prende a roda no carro. | Rosca espanada, cabeça arredondada. | Rosca (M12 ou M14) e passo;Roda de ferro ou liga;Antifurto
+chave-roda | Chave de roda | chaveroda | .18,.2,1.05 | ace | CHAVE.*RODA | Solta os parafusos da roda. | Não achou a chave na hora do pneu furado. | Medida do sextavado do seu carro;Cruz ou em L
+pastilha | Pastilha de freio | pastilha | .17,.27,.92 | mec | PASTILHA | Aperta o disco para o carro parar. | Assobio, pedal baixo, luz do freio. | Dianteira ou traseira;Motor e versão;Trocar os dois lados juntos
+disco | Disco de freio | disco | .18,.24,.9 | mec | ^DISCO.*FREIO|^DISCO(?!.*(EMBR|TACO)) | Gira com a roda e é apertado pela pastilha. | Volante treme ao frear. | Ventilado ou sólido;Diâmetro;Número de furos
+lona | Lona e sapata de freio | sapata | .8,.24,.9 | mec | ^LONA|SAPATA|REBITE.*LONA | O freio de trás na maioria dos populares. | Freio de mão alto, barulho atrás. | Largura da lona;Com ou sem kit de molas
+tambor | Tambor de freio | tambor | .8,.24,.92 | mec | ^TAMBOR | A panela onde a lona encosta. | Vibração ao frear, desgaste. | Com ou sem cubo;Número de furos
+cilindro-roda | Cilindro de roda | cilindrofreio | .8,.28,.88 | mec | CILINDRO.*RODA | Empurra as lonas. | Vazamento atrás da roda, pedal baixo. | Lado;Diâmetro
+kit-freio | Kit de montagem do freio | molasfreio | .8,.26,.86 | mec | ^KIT FREIO | Molas e pinos que seguram as lonas. | Barulho atrás depois de trocar a lona. | Lado;Largura da lona
+pinca | Pinça de freio | pinca | .16,.28,.9 | mec | ^PINCA|PINÇA.*FREIO|REPARO.*PINCA | Segura e empurra as pastilhas. | Roda quente, carro puxando. | Lado;Reparo ou completa
+flexivel | Flexível de freio | flexivel | .16,.3,.8 | mec | FLEXIVEL|MANGUEIRA.*FREIO | A mangueira do freio que mexe com a roda. | Rachada ou inchada. | Dianteiro ou traseiro;Comprimento
+rolamento | Rolamento e cubo de roda | rolamento | .18,.24,.82 | mec | ROLAMENTO.*RODA|^CUBO|^ROLAMENTO | Faz a roda girar livre. | Ronco que aumenta com a velocidade. | Dianteiro ou traseiro;Com ou sem ABS
+cabo-freio | Cabo do freio de mão | cabo | .6,.2,.3 | mec | CABO.*FREIO | Puxa o freio de trás. | Freio de mão alto demais ou não segura. | Lado ou central;Tambor ou disco
+sensor-abs | Sensor do ABS | sensor | .18,.28,.78 | ele | SENSOR.*ABS | Informa a velocidade de cada roda. | Luz do ABS acesa. | Qual roda;Conector
+bico-pneu | Bicos e tampinhas de pneu | bicopneu | .18,.12,1 | ace | BICO.*PNEU|TAMPA.*BICO|VENTIL | Por onde o pneu é enchido. | Pneu murcha devagar. | Curto ou longo;Tampinha metálica ou plástica
+arruela-calota | Arruela e presilha da calota | arruela | .19,.24,1.03 | ext | ARRUELA.*CALOTA|PRESILHA.*CALOTA | Segura a calota no parafuso. | Calota sai em buraco. | Quantidade por roda
+valv-freio | Válvulas, sangradores e cilindro mestre | valvfreio | .3,.4,.6 | mec | ^$ | Peças que distribuem o fluido e a força do freio. | Pedal baixo, freio puxando para um lado. | Com ou sem ABS;Medida em polegada
+int-freio | Interruptor do freio | interruptor | .5,.6,.3 | ele | ^$ | Acende a luz de freio quando você pisa no pedal. | Luz de freio não acende ou não apaga. | 2 ou 4 pinos;Rosca ou encaixe
+capa-parafuso | Capa do parafuso de roda | tampinha | .5,.4,.5 | ace | ^$ | Tampinha que cobre o parafuso da roda. | Faltando ou desbotada. | Tamanho da chave (17, 19...);Cor
+grampo-roda | Grampos do para-barro e da caixa de roda | grampopino | .3,.4,.8 | ext | ^$ | Presilhas do para-barro, alargador e estribo. | Plástico raspando no pneu. | Diâmetro do furo;Com ou sem parafuso no meio
+
+@ suspensao | Suspensão e direção | Amortecedor, mola, bandeja, pivô
+amortecedor | Amortecedor | amortecedor | .18,.42,.7 | mec | ^AMORTECEDOR(?!.*(MALA|TAMPA|VIGIA|CAPO|CACAMBA|CAÇAMBA)) | Controla o balanço do carro. | Carro balança, bate no buraco, óleo escorrendo. | Dianteiro ou traseiro;Lado;Trocar o par
+kit-amort | Kit do amortecedor (batente, coifa, coxim) | kitamort | .18,.55,.68 | mec | KIT.*AMORT|COXIM.*AMORT|BATENTE.*AMORT | Borrachas em volta do amortecedor. | Estalo ao virar o volante. | Dianteiro ou traseiro;Com rolamento
+mola | Mola da suspensão | mola | .18,.4,.62 | mec | ^MOLA(?!.*(FREIO|TAMPA|PORTA)) | Sustenta o peso do carro. | Carro baixo de um lado, mola quebrada. | Com ou sem ar;Trocar o par
+bandeja | Bandeja da suspensão | bandeja | .2,.18,.55 | mec | BANDEJA | Liga a roda ao chassi. | Pneu gastando por dentro, barulho. | Lado;Com ou sem pivô e buchas
+bucha-band | Buchas da bandeja e da barra | bucha | .22,.18,.4 | mec | ^BUCHA(?!.*(CAMBIO|PORTA|FORRO|FORRACAO|ALAVANCA|FIXACAO|PLACA|PARACHOQUE|PCH|GRADE|FAROL))|BUCHA.*(BANDEJA|ESTABIL|SUSP) | Borrachas que tiram a folga. | Batida seca em rua ruim. | Qual posição;Jogo completo
+pivo | Pivô | pivo | .18,.17,.72 | mec | ^PIVO | A articulação da roda da frente. | Barulho ao esterçar, folga. | Lado;Rosca ou rebite
+terminal-dir | Terminal de direção | terminaldir | .2,.2,.68 | mec | TERMINAL.*(DIRE|AXIAL|BARRA)|^BARRA.*(AXIAL|DIRE) | Liga a caixa de direção à roda. | Folga no volante, carro puxando. | Lado;Faça o alinhamento depois
+bieleta | Bieleta da barra estabilizadora | bieleta | .2,.28,.6 | mec | BIELETA | Liga a barra ao amortecedor. | Barulhinho em paralelepípedo. | Dianteira ou traseira;Comprimento
+caixa-dir | Caixa de direção | caixadir | .22,.24,0 | mec | CAIXA.*DIRE|COIFA.*DIRE | Transforma o giro do volante em movimento da roda. | Folga, vazamento, volante duro. | Mecânica, hidráulica ou elétrica
+bomba-dir | Bomba e reservatório da direção hidráulica | bomba | .13,.45,.45 | mec | (BOMBA|RESERVATORIO|MANGUEIRA|OLEO).*(DIRECAO|HIDRAULICA) | Dá força para virar o volante. | Volante duro, gemido ao manobrar. | Com ou sem reservatório;Veja o fluido na aba Fluidos
+semi-eixo | Semieixo e junta homocinética | semieixo | .18,.24,.4 | mec | HOMOCINET|SEMI.?EIXO|COIFA.*(HOMO|CAMBIO LADO|RODA)|TULIPA | Leva a força do câmbio até a roda. | Estalo ao fazer curva. | Lado roda ou câmbio;Número de estrias;Coifa rasgada também troca
+kit-estab | Kit da barra estabilizadora | estab | .3,.2,.5 | mec | ^$ | Buchas e hastes que seguram a barra estabilizadora. | Batida seca em piso ruim. | Diâmetro da barra;Dianteiro ou traseiro
+calco-mola | Calço e prato da mola | calcomola | .3,.55,.5 | mec | ^$ | Borracha e apoio em cima e embaixo da mola. | Rangido ao virar o volante. | Superior ou inferior;Dianteiro ou traseiro
+
+@ cambio | Câmbio e embreagem | Embreagem, cabos, coifa, manopla
+kit-embr | Kit de embreagem | embreagem | .2,.3,.1 | mec | (KIT|PLATO|DISCO).*EMBREAG | Liga e desliga o motor do câmbio. | Pedal alto, patinando em subida. | Motor;Diâmetro do disco;Platô, disco e rolamento
+cabo-embr | Cabo da embreagem | cabo | .25,.4,.3 | mec | CABO.*EMBREAG | Liga o pedal ao câmbio. | Pedal duro ou caiu no chão. | Motor;Automático ou com regulagem
+atuador-embr | Atuador e cilindro da embreagem | cilindromec | .22,.35,.2 | mec | (ATUADOR|CILINDRO).*EMBREAG | Acionamento hidráulico do pedal. | Pedal afunda, vazamento. | Mestre ou auxiliar
+cabo-acel | Cabo do acelerador | cabo | .22,.5,.2 | mec | CABO.*ACEL | Liga o pedal ao motor. | Pedal preso ou acelerado. | Motor;Carros com acelerador eletrônico não usam
+coifa-cambio | Coifa do câmbio | coifacambio | .42,.36,0 | int | COIFA.*CAMBIO|^COIFA(?!.*(HOMO|RODA|DIRE)) | A sanfona em volta da alavanca. | Rasgada ou ressecada. | Curta ou longa;Com ou sem moldura;Cor da costura
+manopla | Manopla do câmbio | manopla | .42,.45,0 | int | ^(MANOPLA|BOLA).*(CAMBIO|\|)|^BOLA | A bola da alavanca. | Descascada ou solta. | Rosca (12 x 1,5 mm é comum);Número de marchas
+alavanca-cambio | Alavanca e varão do câmbio | varao | .4,.3,0 | mec | (ALAVANCA|VARAO|TRAMBULADOR|BUCHA).*CAMBIO|TRAMBULADOR | Engata as marchas. | Marcha dura ou alavanca mole. | Só as buchas resolvem muitos casos
+cabo-cambio | Cabos de engate do câmbio | cabo | .35,.3,.1 | mec | CABO.*(ENGATE|SELEC|CAMBIO) | Ligam a alavanca ao câmbio em carros novos. | Marcha não entra. | Engate ou seleção;Motor
+oleo-cambio | Óleo do câmbio | galao | .2,.28,0 | mec | OLEO.*(CAMBIO|TRANSM|75W|80W|90) | Lubrifica as engrenagens. | Ronco, marcha arranhando. | Manual, automático ou CVT;Especificação do manual
+velocimetro | Cabo do velocímetro | cabo | .3,.45,.1 | mec | CABO.*VELOC | Move o ponteiro em carros antigos. | Ponteiro tremendo ou parado. | Comprimento;Rosca ou encaixe
+pedal-capa | Capas e borrachas de pedal | pedal | .32,.22,.4 | int | CAPA.*PEDAL|PEDAL|PEDALEIRA | Evitam o pé escorregar. | Borracha lisa ou perdida. | Freio, embreagem ou acelerador;Original ou esportiva
+planetaria | Engrenagens e planetárias | planetaria | .3,.3,.2 | mec | ^$ | Engrenagens internas do câmbio e do diferencial. | Ronco ou marcha escapando. | Modelo do câmbio;Número de dentes
+int-re | Interruptor da luz de ré | interruptor | .28,.32,.3 | ele | ^$ | Acende a luz branca quando engata a ré. | Luz de ré não acende. | Rosca;Fio ou encaixe direto
+
+@ embaixo | Escapamento e tanque | Silencioso, sonda, bomba de combustível
+silencioso | Silencioso (abafador) | silencioso | .85,.18,.35 | mec | SILENCIOSO|ABAFADOR|ESCAPAMENTO | Diminui o barulho do motor. | Barulho alto, furo de ferrugem. | Traseiro ou intermediário;Motor
+catalisador | Catalisador | catalisador | .35,.15,.1 | mec | CATALISADOR | Limpa os gases do escape. | Carro sem força, cheiro forte. | Motor;Certificação do Inmetro
+sonda | Sonda lambda | sonda | .28,.18,.1 | ele | SONDA | Mede a queima do combustível. | Consumo alto, luz da injeção. | Antes ou depois do catalisador;Número de fios
+borracha-esc | Borrachas e coxins do escapamento | borrachaesc | .65,.2,.2 | mec | (BORRACHA|COXIM).*ESCAP | Penduram o escapamento. | Escape batendo no assoalho. | Formato do furo
+ponteira | Ponteira do escapamento | ponteira | .98,.16,.45 | ace | PONTEIRA | O acabamento na saída do escape. | Quer dar um visual. | Diâmetro de entrada
+bomba-comb | Bomba de combustível | bombacomb | .7,.28,.1 | ele | BOMBA.*COMB | Manda combustível para o motor. | Morre andando, demora a pegar. | Flex ou gasolina;Pressão;Refil ou completa
+boia | Boia do tanque | boia | .72,.3,.15 | ele | BOIA|SENSOR.*NIVEL | Informa quanto combustível tem. | Marcador errado. | Flex ou gasolina
+tampa-tanque | Tampa do tanque | tampatanque | .78,.55,.96 | ext | TAMPA.*(TANQUE|COMB|BOCAL)|PORTINHOLA | Fecha o bocal de combustível. | Perdeu, cheiro de combustível. | Com ou sem chave;Rosca ou baioneta
+tanque-partida | Reservatório de partida a frio | reservatorio | .17,.55,.7 | mec | (RESERVATORIO|TAMPA|BOMBA).*PARTIDA | O tanquinho de gasolina dos flex antigos. | Carro a álcool não pega no frio. | Só tampa, bomba ou completo
+protetor-carter | Protetor de cárter | chapa | .14,.12,0 | mec | PROTETOR.*CARTER|PEITO DE ACO | Protege o motor por baixo. | Bate em lombada, óleo no chão. | Modelo e motor;Aço ou plástico
+bujao | Bujão do cárter | parafusos | .16,.14,.05 | mec | BUJAO | O parafuso que escorre o óleo. | Gotejando, rosca espanada. | Rosca;Anel de vedação novo a cada troca
+pre-filtro | Pré-filtro da bomba de combustível | prefiltro | .7,.2,.3 | mec | ^$ | A telinha que filtra antes da bomba, dentro do tanque. | Falha em alta, bomba queimando. | Modelo da bomba;Troque junto com a bomba
+ved-bomba | Trava e vedação da bomba no tanque | vedbomba | .72,.35,.3 | mec | ^$ | Flange, anel e trava que fecham a bomba no tanque. | Cheiro de combustível no banco de trás. | Diâmetro;Flex ou gasolina
+quick | Engates rápidos de combustível | quick | .6,.2,.4 | mec | ^$ | Conectores das mangueiras de combustível. | Vazamento na emenda. | Bitola (5/16, 3/8);Reto ou em curva
+
+@ painel | Painel e volante | Chave de seta, botões, multimídia
+capa-volante | Capa de volante | capavolante | .36,.6,.4 | ace | CAPA.*VOLANTE | Protege e melhora a pegada. | Volante descascando ou escorregadio. | Tamanho P, M ou G;Volante comum tem 37 a 38 cm
+volante | Volante e cubo | volante | .35,.6,.4 | int | ^VOLANTE|CUBO.*VOLANTE | Onde você dirige. | Descascado ou esportivo. | Volante com airbag só troca por igual
+chave-seta | Chave de seta e limpador | chaveseta | .33,.58,.4 | ele | CHAVE.*(SETA|LIMP|LUZ)|^CHAVE.*SETA | A alavanca atrás do volante. | Seta não volta, limpador não liga. | Com ou sem limpador;Quantidade de pinos
+comutador | Comutador e miolo de ignição | comutador | .34,.52,.36 | ele | COMUTADOR|MIOLO.*IGNI|CILINDRO.*IGNI | Onde a chave liga o carro. | Chave gira e nada acontece. | Parte elétrica ou miolo da chave
+botao-farol | Botões do painel | botao | .3,.55,.2 | ele | ^(BOTAO|INTERRUPTOR|TECLA)(?!.*(VIDRO|FREIO|PORTA|OLEO|RE\b)) | Farol, pisca-alerta, desembaçador, ar. | Botão não acende ou travou. | Função;Desenho do botão;Quantidade de pinos
+difusor | Difusor de ar do painel | difusor | .29,.58,.15 | int | DIFUSOR | A grade por onde sai o vento. | Aletas quebradas. | Central ou lateral;Lado;Cor
+multimidia | Central multimídia | multimidia | .3,.52,0 | ace | MULTIMIDIA|CENTRAL MULT|^RADIO|^SOM |^DVD|^MP3 | Tela com som, mapa e câmera de ré. | Quer tela, Bluetooth ou GPS. | Moldura do seu carro;7, 9 ou 10 polegadas;Chicote de ligação
+moldura-radio | Moldura do rádio | moldura | .29,.52,0 | int | MOLD.*(RADIO|PAINEL|MULTIMIDIA|2 DIN|1 DIN) | Encaixa o rádio no painel. | Vão em volta do rádio. | 1 DIN ou 2 DIN;Cor
+suporte-cel | Suporte de celular | suportecel | .28,.63,.1 | ace | SUPORTE.*CEL | Segura o telefone. | Usa mapa no celular. | Ventosa, saída de ar ou magnético
+usb | Tomada e carregador USB | usb | .33,.4,.05 | ace | USB|ACENDEDOR|TOMADA 12V|CARREGADOR | Carrega o celular. | Celular sem bateria. | 12 V;Quantos amperes
+lamp-painel | Lâmpadas do painel | pingo | .31,.6,.38 | ele | LAMP.*PAINEL | Iluminam os ponteiros. | Painel escuro. | Soquete junto ou separado;LED ou comum
+fusivel | Fusíveis | fusivel | .27,.4,.75 | ele | ^(FUSIVEL|KIT FUSIVEL) | Protegem os fios de curto. | Algo parou de funcionar de repente. | Amperagem igual à original;Mini, comum ou maxi
+rele | Relés | rele | .26,.45,.7 | ele | ^RELE | Chaves elétricas de força. | Farol, buzina ou ventoinha não liga. | 4 ou 5 pinos;Amperagem;Pisca comum ou LED
+buzina | Buzina | buzina | .06,.35,.45 | ele | ^BUZINA | Avisa os outros motoristas. | Rouca ou muda. | Um ou dois terminais;Caracol ou disco;Use relé na dupla
+botao-buzina | Tampa e botão da buzina | centroroda | .36,.61,.4 | int | (TAMPA|BOTAO|CAPA|PARAFUSO).*BUZINA|CONTATO.*BUZINA | O centro do volante. | Buzina toca sozinha ou não toca. | Modelo do volante
+caixa-ar | Motor e botões da ventilação | ventiladorar | .25,.42,.2 | ele | (MOTOR|RESISTENCIA|BOTAO).*(VENTIL|AR FORCADO|AR COND) | Sopra o ar para dentro. | Só funciona na última velocidade: é a resistência. | Motor ou resistência;Com ou sem ar
+filtro-cabine | Filtro do ar-condicionado (cabine) | filtrocabine | .26,.5,.35 | mec | FILTRO.*(CONDICIONADO|CABINE|POLEN) | Limpa o ar que você respira. | Cheiro ruim, vento fraco. | Modelo e ano;Comum ou carvão ativado
+porta-luvas | Porta-luvas e fecho | portaluvas | .29,.42,.4 | int | PORTA.?LUVA|PORTA.?COPO|PORTA.?OBJETO | Guarda documentos. | Não fecha. | Só o fecho ou completo;Cor
+instrumento | Relógios e marcadores do painel | relogio | .4,.7,.3 | ele | ^$ | Temperatura, combustível, conta-giros e outros marcadores. | Ponteiro parado ou marcando errado. | Mecânico ou elétrico;Diâmetro
+grampo-painel | Grampos do painel e do console | grampometal | .5,.6,.3 | int | ^$ | Presilhas metálicas e plásticas do painel. | Painel estalando, moldura solta. | Formato do encaixe;Largura
+
+@ interior | Bancos e interior | Capas, tapetes, retrovisor interno
+retrov-int | Retrovisor interno | retrovint | .38,.88,0 | int | RETROV.*INT | O espelho de dentro. | Caiu do vidro ou está solto. | Colado no vidro ou parafusado no teto
+quebra-sol | Quebra-sol | quebrasol | .4,.92,.4 | int | QUEBRA.?SOL(?!.*CORTINA) | A aba que tapa o sol. | Caindo, não para em pé. | Lado;Com ou sem espelho;Presilha
+tapa-sol | Tapa-sol de para-brisa | tapasol | .33,.8,0 | ace | TAPA.?SOL(?!.*(CORTINA|LATERAL))|PARASOL | Protege o painel do sol. | Carro fica no sol. | Tamanho do para-brisa
+alca-teto | Alça do teto | puxador | .5,.92,.7 | int | ALCA.*TETO|^ALCA|^ALÇA | Onde o passageiro se segura. | Quebrada. | Dianteira ou traseira;Cor
+tapete | Tapetes | tapete | .42,.2,.4 | ace | ^TAPETE | Protegem o assoalho. | Furado, escorregando. | Sob medida ou universal;Borracha ou carpete
+capa-banco | Capas de banco | capabanco | .5,.5,.4 | ace | CAPA.*BANCO|BOLINHA|ALMOFADA(?!.*CINTO) | Vestem o banco. | Banco rasgado ou manchado. | Banco inteiro ou bipartido;Com ou sem airbag lateral
+banco-pecas | Manoplas e capas de regulagem do banco | manoplabanco | .52,.28,.75 | int | (MANOPLA|KIT|ALAVANCA|CAPA|TAMPA|PUXADOR).*BANCO(?!.*COURO) | Regulam o encosto e a altura. | Quebrou a roda ou a alavanca. | Lado;Cor
+cinto | Cinto e acessórios | cinto | .5,.6,.7 | int | CINTO | Segurança dos ocupantes. | Não recolhe, trava ou fivela solta. | Dianteiro ou traseiro;Nunca use cinto que já segurou uma batida
+grampo-teto | Grampos do teto e acabamentos | grampo | .55,.9,.6 | int | (GRAMPO|BUCHA|PRESILHA).*(TETO|ACABAMENTO|INTERN|CARPETE|PAINEL|COLUNA|ASSOALHO|SOLEIRA|TAPETE)|TAMPAO ASSOALHO | Presilhas do forro e das colunas. | Forro caindo. | Formato;Cor
+espelho-aux | Espelho convexo auxiliar | espelho | .24,.72,1.1 | ace | ESPELHO.*(CONVEXO|AUX)|CONVEXO | Mostra o ponto cego. | Dificuldade para ver a moto ao lado. | Redondo ou regulável;Colado
+soleira | Soleiras de porta | soleira | .45,.2,.9 | ace | SOLEIRA | Protegem a entrada da porta. | Pintura riscada na entrada. | Duas ou quatro portas
+freio-mao | Alavanca e capa do freio de mão | freiomao | .48,.32,.05 | int | FREIO DE MAO|COIFA.*FREIO | O freio de estacionamento. | Botão quebrado, coifa rasgada. | Só capa ou completa
+perfume | Aromatizantes | perfume | .3,.5,.3 | ace | AROMAT|PERFUME|CHEIRINHO|ODORIZ | Deixam o carro cheiroso. | Cheiro ruim. | Primeiro confira o filtro de cabine
+friso-univ | Molduras e apliques internos | friso | .4,.5,.8 | int | ^(MOLD|APLIQUE|ACABAMENTO)(?!.*(PARABRISA|PCH|PARACHOQUE|GRADE|FAROL|MILHA|MACANETA|PLACA|RADIO|PAINEL|PORTA)) | Acabamentos de coluna, painel e porta. | Trincado ou solto. | Lado;Cor;Lugar exato
+console | Console e porta-objetos | console | .5,.4,.05 | int | ^$ | A peça entre os bancos, com porta-copos e porta-objetos. | Quebrado ou faltando tampa. | Cor;Modelo e ano
+grampo-banco | Grampos e buchas dos bancos | grampobanco | .5,.3,.4 | int | ^$ | Deslizantes do trilho, travas e presilhas da capa do banco. | Banco folgado ou duro para correr. | Lado;Encaixe do trilho
+
+@ som | Som e segurança | Módulo, alarme, câmera
+modulo-som | Módulo amplificador | modulosom | .8,.35,.2 | ace | ^MODULO|AMPLIFIC | Dá potência ao som. | Quer som mais forte. | Potência RMS;Canais;Impedância mínima
+subwoofer | Subwoofer e caixa | subwoofer | .85,.4,0 | ace | SUBWOOFER|CAIXA.*(SOM|SELADA|AMPLIF|DUTADA) | Faz o grave. | Som sem grave. | Polegadas;Bobina simples ou dupla
+tweeter | Tweeter e corneta | tweeter | .28,.68,.7 | ace | TWEETER|CORNETA|DRIVER | Faz o agudo. | Som abafado. | Potência;Capacitor junto
+cabo-som | Cabos e chicotes de som | cabosom | .6,.25,.3 | ace | CABO.*(RCA|SOM|FALANTE)|FIO.*(SOM|FALANTE)|KIT.*CABO | Ligam o módulo e o rádio. | Chiado, falha. | Bitola;Comprimento
+alarme | Alarme | alarme | .3,.4,.3 | ace | ALARME|BLOQUEADOR | Protege contra furto. | Quer mais segurança. | Com ou sem travas elétricas;Controle remoto
+controle | Controle e capa de chave | controle | .36,.45,.7 | ace | CONTROLE|CAPA.*(CHAVE|CONTROLE)|^CHAVE.*(CANIVETE|FIAT|VW|GM)|CARCACA.*CHAVE | Abre e tranca à distância. | Botões gastos, carcaça quebrada. | Quantidade de botões;Lâmina;Reaproveita o chip
+dashcam | Câmera veicular | dashcam | .33,.86,.1 | ace | DASH|CAMERA.*(VEIC|GRAV) | Grava o que acontece na rua. | Quer prova em caso de batida. | Frente ou frente e ré;Cartão de memória
+antena-int | Antena interna | antenaint | .31,.84,.4 | ace | ANTENA.*INT | Fica colada no vidro. | Quebraram a antena do teto. | Com ou sem amplificador
+adaptadores | Bluetooth e adaptadores de som | usb | .32,.48,.1 | ace | BLUETOOTH|TRANSMISSOR|ADAPTADOR | Toca a música do celular em rádio antigo. | Rádio sem Bluetooth. | Entrada USB, P2 ou FM
+
+@ eletrica | Elétrica e chicotes | Chicotes, conectores, terminais, fusíveis
+chicote | Chicotes e reparos | chicote | .3,.5,.4 | ele | ^$ | O conjunto de fios com o conector pronto para emendar. | Conector derretido, mau contato, fio partido. | Quantidade de vias;Peça que ele liga;Bitola do fio
+conector | Conectores e plugues | conector | .35,.55,.5 | ele | ^$ | Só o encaixe plástico, sem os fios. | Trava quebrada, terminal queimado. | Número de vias;Macho ou fêmea
+terminal | Terminais e emendas | terminal | .4,.5,.45 | ele | ^$ | A ponta de metal que vai no fio. | Mau contato, zinabre. | Bitola do fio;Largura do terminal
+fio | Fios, cabos e espaguetes | fio | .45,.5,.4 | ele | ^$ | Fio elétrico, tubo corrugado e proteção. | Instalação nova ou reparo. | Bitola em mm²;Cor
+porta-fusivel | Caixas e porta-fusíveis | portafusivel | .3,.6,.5 | ele | ^$ | Onde o fusível encaixa. | Derretido, fusível frouxo. | Tipo do fusível;Quantos polos
+chave-geral | Chave geral | chavegeral | .3,.55,.55 | ele | ^$ | Corta a bateria inteira de uma vez. | Carro parado muito tempo ou proteção extra. | 12 ou 24 V;Amperagem
+lamp-univ | Outras lâmpadas | bulbo2 | .5,.6,.5 | ele | ^$ | Lâmpadas de várias posições. | Queimada ou fraca. | Encaixe e watts;12 ou 24 V
+lamp-placa | Lâmpada torpedo (teto e placa) | torpedo | .9,.5,.2 | ele | ^$ | Lâmpada comprida com contato nas duas pontas. | Luz de teto ou de placa apagada. | Comprimento em mm;5 W ou 10 W
+fita-led | Fitas e luzes de LED | fitaled | .5,.5,.5 | ace | ^$ | Iluminação decorativa. | Quer enfeitar por dentro ou por fora. | 12 V;Comprimento;Use fusível
+giroflex | Giroflex, luminoso e sinalização | giroflex | .5,.98,.2 | ace | ^$ | Luz de aviso para trabalho, táxi e emergência. | Carro de serviço, táxi ou aplicativo. | 12 ou 24 V;Ímã ou parafuso
+
+@ kit | Emergência e cuidados | Macaco, triângulo, limpeza
+macaco | Macaco | macaco | .8,.3,.5 | ace | ^MACACO | Levanta o carro para trocar o pneu. | Faltou no porta-malas. | Peso do carro;Sanfona, joelho ou hidráulico
+triangulo | Triângulo de sinalização | triangulo | .9,.3,.4 | ace | TRIANGULO | Obrigatório: avisa que o carro está parado. | Não tem ou quebrou. | Selo do Inmetro
+extintor | Extintor | extintor | .4,.2,.6 | ace | EXTINTOR | Apaga princípio de incêndio. | Vencido. | Tipo ABC;Validade
+cabo-chupeta | Cabo para bateria (chupeta) | cabochupeta | .2,.7,.5 | ace | CABO.*(TRANSF|CHUPETA|AUX.*BAT)|CHUPETA | Liga o carro na bateria de outro. | Bateria arriou. | Amperagem;Comprimento
+desengripante | Desengripante e sprays | frasco | .5,.5,.5 | ace | DESENGRIP|GRAFITE|SPRAY|LUBRIF|LIMPA CONTATO | Solta parafuso, tira rangido. | Porta rangendo, parafuso preso. | Grafite para cilindro de chave;Óleo para dobradiça
+lavagem | Shampoo e limpeza | galao | .5,.6,.5 | ace | SHAMPOO|DESENGRAX|LIMPA|CITRON|ESPONJA|ESCOVA|LUVA|FLANELA|TOALHA|BOINA | Lava e desengraxa. | Lavagem em casa. | Neutro para pintura encerada
+cera | Cera, polidor e pretinho | cera | .5,.7,.5 | ace | ^CERA|POLIDOR|REVITALIZ|PRETINHO|SILICONE.*(GEL|LIQ)|HIDRAT|PNEU PRET | Protege e dá brilho. | Pintura opaca, plástico cinza. | Pintura, plástico ou pneu
+cola | Colas, silicones e fitas | bisnaga | .4,.5,.5 | ace | ^COLA|SILICONE|^FITA|DUREPOX|ADESIVO.*INST|MASSA|TRAVA ROSCA | Fixam e vedam. | Peça descolando. | Fita dupla face automotiva para calha e friso
+capa-carro | Capa de cobrir carro | capacarro | .5,.9,0 | ace | CAPA.*(COBRIR|CARRO|AUTOMOTIVA) | Protege do sol, chuva e poeira. | Carro dorme na rua. | Tamanho P, M, G ou GG;Com ou sem forro
+parafusos | Parafusos e fixação | parafusos | .5,.3,.8 | ace | ^PARAFUSO(?!.*RODA)|^PORCA(?!.*RODA)|^ARRUELA(?!.*CALOTA)|REBITE | Prendem de tudo um pouco. | Perdeu ao desmontar. | Rosca, comprimento e cabeça
+tinta | Tinta spray e retoque | frasco | .5,.4,.6 | ace | ^TINTA|VERNIZ|PRIMER.*SPRAY|CANETA.*RET | Pinta calota, para-choque e riscos. | Riscado ou desbotado. | Alta temperatura para roda e motor;Código da cor
+bandeira | Adesivos e faixas | adesivo | .6,.5,1 | ace | ^ADESIVO|^FAIXA|ANILHA|DECORAT | Personalizam e sinalizam. | Quer mudar o visual. | Medida;Lado
+chave-vela | Chave de vela | chavevela | .5,.4,.3 | ace | ^$ | Tira e põe as velas do motor. | Vai trocar as velas em casa. | 16 mm ou 21 mm;Articulada ou reta
+ferramenta | Ferramentas | ferramenta | .5,.5,.3 | ace | ^$ | Chaves, sacadores, testadores e ferro de solda. | Reparo em casa ou na oficina. | Medida;Uso
+suporte-div | Suportes e braços diversos | suportes | .5,.5,.4 | ace | ^$ | Bases e suportes de várias peças. | Peça solta ou quebrada. | Onde vai preso
+outros | Outros itens | suportes | .5,.5,.5 | ace | ^$ | Itens de catálogo que não têm uma parte certa do carro. | Procure pelo código. | Confira a descrição

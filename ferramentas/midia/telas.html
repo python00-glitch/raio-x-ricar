@@ -1,0 +1,4 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><base href="/"><title>Telas</title><style>
+body{margin:0;width:1600px;height:800px;overflow:hidden;background:radial-gradient(1000px 520px at 800px 300px,#1a5cc4 0,transparent 75%),linear-gradient(#051a74,#020b4a)}
+div{position:absolute;width:270px;height:554px;padding:8px;border-radius:48px;background:linear-gradient(150deg,#e6f4ff,#5fa9ee 18%,#0d2f8e 45%,#071a63 72%,#7fc4ff);box-shadow:0 40px 60px -26px #00021f}img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:40px}
+</style></head><body><script>['t0','t1','t2','t3','t4'].forEach((n,i)=>{const d=document.createElement('div');d.style.left=65+i*300+'px';d.style.top=[158,104,72,104,158][i]+'px';d.innerHTML=`<img src="ferramentas/midia/tmp/${n}.png">`;document.body.append(d)});window.quadro=()=>Promise.all([...document.images].map(i=>i.decode()));</script></body></html>

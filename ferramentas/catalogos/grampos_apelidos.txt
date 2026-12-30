@@ -1,0 +1,190 @@
+# Nome no catálogo = modelo(s) cadastrados. Marca do catálogo depois de ##. "?" depois do modelo = gerações misturadas no catálogo, conferir.
+## VOLKSWAGEN vw
+gol,golg5,golg5/g6,golg6,fuscagol = Gol
+saveiro,saveirog5,saveirog6,kombisaveiro = Saveiro
+polo = Polo;Polo Classic
+poloclassic = Polo Classic
+fox = Fox;CrossFox
+novofusca,newbeetle,beetle,kombinewbeetle = Fusca:New
+fusca = Fusca:Clássico
+kombi,kombit2 = Kombi
+passat,passat/variant,passatvariant = Passat
+passatcc = Passat CC
+jettavariant = Jetta Variant
+jetta = Jetta
+jetta/variant = Jetta;Jetta Variant
+golf,golfcabriolet = Golf
+golfvariant = Golf Variant
+up!,up,touaregup! = up!
+spacefox = SpaceFox
+brasilia = Brasília
+voyage,voyageg5 = Voyage
+## FIAT fiat
+novouno,unonovo,unoway = Uno:Vivace
+uno,unomille = Uno:Mille
+novafiorino,novofiorino = Fiorino:Nova
+palio = Palio:G;Palio:Novo?
+novopalio = Palio:Novo
+dobloadventure,dobloadvent. = Doblò
+doblo = Doblò
+stradaadventure,stradaadvent.,stradalocker,novastrada = Strada
+ideaadvent. = Idea
+mareaweekend = Marea Weekend
+marea = Marea;Marea Weekend
+tempra/tipo,tempratipo,tipo/tempra = Tempra;Tipo
+tempra = Tempra
+sienastilo = Siena;Stilo
+linhaadventureaté2014,linhaadventureapós2015 = Strada;Palio Weekend;Doblò;Idea
+grandsiena = Grand Siena
+paliofamilia,palioweekend = Palio Weekend
+siena = Siena
+500 = 500
+## CHEVROLET gm
+corsa = Corsa:Wind;Corsa:Sedã;Corsa Wagon;Corsa:Novo?
+corsanovo = Corsa:Novo
+pick-upcorsa,pickupcorsa = Corsa Pick-up
+corsaclassic,classic = Corsa:Sedã;Classic
+astra = Astra;Astra Sedan
+vectra = Vectra;Vectra GT
+vectragt = Vectra GT
+diplomata,comodoro/diplomata,comodorodiplomata = Opala
+caravan/comodoro = Caravan;Opala
+montanasport = Montana
+d20 = A20, C20 e D20
+spinactive = Spin
+cruzehatch = Cruze
+agileeffect = Agile
+ssilverado = Silverado
+s10silverado = S10;Silverado
+onix = Onix
+sonic = Sonic
+## FORD ford
+fiesta,fiestarocam = Fiesta;Fiesta Sedan
+newfiesta = New Fiesta
+novofocus = Focus:G2
+focus = Focus
+ka,fordka = Ka
+novoka,katrail = Ka:G3;Ka+
+f1000,f4000 = F-100, F-1000 e F-4000
+f250 = F-250
+corcel2 = Corcel:II
+delrey = Del Rey
+ecosport = EcoSport
+## HONDA honda
+crv = CR-V
+hrv = HR-V
+wrv = WR-V
+civic,civicsi = Civic
+crx = CRX
+## HYUNDAI hyundai
+hb20 = HB20;HB20S
+hb20x = HB20
+santafé,santafe,grandsantafé = Santa Fe
+hr/h100,hr,h100 = HR e H100
+i30 = i30
+ix35 = ix35
+## JEEP jeep
+compass = Compass
+## KIA MOTORS kia
+k2500,bongo,k100 = Bongo e K2500
+## MERCEDES mercedes
+c180,c200,c230,c280,c320,c350,c63,c55,c55amg = Classe C
+e320 = Classe E
+sprinter,814sprinter,sprinterchassi/vanfurgão,sprinterchassi/vanfurgãocm,sprintercm = Sprinter
+classea = Classe A
+cla = CLA
+## BMW bmw
+serie1,128i,135i,e81,e82 = Série 1
+serie3,325i,328i,330i,323i,335i,335xi,e90,e91 = Série 3
+serie5,525i = Série 5
+seriex = X1;X3 e X4;X5 e X6
+x1 = X1
+x3,e83 = X3 e X4
+x5,x6 = X5 e X6
+## AUDI audi
+a3,audia3,a3/s3,s3,rs3,a3sportback,audis3 = A3
+a1 = A1
+a4,a4/s4,a5,rs4,rs5 = A4 e A5
+a6,a7,a7sportback,rs6,rs7,rs7sportback,a6a8 = A6 e A7
+a5/a6/a7sportback = A4 e A5;A6 e A7
+q7,a8q7 = Q7
+audi80 = 80 e 100
+## CHERY chery
+tiggo = Tiggo
+face = Face e S18
+qq = QQ
+celer = Celer
+## CITROEN citroen
+c4 = C4;C4 Pallas e Lounge
+c3 = C3
+aircross = C3 Picasso e Aircross
+picasso = Xsara Picasso
+c4picasso = C4 Picasso
+c5,c5c6 = C5
+ds3,ds4,ds5 = DS3, DS4 e DS5
+## DODGE dodge
+grandcaravan = Town e Grand Caravan
+## CHRYSLER dodge
+town&country = Town e Grand Caravan
+## LAND ROVER landrover
+rangerover,rangeroversport,rangerovervogue,landroverrangerover,landroverrangeroversport,landrover/rangerover = Range Rover e Sport
+evoque = Range Rover Evoque
+freelander,freelander2/rl2 = Freelander
+freelanderrangeroversport = Freelander;Range Rover e Sport
+discovery,discovery2,discovery3,discovery4,discoverylr4,discovery4/lr4,discovery2/landrover2,discovery2/lr2 = Discovery
+discoverysport = Discovery Sport
+## LIFAN lifan
+lifan530 = 320 e 530
+lifanx60 = X60 e X80
+lifanfoison = Foison
+## MITSUBISHI mitsubishi
+l200 = L200;L200 Triton
+l200triton = L200 Triton
+l200sport = L200
+pajero,pajerofull = Pajero
+pajerosport,pajerodakar,pajetosport = Pajero Sport e Dakar
+pajeroio = Pajero TR4
+lanceroutlander = Lancer;Outlander
+lancerpajeroeclipse = Lancer;Pajero;Eclipse
+galantgrandis = Galant;Grandis
+galanthatchback = Galant
+spacewagon = Space Wagon
+eclipse = Eclipse
+## MINI mini
+coopers,minicooper,cooper,clubman,cabriolet,coupes,coupés,jcw,minicooperclubman,minicooperconvertible,minicoopers,minicoopersclubman,minicoopersconvertible,minicoopersx,minicooperworks,minicooperworksclubman,minicooperworksconvertible,minicooperworksgp,cooperjcw,r50,r52,r53,cooperconversível,conversível,todososmodelos = Cooper
+countrymanjcw,countrymans,coopercoutryman = Countryman
+## NISSAN nissan
+pathfinder,xterra = X-Terra e Pathfinder
+## PEUGEOT peugeot
+406,405 = 405 e 406
+rcz = RCZ
+## PORSCHE porsche
+macan,cayenne = Cayenne e Macan
+911,cayman,boxster,porsche997 = 911, Boxster e Cayman
+panamera,panamera991turbo = Panamera e Taycan
+## RENAULT renault
+clio = Clio;Clio Sedan
+traffic,trafic,trafficii = Trafic
+megane = Mégane
+scenic,secnic = Scénic
+r19 = R19
+r21sandero = Sandero
+twingoo = Twingo
+## SUBARU subaru
+legacy,outback,outbacktribeca,outbacksti = Legacy e Outback
+impreza,imprezawrx/sti,imprezawrx,wrx = Impreza e WRX
+## SUZUKI suzuki
+granvitara,grandvitara = Grand Vitara
+sx4 = SX4 e S-Cross
+vitara = Vitara
+## TOYOTA toyota
+hlux = Hilux
+hiluxsw4 = Hilux;SW4
+fielder = Corolla Fielder
+etioscross = Etios
+rav4 = RAV4
+## VOLVO volvo
+s40,v40,850,s40,v40 = 850 e S/V40
+s60,v60 = S60 e V60
+## IVECO iveco
+daily,dailycaminhão,dailytodas,dailyfurgão,dailyfurgãocm,linhadaily = Daily

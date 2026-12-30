@@ -1,0 +1,155 @@
+# página impressa do catálogo Furacão | começo do código (vazio = todos os outros da página) | fabricante
+24-25||2M Plastic
+26||3M
+26|CAR,POWERFLUSH|Car 80
+27-35||3-RHO
+36||A.M.S
+37-39|AJ|AJE
+39||CMD Motors
+40-43||Almapy
+43|MB|Bosal
+44|ALP|Alpenfix
+44|DCM|Cortsul
+45|FVZ|FVZ
+45||Amefil
+46||Antico
+47-48|AT|Arteb
+48||CBS
+49-52||Auto Poli
+52|CAR|Carrhel
+53||Autron
+54-56||Bosch
+57||Certa Imports
+58-63||Cinap
+63|CL|CL Mecânica
+64-69|COF|Cofran
+69||Chimpa
+70-71|CLB,CBL|Columbia
+71|DY,DX|Dyna
+72-73||Conimel
+73|EU|Euro
+74-75||ContiTech
+75|HK|Fiamm
+76-79||D'Paula
+80-82||Delco Remy
+83-84||Delphi
+85-95||DNI
+96-97||Dofab
+98-100||Drift
+101-105||DS
+106-109||DSC
+110-111||Eagleye
+112-115||E-Klass
+116-117||Engatcar
+117|FRN|Frontec
+118-121||Facobras
+122-123||Fortluz
+124-125||Gauer
+126-137||Gauss
+138-145||GBusch
+145|FCC|Flexcard
+146-147||GE
+147|GC|Golden Cabo
+148-156||GF
+156|CHV,CVV,ICE,SAF|Icesa
+157-159||Gonel
+159|JJ|Grand Prix
+160-164||Granero
+164|INA|INA
+165-167||Grid
+168-169||Hella
+169|#|Imobras
+170-171||HT Lanternas
+171|MTX|Macleini
+172||IAM
+173-174||Iguaçu
+175-178||Ikro
+179||IKS
+180-183||Importados
+184-185||Indebras
+185|A,M|Marzu
+186-194||Kostal
+194|MHT|MHT
+195||Loctite
+195|#|Mastercarter
+196-198||LS
+199||LZ
+200-209||Magneti Marelli
+209|MMLMM|Cofap
+210-223||MTE-Thomson
+224-232||Marflex
+233-246||Marília
+247-248|MBZ,MBI,KFF|Meca Brazil
+248||Multilaser
+249-251||MG Mangueiras
+251|#,K|Parker
+252-253||Mikron Plast
+253|R|RCD
+254||Morcego
+255||MTA
+256-262||MQ
+262|WDC|WDC
+263||APX
+264-265||Aton
+266-270||OR Parts
+271-272||MYR
+272|QA|Quantum
+273-275||Nat
+275|SAW|Saw
+276||Neolux
+277-281||Osram
+282||NGK
+283-284||Night Led
+284|RES|Resil
+285-286||Nino
+287||NSK
+287|BT|Omron
+288-289||OR Injeção
+290-291||Orbi Química
+291|OL|Olimpus
+291|A|Sherman
+292-294||Orgus
+294|BE|Solda Best
+295-319||Originais
+320-322||Ospina
+323-324|BIB|Policarter
+324|TSR|TSR
+325||Prado
+326-331||Pradolux
+332-334||Radnaq
+334|SKY|Sky
+335-351||Rainha das Sete
+352-354||Schuck
+354|ST|Start
+355-359||Schunk
+359|VDP|VDP
+360|SA|Sensorauto
+360|VPR|VPR
+361-362||Shocklight
+363-366||Sulcarbon
+367||Start
+368-372||Tanclick
+372|SL,SR|Suns
+373-377||TC Chicotes
+378-380||Teslla
+381||TPA
+382-393||TSA
+394-395||Turotest
+396-402||Unifap
+403-408||Universal Micro
+409-410||Valeo
+410|WZ|W. Zanoni
+411-414||VDO
+414|VAT|Valeo
+415-417||Vetor
+418||VHIP
+418|FXLED|WF Led
+419||Vinco
+420||Wahler
+421-423||War
+424-425||Wega
+426||WF Sensores
+427-430||Willtec
+431-443||Zen
+444-445||Zinni & Guell
+446-459||ZM

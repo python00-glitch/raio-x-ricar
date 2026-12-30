@@ -1,0 +1,48 @@
+# como a montadora aparece nos catálogos
+vw: VOLKSWAGEN,VOLKSWAGEM,VOLKS,VW
+fiat: FIAT
+gm: CHEVROLET,GM,G.M
+ford: FORD
+honda: HONDA
+toyota: TOYOTA
+hyundai: HYUNDAI,HYUNDAY,HYNDAI
+renault: RENAULT
+peugeot: PEUGEOT,PEUGEOUT,PEUGOT,PEUG
+citroen: CITROEN
+nissan: NISSAN
+jeep: JEEP
+mitsubishi: MITSUBISHI,MMC
+kia: KIA
+chery: CHERY,CAOA CHERY
+byd: BYD
+gwm: GWM
+jac: JAC
+bmw: BMW
+mercedes: MERCEDES BENZ,MERCEDES,M.BENZ,M BENZ,MBB
+audi: AUDI
+landrover: LAND ROVER
+suzuki: SUZUKI
+subaru: SUBARU
+volvo: VOLVO
+ram: RAM
+dodge: DODGE,CHRYSLER
+mini: MINI COOPER
+alfaromeo: ALFA ROMEO,ALFA
+lexus: LEXUS
+porsche: PORSCHE
+jaguar: JAGUAR
+troller: TROLLER
+gurgel: GURGEL
+lifan: LIFAN
+ssangyong: SSANGYONG,SSANG YONG
+mazda: MAZDA
+seat: SEAT
+daihatsu: DAIHATSU
+iveco: IVECO
+geely: GEELY
+omoda: OMODA JAECOO
+leapmotor: LEAPMOTOR
+changan: CHANGAN
+asia: ASIA MOTORS
+daewoo: DAEWOO
+hummer: HUMMER MOTORS
