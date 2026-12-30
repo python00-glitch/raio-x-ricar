@@ -1,0 +1,18 @@
+Copyright (c) 2026 RicStudios e RiCar Acessórios Automotivos.
+Todos os direitos reservados.
+
+O código e as artes deste repositório estão visíveis para consulta e estudo.
+Não é permitido copiar, redistribuir, vender, publicar em lojas de aplicativos
+ou criar apps derivados deste projeto, no todo ou em parte, sem autorização
+por escrito da RicStudios (https://ricstudios.vercel.app/#contato).
+
+Esta restrição não vale para o que é de terceiros, que segue a licença própria:
+
+- modelos/        adaptações de modelos sob CC BY 4.0 e CC BY-SA 4.0 (CREDITOS.md)
+- vendor/         three.js, licença MIT (vendor/three-LICENSE.txt)
+- ferramentas/three/  three.js, licença MIT
+- fonts/          Saira, SIL Open Font License 1.1
+
+Nomes e logotipos de veículos pertencem às respectivas montadoras.
+
+O app é distribuído pelo site oficial https://raiox-ricar.vercel.app

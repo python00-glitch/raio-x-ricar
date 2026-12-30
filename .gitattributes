@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.bin binary
+*.webp binary
+*.woff2 binary
+*.png binary
+*.jpg binary
+vendor/** linguist-vendored
+ferramentas/three/** linguist-vendored

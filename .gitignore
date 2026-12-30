@@ -1,0 +1,26 @@
+# chave que assina o APK: nunca enviar
+ferramentas/android/assinatura/
+*.pem
+*.keystore
+*.jks
+.env*
+
+# fotos e fichas dos catálogos: pertencem aos fabricantes
+img/cat/
+img/pecas/
+data/cat/
+data/catalogo.json
+data/fotos.json
+ferramentas/catalogos/grampos_2018.json
+ferramentas/tabelas/lampadas_hella.json
+arquivos.json
+
+# sobras de trabalho
+data/_marcos.json
+ferramentas/midia/tmp/
+__pycache__/
+*.pyc
+node_modules/
+.vercel/
+Thumbs.db
+desktop.ini

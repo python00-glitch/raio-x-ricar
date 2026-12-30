@@ -1,0 +1,16 @@
+{
+  "name": "Raio-X RiCar",
+  "short_name": "Raio-X RiCar",
+  "description": "Guia de peças: seu carro em 3D, cada peça com foto, código e fabricante, fluidos e medidas.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#020b4a",
+  "theme_color": "#04135c",
+  "icons": [
+    { "src": "img/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
