@@ -1,10 +1,10 @@
 // O texto de cada tela. Aqui só se monta a página; quem decide qual abrir é o app.js.
-import { D, semAcento, nomeCarro, anosCarro, motores, zonasDe, pecasDe, codigosDe, fotosDe, buscar, fluidosDe } from './dados.js';
+import { D, semAcento, nomeCarro, anosCarro, motores, zonasDe, pecasDe, codigosDe, fotosDe, buscar, queixa, medida, serve, fluidosDe } from './dados.js';
 import { silhueta } from './forma.js';
 import { CONJUNTOS } from './montagem.js';
-import { C, GRUPOS, codigos, especs, originais, fornecedor, fonteDe, chave, quantas, totalDoCarro } from './catalogo.js';
+import { C, GRUPOS, codigos, especs, originais, fornecedor, fonteDe, chave, mesma, quantas, totalDoCarro } from './catalogo.js';
 import { S, IC, esc, carroAtual, zapLink, titulo, quando, ZAP_TEXTO } from './base.js';
-import { nomeMotor, especifico } from './fichas.js';
+import { nomeMotor, especifico, medidaCurta } from './fichas.js';
 
 export const plural = (n, um, muitos) => `${n.toLocaleString('pt-BR')} ${n === 1 ? um : muitos}`;
 const fig = f => `<img class="fig" data-fig="${f}" alt="" width="58" height="58" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">`;
@@ -54,13 +54,14 @@ export function telaZona(c, z, k, ks) {
 }
 
 // ------------------------------------------------------------ ficha de catálogo
-const favCat = i => S.fav.some(x => x.t === 'i' && x.k === chave(i));
+const favCat = i => S.fav.some(x => x.t === 'i' && mesma(x.k, chave(i)));
 const estrela = (sim, dados, nome) => `<button type="button" class="estrela" aria-pressed="${sim}" aria-label="Favoritar ${esc(nome)}" ${dados}>${IC.favoritos}</button>`;
 const foto = (i, cls = 'foto') => (i.foto >= 0 ? `<i class="${cls}" data-f="${i.foto}" role="img" aria-label="Foto: ${esc(i.n)}"></i>` : `<img class="${cls} sem" data-fig="${D.p.get(i.p)?.f || 'suportes'}" alt="Desenho da peça, sem foto no catálogo" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">`);
 const resumoCods = i => { const l = codigos(i); return l[0].c + (l.length > 1 ? ` +${l.length - 1}` : ''); };
 export const aplicacao = i => i.txt || [...new Set(i.carros.map(a => D.v.get(a[0] ?? a)?.n).filter(Boolean))].slice(0, 8).join(', ') || especs(i).slice(0, 3).map(e => e.filter(Boolean).join(' ')).join(', ') || (i.uni ? 'Uso universal' : '');
-export const cartao = (i, duvida) => `<li class="item"><a href="#item/${i.m}/${i.id}"><span class="faixa"><b>${esc(resumoCods(i))}</b><span>${esc(i.fab)}</span></span>${foto(i)}<span class="txt"><strong>${esc(i.n)}</strong><small>${esc(aplicacao(i))}</small>${duvida ? '<span class="duvida">Confira ano e versão</span>' : ''}</span></a>${estrela(favCat(i), `data-fi="${i.m}/${i.id}"`, `${i.n} ${resumoCods(i)}`)}</li>`;
-export const lista = (l, max = 20) => `<ul class="itens">${l.slice(0, max).map(e => (e.i ? cartao(e.i, e.duvida) : cartao(e))).join('')}</ul>`;
+const SELO = { 1: 'Serve em vários carros', 2: 'Serve pela medida' };
+export const cartao = (i, duvida, selo) => `<li class="item"><a href="#item/${i.m}/${i.id}"><span class="faixa"><b>${esc(resumoCods(i))}</b><span>${esc(i.fab)}</span></span>${foto(i)}<span class="txt"><strong>${esc(i.n)}</strong><small>${esc(aplicacao(i))}</small>${duvida ? '<span class="duvida">Confira ano e versão</span>' : selo ? `<span class="selo">${selo}</span>` : ''}</span></a>${estrela(favCat(i), `data-fi="${i.m}/${i.id}"`, `${i.n} ${resumoCods(i)}`)}</li>`;
+export const lista = (l, max = 20) => `<ul class="itens">${l.slice(0, max).map(e => (e.i ? cartao(e.i, e.duvida, SELO[e.nv]) : cartao(e))).join('')}</ul>`;
 
 export function telaPeca(c, p) {
   const cod = codigosDe(c, p.id), fo = fotosDe(c, p.id), fav = S.fav.some(x => x.t === 'p' && x.p === p.id && x.v === c.v.id);
@@ -99,23 +100,41 @@ export const textoItem = i => `${i.n}\nCódigo ${codigos(i).map(k => k.c + (k.o 
 // ------------------------------------------------------------ pesquisa
 const opcoes = (l, sel, todos) => `<option value="">${todos}</option>${l.map(([v, n]) => `<option value="${esc(v)}"${String(v) === String(sel || '') ? ' selected' : ''}>${esc(n)}</option>`).join('')}`;
 const escolhe = (nome, k, l, todos) => `<label class="escolhe">${nome}<select data-filtro="${k}">${opcoes(l, S.f[k], todos)}</select></label>`;
-export const temFiltro = () => ['g', 'p', 'm', 'v', 'f'].some(k => S.f[k]);
+const parado = (nome, t) => `<label class="escolhe">${nome}<select disabled><option>${esc(t)}</option></select></label>`;
+// "G5, 2008 a 2012": o nome que separa uma geração da outra
+export const nomeModelo = v => { const g = nomeCarro(v).slice(v.n.length).trim(); return g ? `${g}, ${anosCarro(v)}` : anosCarro(v); };
+export const temFiltro = () => ['g', 'p', 'm', 'v', 'd', 'f'].some(k => S.f[k]);
 export function filtros() {
   const f = S.f, g = GRUPOS.find(x => x.id === f.g), ps = (g ? D.pecas.filter(p => g.p.has(p.id)) : D.pecas).map(p => [p.id, p.n]).sort((a, b) => a[1].localeCompare(b[1], 'pt-BR')), vs = f.m ? [...new Set(D.veiculos.filter(v => v.m === f.m).map(v => v.n))].sort((a, b) => a.localeCompare(b, 'pt-BR')).map(n => [n, n]) : [];
+  const ds = f.v ? D.veiculos.filter(v => v.m === f.m && v.n === f.v) : [];
   const fs = [...new Set([...(C.fabricantes || []), ...(C.fontes || []).map(x => x[0])])].filter(Boolean).sort((a, b) => a.localeCompare(b, 'pt-BR')).map(n => [n, n]);
-  return `<div class="filtros">${escolhe('Grupo', 'g', GRUPOS.map(x => [x.id, x.n]), 'Todos')}${escolhe('Peça', 'p', ps, 'Todas')}${escolhe('Montadora', 'm', D.marcas.filter(m => !C.ok || C.pacotes[m.id]).map(m => [m.id, m.nome]), 'Todas')}${f.m ? escolhe('Veículo', 'v', vs, 'Todos') : '<label class="escolhe">Veículo<select disabled><option>Escolha a montadora</option></select></label>'}${escolhe('Fabricante', 'f', fs, 'Todos')}<button type="button" class="botao claro" data-limpar>Limpar</button></div>`;
+  return `<div class="filtros">${escolhe('Grupo', 'g', GRUPOS.map(x => [x.id, x.n]), 'Todos')}${escolhe('Peça', 'p', ps, 'Todas')}${escolhe('Montadora', 'm', D.marcas.filter(m => !C.ok || C.pacotes[m.id]).map(m => [m.id, m.nome]), 'Todas')}${f.m ? escolhe('Veículo', 'v', vs, 'Todos') : parado('Veículo', 'Escolha a montadora')}${!f.v ? parado('Modelo', 'Escolha o veículo') : ds.length > 1 ? escolhe('Modelo', 'd', ds.map(v => [v.id, nomeModelo(v)]), 'Todos') : parado('Modelo', ds[0] ? nomeModelo(ds[0]) : 'Único')}${escolhe('Fabricante', 'f', fs, 'Todos')}<button type="button" class="botao claro" data-limpar>Limpar</button></div>`;
 }
 const SINTOMAS = ['Barulho ao frear', 'Vidro não sobe', 'Motor esquentando', 'Farol fraco', 'Porta não abre por dentro', 'Porta-malas não para aberto', 'Volante tremendo', 'Carro não pega', 'Água entrando na porta', 'Para-choque solto'];
 export const telaBuscar = () => `${campoBusca(S.f.q)}${filtros()}<div id="resp"></div>`;
 export const semBusca = () => `<h3>Não sabe o nome da peça?</h3><p class="leve">Conte o que está acontecendo.</p><div class="fichas quebra">${SINTOMAS.map(s => `<button type="button" data-s="${esc(s)}">${esc(s)}</button>`).join('')}</div><h3>Peças por grupo</h3>${grade()}`;
-export function sugeridas(q) {
-  if (q.trim().length < 3) return ''; const c = carroAtual(), l = buscar(q, c).slice(0, 6); if (!l.length) return '';
-  return `<h3>${c ? `No ${esc(nomeCarro(c.v))}, pode ser` : 'Pode ser'}</h3><div class="fichas">${l.map(p => (c ? `<a href="#peca/${p.id}">${esc(p.n)}</a>` : `<button type="button" data-so="${p.id}">${esc(p.n)}</button>`)).join('')}</div>`;
+// peças que a pesquisa entendeu, para tocar. No carro da pessoa abre a peça; em outro, filtra
+export function sugeridas(q, x) {
+  if (q.trim().length < 3) return ''; const c = carroAtual(), qx = queixa(q, c), outro = x?.ids && !(c && x.ids.has(c.v.id)), l = (qx.length ? qx : (x?.e.pecas || []).map(p => D.p.get(p)).filter(p => !c || outro || serve(p, c))).slice(0, 6);
+  const meu = c && !outro; if (!l.length || (l.length < 2 && (!meu || (!qx.length && medida[l[0].id])))) return '';
+  return `<h3>${meu ? `No ${esc(nomeCarro(c.v))}, ${qx.length ? 'pode ser' : 'veja também'}` : qx.length ? 'Pode ser' : 'Escolha a peça'}</h3><div class="fichas">${l.map(p => (meu ? `<a href="#peca/${p.id}">${esc(p.n)}</a>` : `<button type="button" data-so="${p.id}">${esc(p.n)}</button>`)).join('')}</div>`;
 }
-export function resultados(l, max, andando, palpite) {
-  const nada = !l.length && !andando;
-  if (nada && palpite) return '<p class="leve">Toque em uma das peças acima para ver como ela é e os códigos de cada fabricante.</p>';
-  return `<div class="contagem"><strong role="status">${nada ? 'Nenhum item encontrado' : `${plural(l.length, 'item encontrado', 'itens encontrados')}`}</strong>${l.length > 1 ? `<label class="escolhe"><span class="oculto">Ordenar por</span><select data-ordem>${opcoes([['nome', 'Nome'], ['cod', 'Código'], ['fab', 'Fabricante']], S.f.o, 'Mais próximos')}</select></label>` : ''}</div>${nada ? '<p class="aviso">Tente menos palavras, só o código ou só o nome do carro. Você também pode limpar os filtros.</p>' : ''}${lista(l, max)}${l.length > max ? '<button type="button" class="mais" data-mais-busca>Mostrar mais</button>' : ''}`;
+// a resposta direta: a medida da peça em cada modelo do carro e, quando nenhum catálogo traz a peça, o que conferir
+export function resposta(x, q) {
+  const pid = x.pecas[0], p = D.p.get(pid); if (!p || (queixa(q, null).length && !S.f.p)) return ''; const c = carroAtual(), semFicha = !x.l.some(e => e.i.p === pid || e.i.mais.includes(pid)); let vs = x.ids ? [...x.ids].map(v => D.v.get(v)) : c && medida[pid] ? [c.v] : [];
+  if (new Set(vs.map(v => v.n)).size > 2) vs = []; const doMeu = vs.length === 1 && c?.v.id === vs[0].id, ano = x.e.ano || (doMeu ? c.ano : null); vs = vs.filter(v => serve(p, { v, ano, motor: null })).sort((a, b) => a.de - b.de);
+  const linhas = vs.map(v => [v, medidaCurta({ v, ano, motor: doMeu ? c.motor : null }, pid, x.e.pos)]), tem = linhas.some(l => l[1].length); if (!tem && !semFicha) return '';
+  const mostra = m => (m.length ? m.map(([k, t]) => `<span class="par"><small>${esc(k)}</small><b>${esc(t)}</b></span>`).join('') : '<span class="par"><small>Medida</small><b>a confirmar</b></span>');
+  const onde = vs.length ? ` no ${esc(vs.length === 1 ? nomeCarro(vs[0]) : new Set(vs.map(v => v.n)).size === 1 ? vs[0].n : vs.map(v => v.n).filter((n, i, l) => l.indexOf(n) === i).join(' e '))}` : '';
+  return `<section class="cartao resposta"><div class="cab">${fig(p.f)}<div><h3>${esc(p.n)}${onde}</h3><p>${esc(p.q)}</p></div></div>
+    ${tem ? `<div class="modelos-medida${linhas.length > 2 && linhas.every(l => l[1].length < 3 && l[1].every(m => m[1].length < 17)) ? ' duas' : ''}">${linhas.map(([v, m]) => (linhas.length > 1 ? `<button type="button" data-modelo="${v.id}"><strong>${esc(nomeModelo(v).replace(/, [^,]*$/, '')) || esc(v.n)}<small>${esc(anosCarro(v))}</small></strong>${mostra(m)}</button>` : `<div><strong>${ano || esc(anosCarro(v))}</strong>${mostra(m)}</div>`)).join('')}</div><p class="fonte">${linhas.length > 1 ? 'Toque no modelo do carro para ver só o que serve nele. ' : ''}${/^(oleo-motor|aditivo)$/.test(pid) ? 'Valores de tabela técnica: o manual do carro é quem manda.' : 'Medidas de tabela de aplicação: confira na peça antiga.'}</p>` : ''}
+    ${semFicha ? `<p class="aviso">Os catálogos que temos ainda não trazem ${esc(p.n.charAt(0).toLowerCase() + p.n.slice(1))}${onde}.${tem ? '</p>' : ` Para acertar na compra, confira:</p><ul class="confira">${p.c.map(t => `<li>${esc(t)}</li>`).join('')}</ul>`}` : ''}${doMeu ? `<div class="acoes"><a class="botao claro" href="#peca/${p.id}">Ver esta peça no meu carro</a></div>` : ''}</section>`;
+}
+export function resultados(x, max, andando, palpite, q = '') {
+  const l = x.l, nada = !l.length && !andando, cab = andando ? '' : resposta(x, q);
+  if (nada && palpite && !cab) return '<p class="leve">Toque em uma das peças acima para ver como ela é e os códigos de cada fabricante.</p>'; if (nada && cab) return cab;
+  const aviso = x.trocou ? `<p class="leve">Mostrando resultados para “${esc(x.trocou)}”.</p>` : x.perto ? '<p class="leve">Nenhuma ficha tem todas as palavras. Estas são as mais próximas.</p>' : '';
+  return `${cab}<div class="contagem"><strong role="status">${nada ? 'Nenhum item encontrado' : `${plural(l.length, 'item encontrado', 'itens encontrados')}`}</strong>${l.length > 1 ? `<label class="escolhe"><span class="oculto">Ordenar por</span><select data-ordem>${opcoes([['nome', 'Nome'], ['cod', 'Código'], ['fab', 'Fabricante']], S.f.o, 'Mais próximos')}</select></label>` : ''}</div>${aviso}${nada ? '<p class="aviso">Tente menos palavras, só o código ou só o nome do carro. Você também pode limpar os filtros.</p>' : ''}${lista(l, max)}${l.length > max ? '<button type="button" class="mais" data-mais-busca>Mostrar mais</button>' : ''}`;
 }
 
 // ------------------------------------------------------------ favoritos, fabricantes, sobre

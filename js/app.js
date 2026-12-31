@@ -1,6 +1,6 @@
 import { D, carregar, nomeCarro, placaOk, limpaPlaca, motores, pecasDe, fluidosDe } from './dados.js';
 import { malhaDe, credito, listaReais } from './reais.js';
-import { C, montarGrupos, abrirIndice, pecasDoCarro, pesquisar, achar, acharChave, chave, codigos, verFotos } from './catalogo.js';
+import { C, GRUPOS, mesma, montarGrupos, abrirIndice, pecasDoCarro, pesquisar, achar, acharChave, chave, codigos, verFotos } from './catalogo.js';
 import { S, IC, $, $$, esc, guardar, ler, carroAtual, quando } from './base.js';
 import { verFluido, verMedidas, mistura } from './fichas.js';
 import * as TELA from './telas.js';
@@ -61,7 +61,7 @@ let tRecado; function recado(t) { const r = $('#recado'); r.textContent = t; r.c
 const seletor = (nome, l, sel) => `<div class="seletor" role="group">${l.map(([v, n]) => `<button type="button" data-${nome}="${v}" aria-pressed="${v === sel}">${n}</button>`).join('')}</div>`;
 
 // ------------------------------------------------------------ rotas
-const POR_VEZ = 20; let maxPeca = POR_VEZ, maxBusca = POR_VEZ, achadosBusca = [], pedido = 0;
+const POR_VEZ = 20; let maxPeca = POR_VEZ, maxBusca = POR_VEZ, achadosBusca = { l: [] }, pedido = 0;
 function mostrar() {
   if (!S.ok) return;
   const r = decodeURIComponent(location.hash.slice(1)) || 'inicio', [tipo, a, b] = r.split('/'), antes = S.rota, c = carroAtual();
@@ -123,9 +123,9 @@ let nBusca = 0, tBusca;
 async function procurar(voltandoA) {
   const n = ++nBusca, q = (S.f.q || '').trim(), alvo = $('#resp'); if (!alvo) return;
   if (q.length < 2 && !TELA.temFiltro()) { alvo.innerHTML = TELA.semBusca(); desenhar(); return; }
-  const cab = q ? TELA.sugeridas(q) : ''; alvo.innerHTML = `${cab}<div id="achou"><p class="espera">Procurando em 45 mil fichas…</p></div>`; let ultimo = 0;
-  const por = (l, fim) => { achadosBusca = l; const a = $('#achou'); if (a) { a.innerHTML = TELA.resultados(l, maxBusca, !fim, !!cab); desenhar(); } };
-  try { const l = await pesquisar({ ...S.f, q }, (x, k) => { if (n === nBusca && k < 1 && x.length && performance.now() - ultimo > 500) { ultimo = performance.now(); por(x, false); } }, () => n === nBusca); if (l && n === nBusca) { por(l, true); if (voltandoA) scrollTo(0, rolagem.get(voltandoA) || 0); } }
+  alvo.innerHTML = `<div id="sugere">${q ? TELA.sugeridas(q) : ''}</div><div id="achou"><p class="espera">Procurando em 45 mil fichas…</p></div>`; let ultimo = 0;
+  const por = (x, fim) => { achadosBusca = x; const a = $('#achou'), s = $('#sugere'); if (!a) return; if (fim && q) s.innerHTML = TELA.sugeridas(x.trocou || q, x); a.innerHTML = TELA.resultados(x, maxBusca, !fim, !!s.innerHTML, q); desenhar(); };
+  try { const l = await pesquisar({ ...S.f, q }, (x, k) => { if (n === nBusca && k < 1 && x.l.length && performance.now() - ultimo > 500) { ultimo = performance.now(); por(x, false); } }, () => n === nBusca); if (l && n === nBusca) { por(l, true); if (voltandoA) scrollTo(0, rolagem.get(voltandoA) || 0); } }
   catch (e) { console.error(e); if (n === nBusca && $('#achou')) $('#achou').innerHTML = semRede; }
 }
 const filtrou = () => { maxBusca = POR_VEZ; $('.filtros').outerHTML = TELA.filtros(); procurar(); };
@@ -152,16 +152,19 @@ document.addEventListener('click', e => {
   else if (d.parte) { marcarParte(b.getAttribute('aria-pressed') === 'true' ? -1 : +d.parte); if (!S.aberta) $('[data-abrir="1"]')?.click(); if (scrollY > 120 && innerWidth < 900) scrollTo({ top: 0, behavior: 'smooth' }); }
   else if ('fab' in d && doCat) { S.fabPeca = d.fab; maxPeca = POR_VEZ; const x = $('.fichas[aria-label=Fabricante]').scrollLeft; $('#do-catalogo').innerHTML = TELA.doCatalogo(doCat.c, doCat.p, doCat.r, maxPeca); $('.fichas[aria-label=Fabricante]').scrollLeft = x; desenhar(); }
   else if ('maisPeca' in d && doCat) { maxPeca += POR_VEZ; $('#do-catalogo').innerHTML = TELA.doCatalogo(doCat.c, doCat.p, doCat.r, maxPeca); desenhar(); }
-  else if ('maisBusca' in d) { maxBusca += 40; const y = scrollY; $('#achou').innerHTML = TELA.resultados(achadosBusca, maxBusca); desenhar(); scrollTo(0, y); }
+  else if ('maisBusca' in d) { maxBusca += 40; const y = scrollY; $('#achou').innerHTML = TELA.resultados(achadosBusca, maxBusca, false, !!$('#sugere')?.innerHTML, S.f.q || ''); desenhar(); scrollTo(0, y); }
   else if (d.copia) copiar(d.copia);
   else if (d.enviar) { if (navigator.share) navigator.share({ text: d.enviar }).catch(x => { if (x.name !== 'AbortError') copiar(d.enviar, 'Texto copiado'); }); else copiar(d.enviar, 'Texto copiado'); }
   else if (d.fp) { const c = carroAtual(); favoritar(b, { t: 'p', p: d.fp, v: c.v.id, ano: c.ano, motor: c.motor }, x => x.t === 'p' && x.p === d.fp && x.v === c.v.id); }
-  else if (d.fi) { const [m, id] = d.fi.split('/'); achar(m, id).then(i => { if (i) favoritar(b, { t: 'i', k: chave(i), m, n: i.n, c: codigos(i)[0].c, f: i.fab }, x => x.t === 'i' && x.k === chave(i)); }); }
+  else if (d.fi) { const [m, id] = d.fi.split('/'); achar(m, id).then(i => { if (i) favoritar(b, { t: 'i', k: chave(i), m, n: i.n, c: codigos(i)[0].c, f: i.fab }, x => x.t === 'i' && mesma(x.k, chave(i))); }); }
   else if (d.tira) { S.fav.splice(+d.tira, 1); guardar(); mostrar(); }
   else if (d.parecidas) { const c = carroAtual(); S.f = { p: d.parecidas, m: c?.v.m }; ir('buscar'); }
   else if ('limpar' in d) { S.f = {}; $('#q').value = ''; filtrou(); }
   else if (d.s) { S.f = { q: d.s }; $('#q').value = d.s; maxBusca = POR_VEZ; procurar(); scrollTo(0, 0); }
-  else if (d.so) { S.f = { ...S.f, q: '', p: d.so }; $('#q').value = ''; filtrou(); }
+  else if (d.so || d.modelo) {      // o carro que estava escrito na pesquisa passa para os filtros
+    const x = achadosBusca, vs = d.modelo ? [D.v.get(+d.modelo)] : x.e?.nome && x.ids ? [...x.ids].map(i => D.v.get(i)) : [], um = vs.length && vs.every(v => v.n === vs[0].n && v.m === vs[0].m), carro = um ? { m: vs[0].m, v: vs[0].n, d: vs.length === 1 ? String(vs[0].id) : '' } : {};
+    S.f = { ...S.f, q: '', p: d.so || x.pecas?.[0] || S.f.p, ...carro }; if (S.f.g && !GRUPOS.find(g => g.id === S.f.g)?.p.has(S.f.p)) S.f.g = ''; $('#q').value = ''; filtrou(); scrollTo(0, 0);
+  }
 });
 document.addEventListener('submit', e => {
   if (e.target.id === 'form-busca') { e.preventDefault(); const q = $('#q'); q.blur(); if (S.rota !== 'buscar') { S.f = { q: q.value }; ir('buscar'); } }
@@ -177,7 +180,7 @@ document.addEventListener('input', e => {
   else if (t.id === 'q' && S.rota === 'buscar') { S.f.q = t.value; maxBusca = POR_VEZ; clearTimeout(tBusca); tBusca = setTimeout(procurar, 280); }
   else if (t.id === 'pct') { S.pct = +t.value; $('#pct-v').textContent = S.pct + '%'; $('#mistura').innerHTML = mistura(+t.dataset.l || null, S.pct); }
 });
-document.addEventListener('change', e => { const t = e.target; if (t.dataset.filtro) { const k = t.dataset.filtro; S.f[k] = t.value; if (k === 'g') S.f.p = ''; if (k === 'm') S.f.v = ''; filtrou(); $(`[data-filtro=${k}]`)?.focus({ preventScroll: true }); } if ('ordem' in t.dataset) { S.f.o = t.value; procurar(); } });
+document.addEventListener('change', e => { const t = e.target; if (t.dataset.filtro) { const k = t.dataset.filtro; S.f[k] = t.value; if (k === 'g') S.f.p = ''; if (k === 'm') S.f.v = S.f.d = ''; if (k === 'v') S.f.d = ''; filtrou(); $(`[data-filtro=${k}]`)?.focus({ preventScroll: true }); } if ('ordem' in t.dataset) { S.f.o = t.value; procurar(); } });
 addEventListener('hashchange', mostrar); addEventListener('scroll', vigiar, { passive: true }); addEventListener('toggle', desenhar, true);
 
 // ------------------------------------------------------------ aberto como site: guardar tudo no aparelho

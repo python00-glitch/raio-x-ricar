@@ -1,6 +1,6 @@
 // Guarda o app no aparelho para abrir rápido e funcionar sem internet.
 // A versão muda sozinha com `python ferramentas/versao.py`; rode sempre que mexer em js, css ou data.
-const V = 'raiox-e4e6a7ec';
+const V = 'raiox-f69b2efe';
 const BASE = V + '-base', PESADO = V + '-pesado';
 // Fotos, fichas por montadora e carros em 3D ocupam muito: ficam só os últimos usados.
 const LIMITES = [[/\/img\/cat\//, 45], [/\/modelos\//, 12], [/\/data\/cat\//, 14]];

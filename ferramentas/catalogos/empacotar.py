@@ -3,7 +3,7 @@
 import sys, json, gzip, io, os, re, pickle; from collections import Counter, defaultdict; from concurrent.futures import ProcessPoolExecutor
 import numpy as np; from PIL import Image
 AQUI = os.path.dirname(os.path.abspath(__file__)); APP = os.path.join(AQUI, '..', '..')
-import fotos as FT
+import fotos as FT; from ajustes import ajustar
 CEL, COL, POR, QUAL = 144, 8, 160, 46      # 160 por folha: a página privada aceita até 512 arquivos
 FONTE = {'ai': ('Automotive Imports', 'Automotive Imports'), 'gc': ('Grid', 'Grid Calotas'), 'gf': ('Grid', 'Grid Frisos'), 'gt': ('Grid', 'Grid Tapetes'), 'rt': ('Retrovex', 'Faróis Rtech'), 'ls': ('Retrovex', 'LS Lanternas'),
          'tp': ('Tarponn', 'Tarponn'), 'mc': ('Marçon', 'Marçon'), 'fu': ('Furacão', 'Furacão'), 'ip': ('Ipebral', 'Ipebral'), 'rc': ('Rainha das Sete', 'Rainha das Sete Chicotes'), 'rb': ('Rainha das Sete', 'Rainha das Sete Reparo de bico'),
@@ -22,7 +22,7 @@ if __name__ == '__main__':
     base, gram, mini, gfotos = sys.argv[1:5]; semfoto = '--sem-fotos' in sys.argv
     S = json.load(open(base, encoding='utf8')) + json.load(open(gram, encoding='utf8')); V = json.load(open(f'{APP}/data/veiculos.json', encoding='utf8')); P = json.load(open(f'{APP}/data/pecas.json', encoding='utf8'))
     v = {x['id']: x for x in V['veiculos']}; ordp = {p['id']: i for i, p in enumerate(P['pecas'])}; marcas = [m['id'] for m in V['marcas']]
-    S = [i for i in S if not (i['h'] and not i['c'])]
+    S = [ajustar(i) for i in S if not (i['h'] and not i['c'])]
     # ---- fotos
     M = {}
     for f in os.listdir(mini): M.update({a: b for a, b in pickle.load(open(f'{mini}/{f}', 'rb')).items() if b})
@@ -88,7 +88,8 @@ if __name__ == '__main__':
         b = gzip.compress(json.dumps(dict(t=list(ti), i=li), ensure_ascii=False, separators=(',', ':')).encode(), 9, mtime=0); open(f'{APP}/data/cat/{m}.bin', 'wb').write(b); tot += len(b); tam[m] = len(b) // 1024
     cont = defaultdict(Counter)
     for i in S:
-        for c in {c[0] for c in i['c']}: cont[c][i['p']] += 1
+        for c in {c[0] for c in i['c']}:
+            for p in {i['p'], *(i.get('pp') or [])}: cont[c][p] += 1
     json.dump(dict(total=len(S), codigos=sum(len(i['v']) for i in S), fabricantes=fab, fontes=[FONTE[k] for k in ks], por=POR, col=COL, linhas=linhas[-1:], folhas=len(linhas), pacotes={m: len(L) for m, L in W.items()},
                    carros={c: {ordp[p]: n for p, n in q.items() if p in ordp} for c, q in sorted(cont.items())}), open(f'{APP}/data/catalogo.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
     print(len(S), 'fichas;', tot // 1024, 'KB em', len(W), 'pacotes', sorted(tam.items(), key=lambda x: -x[1])[:12], '; índice', os.path.getsize(f'{APP}/data/catalogo.json') // 1024, 'KB')

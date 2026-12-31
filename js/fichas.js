@@ -1,5 +1,5 @@
 // Fichas do carro: fluidos com litros e mistura, lâmpadas, palhetas, roda e tamanho.
-import { D, num, nomeCarro, motores, oleos, radiador, roda, lampadas, todasLampadas, aros, palhetas, litros, fluidosDe } from './dados.js';
+import { D, num, nomeCarro, motores, oleos, radiador, roda, lampadas, todasLampadas, aros, palhetas, litros, fluidosDe, lampadaEm, LAMPADA_EM } from './dados.js';
 import { S, esc } from './base.js';
 
 export const nomeMotor = o => { const t = String(o || '').split(/\s*·\s*/).filter(x => x && !/^G\.?\d$/.test(x)).join(', ').replace(/Gas\.\/Álc\.|Gasalc/, 'gasolina ou álcool').replace(/Gas\./, 'gasolina').replace(/Álc\./, 'álcool').replace(/Carb\./, 'carburador').replace(/Man\./, 'câmbio manual').replace(/Aut\./, 'câmbio automático').replace(/(\d)CV/, '$1 cv').replace(/Todos OS Modelos/i, 'todos os modelos').replace(/L4 |\s*\((F|G)\)/g, (x, y) => (y ? (y === 'F' ? ', flex' : ', gasolina') : '')); return t.charAt(0).toUpperCase() + t.slice(1); };
@@ -73,6 +73,17 @@ export function verMedidas(c) {
   const d = c.v.d, m = x => num(x / 1000, 2) + ' m';
   return `<h2>Medidas do ${esc(nomeCarro(c.v))}</h2>${tabelaLampadas(c)}${tabelaPalhetas(c)}${tabelaAros(c)}${tabelaRoda(c)}
     <h3>Tamanho do carro</h3><div class="medida"><span>Comprimento</span><b>${m(d[0])}</b></div><div class="medida"><span>Largura</span><b>${m(d[1])}</b></div><div class="medida"><span>Altura</span><b>${m(d[2])}</b></div><p class="fonte">Medidas aproximadas. Servem para escolher capa de cobrir carro, por exemplo.</p>`;
+}
+// a medida desta peça neste carro, em uma ou duas linhas: [[onde, medida]]. Vazio quando a tabela não tem.
+const ou = l => (l.length > 1 ? `${l.slice(0, -1).join(', ')} ou ${l.at(-1)}` : l[0] || '');
+export function medidaCurta(c, pid, pos = []) {
+  const lamp = l => (l.some(x => pos.includes(x[0])) ? l.filter(x => pos.includes(x[0])) : l).map(([k, n]) => [n, ou(lampadaEm(c, k).map(x => (APELIDO[x] ? `${x} (${APELIDO[x].split(',')[0]})` : x)))]).filter(x => x[1]);
+  if (pid === 'lamp-farol' || pid === 'kit-led') return lamp([['baixo', 'Baixo'], ['alto', 'Alto'], ...(pid === 'kit-led' ? [['milha', 'Milha']] : [])]); if (pid === 'lamp-milha') return lamp([['milha', 'Milha']]); if (LAMPADA_EM[pid]) return lamp(LAMPADA_EM[pid]);
+  const w = palhetas(c), pol = l => l.map(x => `${x}"`).join(' e '); if (pid === 'palheta-d') return w?.frente.length ? [['Dianteiras', pol(w.frente)]] : []; if (pid === 'palheta-t') return w?.tras ? [['Traseira', `${w.tras}"`]] : [];
+  if (pid === 'calota') return aros(c).length ? [['Aro', ou(aros(c).map(String))]] : []; if (pid === 'chave-roda') return roda(c) ? [['Chave', `${roda(c)[1]} mm`]] : [];
+  if (pid === 'oleo-motor') { const v = [...new Set(oleos(c).flatMap(o => o[4]).map(s => (s.match(/\d+W-?\d+/i) || [''])[0]).filter(Boolean))], f = fluidosDe(c).find(x => x.id === 'oleo'); return f && v.length ? [['Óleo', ou(v)], ['Quantidade', f.resumo]] : []; }
+  if (pid === 'aditivo') { const f = fluidosDe(c).find(x => x.id === 'radiador'); return f && radiador(c).length ? [['Sistema todo', f.resumo]] : []; }
+  return [];
 }
 // ficha técnica que ajuda a escolher cada peça
 export function especifico(c, p) {

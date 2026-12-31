@@ -73,10 +73,16 @@ export const zonasDe = c => D.zonas.filter(z => z.id !== 'porta-t' || temPortaTr
 export const pecasDe = (c, z) => D.pecas.filter(p => p.z === z && serve(p, c));
 
 // ---- o que se compra pela medida: tipo da lâmpada, polegada da palheta, chave da roda, viscosidade do óleo
+const ACERTA = { '7440NA': 'WY21W', '2827NA': 'WY5W', '2827A': 'WY5W', '3157A': 'P27/7W', 'P27/7': 'P27/7W', PY21WSV: 'PY21W', R10: 'R10W', RW5: 'R5W', 'W5W/R5W': 'W5W', 'PR21/5W': 'P21/5W' };
+const posicoes = (c, ...ks) => { const h = todasLampadas(c); return h ? [...new Set(ks.flatMap(k => h[k]).map(x => ACERTA[x] || x).filter(x => /\d/.test(x)))] : []; };
+const doFarol = (c, ...ks) => [...new Set([...lampadas(c).flatMap(l => ks.flatMap(k => tipos(l[k]))), ...ks.flatMap(k => tipos((todasLampadas(c)?.[k] || []).join(' ')))])];
+export const LAMPADA_EM = { 'lamp-farolete': [['farolete', 'Farolete']], 'lamp-seta': [['setaD', 'Seta dianteira'], ['setaL', 'Seta lateral'], ['setaT', 'Seta traseira'], ['re', 'Ré']], 'lamp-freio': [['freio', 'Freio'], ['lanterna', 'Lanterna']], 'lamp-placa': [['placa', 'Placa'], ['teto', 'Teto']] };
+export const daPosicao = (c, pid, pos) => (/^lamp-/.test(pid) && pos?.length ? [...new Set(pos.filter(k => (pid === 'lamp-farol' ? ['baixo', 'alto'] : (LAMPADA_EM[pid] || []).map(x => x[0])).includes(k)).flatMap(k => lampadaEm(c, k)))] : []);
+export const lampadaEm = (c, k) => (['baixo', 'alto', 'milha'].includes(k) ? doFarol(c, k) : posicoes(c, k));
 export const medida = {
-  'lamp-farol': c => { const h = todasLampadas(c); return [...lampadas(c).flatMap(l => [...tipos(l.baixo), ...tipos(l.alto)]), ...tipos((h?.baixo || []).join(' ')), ...tipos((h?.alto || []).join(' '))]; }, 'lamp-milha': c => [...lampadas(c).flatMap(l => tipos(l.milha)), ...tipos((todasLampadas(c)?.milha || []).join(' '))],
+  'lamp-farol': c => doFarol(c, 'baixo', 'alto'), 'lamp-milha': c => doFarol(c, 'milha'), 'kit-led': c => doFarol(c, 'baixo', 'alto', 'milha'), ...Object.fromEntries(Object.entries(LAMPADA_EM).map(([p, l]) => [p, c => posicoes(c, ...l.map(x => x[0]))])),
   calota: c => aros(c).map(a => `aro ${a}`),
-  'palheta-d': c => palhetas(c)?.frente || [], 'chave-roda': c => (roda(c) ? [roda(c)[1]] : []), 'oleo-motor': c => oleos(c).flatMap(o => o[4]).map(s => (s.match(/\d+W-?\d+/i) || [''])[0].replace('-', '').toUpperCase()).filter(Boolean),
+  'palheta-d': c => palhetas(c)?.frente || [], 'palheta-t': c => (palhetas(c)?.tras ? [palhetas(c).tras] : []), 'chave-roda': c => (roda(c) ? [roda(c)[1]] : []), 'oleo-motor': c => oleos(c).flatMap(o => o[4]).map(s => (s.match(/\d+W-?\d+/i) || [''])[0].replace('-', '').toUpperCase()).filter(Boolean),
 };
 
 const LADO = { LE: 'lado esquerdo', LD: 'lado direito', DE: 'dianteira esquerda', DD: 'dianteira direita', TE: 'traseira esquerda', TD: 'traseira direita' };
@@ -94,7 +100,7 @@ const raiz = w => w.replace(/(oes|ao)$/, 'a').replace(/(ando|endo|indo|ado|ido|a
 const SIN = { barulh: ['ruido', 'range', 'chi', 'estal', 'bat'], fre: ['fre', 'frei'], esquent: ['ferv', 'temper', 'aquec'], limpador: ['palhet', 'limp'], luz: ['lampad', 'farol', 'lantern'], lampad: ['luz'], queim: ['apag', 'fraco'], chuv: ['calh', 'palhet'], port: ['port'], gasolin: ['combust'], cheir: ['cheir', 'vaz'], volant: ['volant', 'direca'], vibr: ['trem', 'trepid', 'vibr'], trem: ['vibr', 'trepid'], som: ['falant', 'som'], marc: ['cambi', 'engat', 'embrea'], partid: ['arranq', 'bater', 'peg'], peg: ['arranq', 'bater', 'partid'] };
 // Queixas comuns: a ordem é a de quem costuma ser o culpado
 const QUEIXAS = [
-  [/(barulh|assobi|chi|rang).*fre[ai]|fre.*(barulh|assobi|chi)/, 'pastilha disco lona kit-freio pinca'],
+  [/(barulh|assobi|chia|rang).*fre[ai]|fre.*(barulh|assobi|chia)/, 'pastilha disco lona kit-freio pinca'],
   [/vidro.*(nao|sobe|desce|trav|cai|lent)/, 'maq-vidro motor-vidro botao-vidro fusivel manivela'],
   [/(motor|carro|agua).*(esquent|ferv|temperatura)/, 'aditivo radiador ventoinha termostatica bomba-agua tampa-reserv mangueira-rad'],
   [/farol.*(frac|escur|amarel|apag|queim)/, 'lamp-farol farol soquete alternador fusivel'],
@@ -113,8 +119,11 @@ const QUEIXAS = [
   [/escap.*(barulh|ronc|alto)|barulh.*(alto|escap)/, 'silencioso borracha-esc catalisador ponteira'],
   [/bateria.*(descarreg|frac|arri)/, 'bateria alternador terminal-bat'],
 ];
+export function queixa(q, c) {
+  const t = semAcento(q).replace(/[^a-z0-9]+/g, ' '); return [...new Set(QUEIXAS.filter(([r]) => r.test(t)).flatMap(([, l]) => l.split(' ')))].map(id => D.p.get(id)).filter(p => p && (!c || serve(p, c)));
+}
 export function buscar(q, c) {
-  const t = semAcento(q).replace(/[^a-z0-9]+/g, ' '), direto = [...new Set(QUEIXAS.filter(([r]) => r.test(t)).flatMap(([, l]) => l.split(' ')))].map(id => D.p.get(id)).filter(p => p && (!c || serve(p, c)));
+  const direto = queixa(q, c);
   if (direto.length) return direto;
   return porPalavra(q, c);
 }

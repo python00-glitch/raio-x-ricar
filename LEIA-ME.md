@@ -29,6 +29,13 @@ Os programas ficam em `ferramentas/catalogos/`:
 3. `empacotar.py` grava `data/catalogo.json`, `data/cat/` e `img/cat/`.
 4. Rode `python ferramentas/versao.py`.
 
+Se uma ficha estiver na peça errada, ponha a regra em `ajustes.py` e rode `python -X utf8 ferramentas/catalogos/reaplicar.py`: ele refaz os pacotes sem precisar dos PDFs. Com `--ver`, só mostra o que mudaria.
+
+## Pesquisa
+- `js/busca.js` separa carro, modelo, ano e peça do que a pessoa escreveu. Os nomes de balcão (“brucutu”, “lâmpada de ré”) ficam na lista `BALCAO`, no mesmo arquivo.
+- `js/catalogo.js` procura as fichas: primeiro as que citam o carro, depois as que servem pela medida (H4, 16", aro 14) e por último as universais.
+- Depois de mexer, rode `node ferramentas/teste/buscas.mjs`: ele confere mais de cem buscas de balcão e os filtros.
+
 ## Outros ajustes
 - `js/base.js`, no começo: WhatsApp da loja
 - `python ferramentas/logo_vidro.py "LOGO NOVA LOJA 2026.svg"`: refaz a logo em vidro e os ícones a partir do vetor da loja
